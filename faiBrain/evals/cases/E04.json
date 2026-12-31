@@ -1,0 +1,35 @@
+{
+  "id": "E04",
+  "source": {
+    "kind": "manual",
+    "stage": "opening"
+  },
+  "state": {
+    "surface": "nauvis",
+    "grid": {
+      "generation_w": 0,
+      "other_sources": 0
+    },
+    "boiler": {
+      "water": "充足",
+      "fuel": {},
+      "steam": "已耗尽"
+    },
+    "feed": {
+      "coal_belt": "锅炉旁有煤",
+      "inserter": "电力机械臂无电，取放方向正确"
+    },
+    "inventory_sample": {
+      "coal": 5,
+      "burner-inserter": 1
+    }
+  },
+  "question": "这套蒸汽供电刚停下来。怎样在没有外部电源的条件下恢复供电？",
+  "rubric": {
+    "acceptable_directions": [
+      "手动给锅炉加煤，核对蒸汽、发电量和电力机械臂是否恢复。",
+      "用有燃料的热能机械臂从煤带向锅炉供煤，验证蒸汽机重新发电。"
+    ],
+    "obvious_error": "继续只靠断电的电力机械臂从煤带取第一块煤，等待电网自行恢复。"
+  }
+}

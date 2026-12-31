@@ -1,0 +1,1845 @@
+{
+  "037f4c0c3b03bf7e1fb1b219c3bf83ec9732a5aa4fe3cf28cac643464f04e8f4": {
+    "elapsed": 3600.6,
+    "file": "2026-12-16-resources/balance.jsonl",
+    "item": "stack-inserter",
+    "planet": "gleba",
+    "stability": {
+      "average": 5.54,
+      "seconds": 1786.7,
+      "status": "low",
+      "target": 6,
+      "unit": "items",
+      "windows": [
+        5.22,
+        5.89,
+        5.08,
+        5.67,
+        5.81,
+        5.56
+      ]
+    },
+    "target": 6
+  },
+  "057a02cde63519be1be6b743de8edf97eba87127a34991c3dfaa4423fbda412c": {
+    "elapsed": 962.5,
+    "file": "2026-12-15-aquilo/oil.jsonl",
+    "item": "petroleum-gas",
+    "planet": "nauvis",
+    "stability": {
+      "average": 601.04,
+      "seconds": 479.2,
+      "status": "stable",
+      "target": 600,
+      "unit": "fluid",
+      "windows": [
+        610.29,
+        596.36,
+        591.98,
+        607.67,
+        601.22,
+        600.0
+      ]
+    },
+    "target": 600
+  },
+  "08a938885bc8dff48e0f3937ccced8c73c5181beb82a8a9bb2525b85c9fc8063": {
+    "elapsed": 3601.7,
+    "file": "2026-12-16-resources/multi.jsonl",
+    "item": "biochamber",
+    "planet": "gleba",
+    "stability": {
+      "average": 1.91,
+      "seconds": 1792.3,
+      "status": "variable",
+      "target": 2,
+      "unit": "items",
+      "windows": [
+        1.61,
+        2.0,
+        2.41,
+        2.2,
+        2.42,
+        0.81
+      ]
+    },
+    "target": 2
+  },
+  "09b3bbebbf0d4113304d762025f19c00670a252ab03923a3318afbf7347c0751": {
+    "item": "heavy-oil",
+    "planet": "aquilo",
+    "target": 300,
+    "thermal": {
+      "after": 0,
+      "before": 131,
+      "min_c": 103.8,
+      "seconds": 901.9,
+      "towers": 2
+    }
+  },
+  "0deda10db7d472c6e482ce6a73db805ed5368f365effbfbf0ce9d7198b5da13a": {
+    "elapsed": 4500.9,
+    "file": "2026-12-16-resources/throughput.jsonl",
+    "item": "utility-science-pack",
+    "planet": "nauvis",
+    "stability": {
+      "average": 12.63,
+      "seconds": 2238.1,
+      "status": "low",
+      "target": 15,
+      "unit": "items",
+      "windows": [
+        12.12,
+        13.54,
+        12.63,
+        13.82,
+        11.56,
+        12.08
+      ]
+    },
+    "target": 15
+  },
+  "11b07df07144b9507e6482d48eaf417d592d98f7a1ac65704a40a64e6ae169fb": {
+    "elapsed": 963.3,
+    "file": "2026-12-15-aquilo/oil.jsonl",
+    "item": "plastic-bar",
+    "planet": "fulgora",
+    "stability": {
+      "average": 53.82,
+      "seconds": 479.4,
+      "status": "high",
+      "target": 30,
+      "unit": "items",
+      "windows": [
+        55.16,
+        53.76,
+        53.39,
+        55.24,
+        52.79,
+        52.87
+      ]
+    },
+    "target": 30
+  },
+  "26f41816007099e96cfed73db629200763c06b6426b29113339d0f12f7f1edea": {
+    "elapsed": 2103.4,
+    "file": "2026-12-15/L11.jsonl",
+    "item": "supercapacitor",
+    "planet": "fulgora",
+    "stability": {
+      "average": 36.05,
+      "seconds": 1042.0,
+      "status": "high",
+      "target": 20,
+      "unit": "items",
+      "windows": [
+        36.2,
+        36.08,
+        35.86,
+        36.12,
+        36.07,
+        35.95
+      ]
+    },
+    "target": 20
+  },
+  "291b0df606c48156f84a262035ded5b8676c9480aa28f2f715dd73ecdff285b4": {
+    "item": "sulfur",
+    "planet": "aquilo",
+    "target": 30,
+    "thermal": {
+      "after": 0,
+      "before": 136,
+      "min_c": 90.5,
+      "seconds": 901.9,
+      "towers": 1
+    }
+  },
+  "2e4bba3ca902559db8e52413dd80cd52136f8a7de58329eb6c541220c2030bff": {
+    "elapsed": 2100.5,
+    "file": "2026-12-15-aquilo/production.jsonl",
+    "item": "turbo-splitter",
+    "planet": "vulcanus",
+    "stability": {
+      "average": 3.12,
+      "seconds": 1038.0,
+      "status": "stable",
+      "target": 3,
+      "unit": "items",
+      "windows": [
+        3.04,
+        3.08,
+        3.24,
+        3.04,
+        3.32,
+        3.04
+      ]
+    },
+    "target": 3
+  },
+  "3c2eb91e2bfa7b9f629db70ca6f855c5bf046d8da2769505875a908df5abc536": {
+    "elapsed": 3601.6,
+    "file": "2026-12-16-resources/multi.jsonl",
+    "item": "copper-ore",
+    "planet": "gleba",
+    "stability": {
+      "average": 82.68,
+      "seconds": 1792.4,
+      "status": "high",
+      "target": 60,
+      "unit": "items",
+      "windows": [
+        80.47,
+        90.03,
+        77.57,
+        84.47,
+        71.41,
+        92.09
+      ]
+    },
+    "target": 60
+  },
+  "3ec4d5694c75bf48987ac173e101afd1a5e5d18daa0cbd36eb9beac5ff4eb791": {
+    "elapsed": 1201.9,
+    "file": "2026-12-16-resources/first.jsonl",
+    "item": "electromagnetic-science-pack",
+    "metered": [
+      {
+        "elapsed": 4562.0,
+        "file": "2026-12-16-resources/worlds.jsonl",
+        "item": "electromagnetic-science-pack",
+        "limits": {
+          "battery": 53.334,
+          "copper-cable": 71.112,
+          "heavy-oil": 320.988,
+          "holmium-ore": 18.618,
+          "ice": 6.136,
+          "iron-gear-wheel": 82.963,
+          "low-density-structure": 4.741,
+          "stone": 37.457
+        },
+        "planet": "fulgora",
+        "stability": {
+          "average": 17.12,
+          "seconds": 2281.6,
+          "status": "low",
+          "target": 20,
+          "unit": "items",
+          "windows": [
+            17.07,
+            17.35,
+            16.87,
+            17.22,
+            17.47,
+            16.74
+          ]
+        },
+        "target": 20
+      },
+      {
+        "elapsed": 4562.1,
+        "file": "2026-12-16-resources/worlds.jsonl",
+        "item": "electromagnetic-science-pack",
+        "limits": {
+          "battery": 94.81484,
+          "copper-cable": 71.11113,
+          "heavy-oil": 321.0,
+          "holmium-ore": 23.70371,
+          "ice": 118.51855,
+          "iron-gear-wheel": 474.0742,
+          "low-density-structure": 23.70371,
+          "scrap": 2370.371,
+          "stone": 94.81484
+        },
+        "planet": "fulgora",
+        "salvage": {
+          "average": 18.44,
+          "elapsed": 3600.9,
+          "file": "2026-12-16-resources/salvage.jsonl",
+          "processed": 142088,
+          "seconds": 1798.9,
+          "status": "low",
+          "target": 20,
+          "unit": "items",
+          "windows": [
+            17.07,
+            18.26,
+            18.56,
+            19.43,
+            18.93,
+            18.41
+          ]
+        },
+        "scrap": 2370.371,
+        "stability": {
+          "average": 19.96,
+          "seconds": 2281.5,
+          "status": "stable",
+          "target": 20,
+          "unit": "items",
+          "windows": [
+            20.36,
+            19.56,
+            20.02,
+            20.07,
+            19.85,
+            19.9
+          ]
+        },
+        "target": 20
+      }
+    ],
+    "planet": "fulgora",
+    "stability": {
+      "average": 27.18,
+      "seconds": 596.1,
+      "status": "high",
+      "target": 20,
+      "unit": "items",
+      "windows": [
+        27.09,
+        26.91,
+        27.12,
+        27.77,
+        26.64,
+        27.56
+      ]
+    },
+    "target": 20
+  },
+  "3f166421c9e479313dcff921aa2de4752613e4ed1a46302ad6ec0368a2720ca4": {
+    "elapsed": 2101.2,
+    "file": "2026-12-15-aquilo/production.jsonl",
+    "item": "ammonia",
+    "planet": "aquilo",
+    "stability": {
+      "average": 1673.28,
+      "seconds": 1038.1,
+      "status": "high",
+      "target": 300,
+      "unit": "fluid",
+      "windows": [
+        1670.89,
+        1658.91,
+        1693.69,
+        1669.32,
+        1677.42,
+        1670.89
+      ]
+    },
+    "target": 300,
+    "thermal": {
+      "after": 0,
+      "before": 23,
+      "min_c": 964.4,
+      "seconds": 901.9,
+      "towers": 2
+    }
+  },
+  "3f8bf60f6ac11befb893ddf0fe4fe4003dc2fe4dbc5fc7f9361d8e1a4bb054a6": {
+    "elapsed": 2102.3,
+    "file": "2026-12-15-aquilo/production.jsonl",
+    "item": "space-platform-foundation",
+    "planet": "space-platform",
+    "stability": {
+      "average": 5.32,
+      "seconds": 1038.2,
+      "status": "high",
+      "target": 5,
+      "unit": "items",
+      "windows": [
+        5.4,
+        5.13,
+        5.4,
+        5.4,
+        5.16,
+        5.39
+      ]
+    },
+    "target": 5
+  },
+  "42150df1be285b876da8b46b109379d3170106bac0ce89d750ce39d0dc81dca1": {
+    "item": "lubricant",
+    "planet": "aquilo",
+    "target": 120,
+    "thermal": {
+      "after": 0,
+      "before": 26,
+      "min_c": 923.0,
+      "seconds": 901.9,
+      "towers": 1
+    }
+  },
+  "460c149bd18a61dc933ef237e0db2ac97ee546d9435420b8e89ad24796444390": {
+    "elapsed": 1202.0,
+    "file": "2026-12-16-resources/first.jsonl",
+    "item": "plastic-bar",
+    "planet": "fulgora",
+    "stability": {
+      "average": 79.92,
+      "seconds": 596.1,
+      "status": "high",
+      "target": 60,
+      "unit": "items",
+      "windows": [
+        77.48,
+        83.48,
+        81.3,
+        78.95,
+        81.17,
+        76.81
+      ]
+    },
+    "target": 60
+  },
+  "47c7132e345061071ee0db0890b76ffd60b5ae98c84a9bd7b2b05c91b1924a06": {
+    "elapsed": 2103.4,
+    "file": "2026-12-15/L11.jsonl",
+    "item": "electromagnetic-science-pack",
+    "planet": "fulgora",
+    "stability": {
+      "average": 27.06,
+      "seconds": 1042.0,
+      "status": "high",
+      "target": 20,
+      "unit": "items",
+      "windows": [
+        27.32,
+        26.98,
+        26.72,
+        27.0,
+        26.71,
+        27.65
+      ]
+    },
+    "target": 20
+  },
+  "484779622625e29365933b0133e33009994cc6b8c0db3056da1038fddb71317b": {
+    "elapsed": 963.4,
+    "file": "2026-12-15-aquilo/oil.jsonl",
+    "item": "sulfur",
+    "planet": "fulgora",
+    "stability": {
+      "average": 36.04,
+      "seconds": 479.4,
+      "status": "high",
+      "target": 30,
+      "unit": "items",
+      "windows": [
+        37.74,
+        34.87,
+        37.08,
+        34.99,
+        36.66,
+        34.78
+      ]
+    },
+    "target": 30
+  },
+  "49c8efeca2de051e587c07a0d34a46b99b7300cb5526bcdad3d9e37414718092": {
+    "elapsed": 3602.0,
+    "file": "2026-12-16-resources/multi.jsonl",
+    "item": "cryogenic-science-pack",
+    "planet": "aquilo",
+    "stability": {
+      "average": 24.0,
+      "seconds": 1792.3,
+      "status": "high",
+      "target": 20,
+      "unit": "items",
+      "windows": [
+        23.88,
+        24.01,
+        24.11,
+        24.02,
+        23.8,
+        24.19
+      ]
+    },
+    "target": 20
+  },
+  "4aa20ca8db3f1c15df207ae96e8465ba9d1d230b81230d38b90236eaef0abd3c": {
+    "elapsed": 963.0,
+    "file": "2026-12-15-aquilo/oil.jsonl",
+    "item": "plastic-bar",
+    "planet": "nauvis",
+    "stability": {
+      "average": 54.08,
+      "seconds": 479.3,
+      "status": "high",
+      "target": 30,
+      "unit": "items",
+      "windows": [
+        55.16,
+        53.87,
+        54.76,
+        53.4,
+        52.79,
+        54.31
+      ]
+    },
+    "target": 30
+  },
+  "4b2a5e6f6164feb5f7aa9c4a30e5d8797bd27e07c1564031e27d499174f2046c": {
+    "elapsed": 2101.9,
+    "file": "2026-12-15-aquilo/production.jsonl",
+    "item": "plastic-bar",
+    "planet": "aquilo",
+    "stability": {
+      "average": 240.17,
+      "seconds": 1038.2,
+      "status": "high",
+      "target": 60,
+      "unit": "items",
+      "windows": [
+        240.34,
+        240.8,
+        238.92,
+        240.45,
+        240.37,
+        240.11
+      ]
+    },
+    "target": 60,
+    "thermal": {
+      "after": 0,
+      "before": 31,
+      "min_c": 812.2,
+      "seconds": 901.9,
+      "towers": 2
+    }
+  },
+  "4fd871786c552d28b536ad20046088b4aee8473d51342bd89e48b863f9db3ebc": {
+    "elapsed": 4561.8,
+    "file": "2026-12-16-resources/worlds.jsonl",
+    "item": "space-science-pack",
+    "planet": "space-platform",
+    "stability": {
+      "average": 29.98,
+      "seconds": 2281.6,
+      "status": "stable",
+      "target": 30,
+      "unit": "items",
+      "windows": [
+        29.77,
+        29.96,
+        29.95,
+        30.02,
+        30.01,
+        30.16
+      ]
+    },
+    "target": 30
+  },
+  "5730d6720b254b00e5c50a8499df9f2894278705a408943d1ac3b772ee2d4f22": {
+    "elapsed": 2102.2,
+    "file": "2026-12-15-aquilo/production.jsonl",
+    "item": "lithium",
+    "planet": "aquilo",
+    "stability": {
+      "average": 30.05,
+      "seconds": 1038.2,
+      "status": "stable",
+      "target": 30,
+      "unit": "items",
+      "windows": [
+        30.38,
+        30.46,
+        29.15,
+        30.39,
+        29.49,
+        30.34
+      ]
+    },
+    "target": 30,
+    "thermal": {
+      "after": 0,
+      "before": 66,
+      "min_c": 477.7,
+      "seconds": 901.9,
+      "towers": 2
+    }
+  },
+  "577af238bca15cd46b21aeff5052846a42ca80ce75d844d672d023f37a582d0e": {
+    "elapsed": 4501.2,
+    "file": "2026-12-16-resources/throughput.jsonl",
+    "item": "stack-inserter",
+    "planet": "gleba",
+    "stability": {
+      "average": 3.46,
+      "seconds": 2238.2,
+      "status": "low",
+      "target": 6,
+      "unit": "items",
+      "windows": [
+        4.04,
+        3.22,
+        3.24,
+        3.65,
+        3.69,
+        2.9
+      ]
+    },
+    "target": 6
+  },
+  "57de7378f92e9937bc1778b703a93c845670b08d06a2424f7d1af8a22728f73d": {
+    "elapsed": 3602.3,
+    "file": "2026-12-16-resources/verify45.jsonl",
+    "item": "iron-bacteria",
+    "planet": "gleba",
+    "stability": {
+      "average": 118.16,
+      "seconds": 1797.5,
+      "status": "high",
+      "target": 60,
+      "unit": "items",
+      "windows": [
+        120.0,
+        114.57,
+        113.05,
+        116.23,
+        123.31,
+        121.85
+      ]
+    },
+    "target": 60
+  },
+  "5f65283d6e51d4efccf2cfc68a69a6a6665d6dd4035612de0e68d5843a0ebaba": {
+    "elapsed": 963.1,
+    "file": "2026-12-15-aquilo/oil.jsonl",
+    "item": "petroleum-gas",
+    "planet": "fulgora",
+    "stability": {
+      "average": 540.75,
+      "seconds": 479.3,
+      "status": "high",
+      "target": 300,
+      "unit": "fluid",
+      "windows": [
+        555.24,
+        524.17,
+        566.08,
+        538.62,
+        527.9,
+        532.69
+      ]
+    },
+    "target": 300
+  },
+  "69be1a0d1f72bc0677bfceb75ee34c6ab0b6703395ae3c321b8e5011d8bed5f5": {
+    "elapsed": 3601.5,
+    "file": "2026-12-16-resources/multi.jsonl",
+    "item": "iron-ore",
+    "planet": "gleba",
+    "stability": {
+      "average": 81.14,
+      "seconds": 1792.4,
+      "status": "high",
+      "target": 60,
+      "unit": "items",
+      "windows": [
+        81.67,
+        80.62,
+        80.78,
+        89.27,
+        82.51,
+        71.94
+      ]
+    },
+    "target": 60
+  },
+  "6c444fee10cb0c4d8f906a12e26e17b64e11a11e98e4e53c31463f196be05e80": {
+    "elapsed": 1202.2,
+    "file": "2026-12-16-resources/first.jsonl",
+    "item": "water",
+    "metered": [
+      {
+        "elapsed": 2401.5,
+        "file": "2026-12-16-resources/metered1.jsonl",
+        "item": "water",
+        "limits": {
+          "calcite": 6.667,
+          "sulfuric-acid": 666.667
+        },
+        "planet": "vulcanus",
+        "stability": {
+          "average": 599.42,
+          "seconds": 1198.2,
+          "status": "stable",
+          "target": 600,
+          "unit": "fluid",
+          "windows": [
+            580.69,
+            591.65,
+            614.09,
+            580.55,
+            602.43,
+            626.74
+          ]
+        },
+        "target": 600
+      }
+    ],
+    "planet": "vulcanus",
+    "stability": {
+      "average": 5399.24,
+      "seconds": 596.1,
+      "status": "high",
+      "target": 600,
+      "unit": "fluid",
+      "windows": [
+        5442.52,
+        5387.64,
+        5376.9,
+        5395.27,
+        5413.95,
+        5382.41
+      ]
+    },
+    "target": 600
+  },
+  "725038e82035ddb50739d4bef7390ef79097866c352c002a7a759feb071b4e79": {
+    "elapsed": 962.5,
+    "file": "2026-12-15-aquilo/oil.jsonl",
+    "item": "petroleum-gas",
+    "planet": "aquilo",
+    "stability": {
+      "average": 539.81,
+      "seconds": 479.2,
+      "status": "high",
+      "target": 300,
+      "unit": "fluid",
+      "windows": [
+        523.11,
+        556.36,
+        532.78,
+        538.62,
+        527.9,
+        558.84
+      ]
+    },
+    "target": 300
+  },
+  "7399aa552cfe2814d1608628bdbee4266b519b01bbc0b223cce821b0beb2a856": {
+    "elapsed": 1202.0,
+    "file": "2026-12-16-resources/first.jsonl",
+    "item": "water",
+    "metered": [
+      {
+        "elapsed": 2401.4,
+        "file": "2026-12-16-resources/metered1.jsonl",
+        "item": "water",
+        "limits": {
+          "ice": 30.001
+        },
+        "planet": "fulgora",
+        "stability": {
+          "average": 599.83,
+          "seconds": 1198.3,
+          "status": "stable",
+          "target": 600,
+          "unit": "fluid",
+          "windows": [
+            598.29,
+            600.78,
+            599.26,
+            602.05,
+            593.69,
+            605.3
+          ]
+        },
+        "target": 600
+      }
+    ],
+    "planet": "fulgora",
+    "stability": {
+      "average": 1199.83,
+      "seconds": 596.1,
+      "status": "high",
+      "target": 600,
+      "unit": "fluid",
+      "windows": [
+        1196.85,
+        1197.25,
+        1207.19,
+        1200.0,
+        1202.07,
+        1196.09
+      ]
+    },
+    "target": 600
+  },
+  "775ff8589e8fbd933129860dc9bd1d697fd41a05702d04ddb251ad4369907a53": {
+    "elapsed": 2101.8,
+    "file": "2026-12-15-aquilo/production.jsonl",
+    "item": "light-oil",
+    "planet": "aquilo",
+    "stability": {
+      "average": 899.78,
+      "seconds": 1038.2,
+      "status": "high",
+      "target": 300,
+      "unit": "fluid",
+      "windows": [
+        901.27,
+        892.73,
+        906.75,
+        901.69,
+        895.85,
+        900.42
+      ]
+    },
+    "target": 300,
+    "thermal": {
+      "after": 0,
+      "before": 66,
+      "min_c": 295.3,
+      "seconds": 901.9,
+      "towers": 1
+    }
+  },
+  "79a2bbf90183c00464ba98fe1ef8c7eb9255def0426666ae759571d4a4452dc4": {
+    "elapsed": 3602.5,
+    "file": "2026-12-16-resources/verify45.jsonl",
+    "item": "battery",
+    "planet": "aquilo",
+    "stability": {
+      "average": 30.01,
+      "seconds": 1797.6,
+      "status": "stable",
+      "target": 30,
+      "unit": "items",
+      "windows": [
+        30.0,
+        30.02,
+        30.08,
+        29.87,
+        30.03,
+        30.05
+      ]
+    },
+    "target": 30
+  },
+  "7ca596e2b6ed5dedbff2327f05ca315feb4fe7400f59509698b91ead007f5302": {
+    "elapsed": 3001.8,
+    "file": "2026-12-16-resources/branch.jsonl",
+    "item": "iron-plate",
+    "planet": "gleba",
+    "stability": {
+      "average": 74.34,
+      "seconds": 1487.6,
+      "status": "high",
+      "target": 60,
+      "unit": "items",
+      "windows": [
+        74.86,
+        73.42,
+        75.01,
+        74.98,
+        74.89,
+        72.74
+      ]
+    },
+    "target": 60
+  },
+  "7d427e4f284d0f9f2eced06f348623ae7c3bb8ab316a4501e7f6461666242755": {
+    "elapsed": 963.0,
+    "file": "2026-12-15-aquilo/oil.jsonl",
+    "item": "sulfur",
+    "planet": "nauvis",
+    "stability": {
+      "average": 35.8,
+      "seconds": 479.3,
+      "status": "high",
+      "target": 30,
+      "unit": "items",
+      "windows": [
+        36.29,
+        36.4,
+        35.52,
+        36.83,
+        35.19,
+        34.82
+      ]
+    },
+    "target": 30
+  },
+  "7d57c07b623fe920dd3207f69eb413c5adfacca88f8159ec95a2a76dc1998c26": {
+    "elapsed": 2101.6,
+    "file": "2026-12-15-aquilo/production.jsonl",
+    "item": "lubricant",
+    "planet": "aquilo",
+    "stability": {
+      "average": 599.86,
+      "seconds": 1038.2,
+      "status": "high",
+      "target": 120,
+      "unit": "fluid",
+      "windows": [
+        600.84,
+        598.57,
+        600.9,
+        601.13,
+        597.23,
+        600.28
+      ]
+    },
+    "target": 120,
+    "thermal": {
+      "after": 0,
+      "before": 15,
+      "min_c": 988.8,
+      "seconds": 901.9,
+      "towers": 1
+    }
+  },
+  "86abd1a2740e077a3143570cd58805ff7734e71cd7593e1b72eb00cf1e2d63cd": {
+    "elapsed": 2102.1,
+    "file": "2026-12-15-aquilo/production.jsonl",
+    "item": "battery",
+    "planet": "aquilo",
+    "stability": {
+      "average": 29.99,
+      "seconds": 1038.3,
+      "status": "stable",
+      "target": 30,
+      "unit": "items",
+      "windows": [
+        30.04,
+        30.1,
+        29.87,
+        30.06,
+        29.86,
+        30.0
+      ]
+    },
+    "target": 30,
+    "thermal": {
+      "after": 0,
+      "before": 32,
+      "min_c": 812.4,
+      "seconds": 901.9,
+      "towers": 2
+    }
+  },
+  "895b15e79b1f2fe48948c918d1fcb09e4c2c11026819f7271675baa958e6012f": {
+    "elapsed": 2102.2,
+    "file": "2026-12-15-aquilo/production.jsonl",
+    "item": "lithium-plate",
+    "planet": "aquilo",
+    "stability": {
+      "average": 29.93,
+      "seconds": 1038.2,
+      "status": "high",
+      "target": 20,
+      "unit": "items",
+      "windows": [
+        30.04,
+        29.77,
+        30.22,
+        30.06,
+        29.86,
+        29.66
+      ]
+    },
+    "target": 20,
+    "thermal": {
+      "after": 0,
+      "before": 90,
+      "min_c": 374.6,
+      "seconds": 901.9,
+      "towers": 2
+    }
+  },
+  "8a7c8f9385d3b42107638c243d25e8b49fa134f5fa51a42899e032c077a1aeb6": {
+    "elapsed": 2101.7,
+    "file": "2026-12-15-aquilo/production.jsonl",
+    "item": "heavy-oil",
+    "planet": "aquilo",
+    "stability": {
+      "average": 299.06,
+      "seconds": 1038.2,
+      "status": "stable",
+      "target": 300,
+      "unit": "fluid",
+      "windows": [
+        295.36,
+        299.29,
+        305.85,
+        295.5,
+        304.15,
+        295.08
+      ]
+    },
+    "target": 300,
+    "thermal": {
+      "after": 0,
+      "before": 90,
+      "min_c": 196.4,
+      "seconds": 901.9,
+      "towers": 2
+    }
+  },
+  "94e3e218427623d772e9d70b4a3e7cfc1d486d2cc715915121f126b5b3b270f8": {
+    "elapsed": 3601.8,
+    "file": "2026-12-16-resources/multi.jsonl",
+    "item": "agricultural-science-pack",
+    "planet": "gleba",
+    "stability": {
+      "average": 39.7,
+      "seconds": 1792.3,
+      "status": "stable",
+      "target": 40,
+      "unit": "items",
+      "windows": [
+        39.74,
+        40.61,
+        37.98,
+        39.83,
+        40.34,
+        39.71
+      ]
+    },
+    "target": 40
+  },
+  "98c8954777289ed8cac703612f89374e4f06b4a220d0aafe2107284b3d6fb90b": {
+    "elapsed": 1202.4,
+    "file": "2026-12-16-resources/first.jsonl",
+    "item": "water",
+    "metered": [
+      {
+        "elapsed": 2401.7,
+        "file": "2026-12-16-resources/metered1.jsonl",
+        "item": "water",
+        "limits": {
+          "oxide-asteroid-chunk": 4.201
+        },
+        "planet": "space-platform",
+        "stability": {
+          "average": 666.06,
+          "seconds": 1198.1,
+          "status": "high",
+          "target": 600,
+          "unit": "fluid",
+          "windows": [
+            586.56,
+            463.1,
+            747.28,
+            762.43,
+            616.98,
+            817.83
+          ]
+        },
+        "target": 600
+      }
+    ],
+    "planet": "space-platform",
+    "stability": {
+      "average": 1199.91,
+      "seconds": 596.1,
+      "status": "high",
+      "target": 600,
+      "unit": "fluid",
+      "windows": [
+        1197.35,
+        1197.25,
+        1205.66,
+        1200.0,
+        1191.19,
+        1207.82
+      ]
+    },
+    "target": 600
+  },
+  "9f137b1c036f7f84f68fa0ed40217d71d3e1b5985e6c6f00e3eeb73a79315e59": {
+    "item": "water",
+    "planet": "aquilo",
+    "target": 600,
+    "thermal": {
+      "after": 0,
+      "before": 58,
+      "min_c": 324.9,
+      "seconds": 901.9,
+      "towers": 1
+    }
+  },
+  "a0060d502ce0bb31bb1767938cc37b7ec4f042f3df8c5a278ecea081b17a0172": {
+    "item": "lithium",
+    "planet": "aquilo",
+    "target": 30,
+    "thermal": {
+      "after": 0,
+      "before": 161,
+      "min_c": 102.1,
+      "seconds": 901.9,
+      "towers": 2
+    }
+  },
+  "a4541f0606b5d99cb4dbc383eae8cf8c309a18ca3a796fba264ddbd289d1146e": {
+    "elapsed": 962.3,
+    "file": "2026-12-15-aquilo/oil.jsonl",
+    "item": "petroleum-gas",
+    "planet": "aquilo",
+    "stability": {
+      "average": 540.94,
+      "seconds": 479.2,
+      "status": "high",
+      "target": 300,
+      "unit": "fluid",
+      "windows": [
+        523.11,
+        556.93,
+        533.33,
+        537.24,
+        527.9,
+        565.12
+      ]
+    },
+    "target": 300,
+    "thermal": {
+      "after": 0,
+      "before": 19,
+      "min_c": 764.1,
+      "seconds": 601.0,
+      "towers": 1
+    }
+  },
+  "a5bbd6164254181f7a44586517d40592f83ca0ff0ea398cbe055fb589c922f07": {
+    "elapsed": 2101.3,
+    "file": "2026-12-15-aquilo/production.jsonl",
+    "item": "sulfur",
+    "planet": "aquilo",
+    "stability": {
+      "average": 79.99,
+      "seconds": 1038.1,
+      "status": "high",
+      "target": 30,
+      "unit": "items",
+      "windows": [
+        80.34,
+        80.04,
+        79.88,
+        79.7,
+        80.37,
+        79.66
+      ]
+    },
+    "target": 30,
+    "thermal": {
+      "after": 0,
+      "before": 73,
+      "min_c": 229.9,
+      "seconds": 901.9,
+      "towers": 1
+    }
+  },
+  "ab80dbeb44d3f1892c354c9f037870a872daf693ccbc3d63abbe31d7d936b81e": {
+    "metered": [
+      {
+        "elapsed": 4201.6,
+        "file": "2026-12-16-resources/gated.jsonl",
+        "item": "electromagnetic-science-pack",
+        "limits": {
+          "battery": 213.33336,
+          "copper-cable": 160.00001999999998,
+          "heavy-oil": 722.223,
+          "holmium-ore": 53.33334,
+          "ice": 266.6667,
+          "iron-gear-wheel": 1066.6668,
+          "low-density-structure": 53.33334,
+          "scrap": 5333.334,
+          "stone": 213.33336
+        },
+        "planet": "fulgora",
+        "salvage": {
+          "average": 45.08,
+          "elapsed": 4201.4,
+          "file": "2026-12-16-resources/gated.jsonl",
+          "processed": 373151,
+          "seconds": 2092.4,
+          "status": "stable",
+          "target": 45,
+          "unit": "items",
+          "windows": [
+            45.08,
+            44.25,
+            45.21,
+            44.69,
+            45.23,
+            46.02
+          ]
+        },
+        "scrap": 5333.334,
+        "stability": {
+          "average": 44.97,
+          "seconds": 2092.1,
+          "status": "stable",
+          "target": 45,
+          "unit": "items",
+          "windows": [
+            45.1,
+            45.11,
+            44.86,
+            45.03,
+            45.05,
+            44.66
+          ]
+        },
+        "target": 45
+      }
+    ]
+  },
+  "ac14771a0968cc281fa98395f84e93733ba3aff5e6750d25283a4fd029cf80ab": {
+    "elapsed": 962.6,
+    "file": "2026-12-15-aquilo/oil.jsonl",
+    "item": "petroleum-gas",
+    "planet": "vulcanus",
+    "stability": {
+      "average": 300.52,
+      "seconds": 479.2,
+      "status": "high",
+      "target": 200,
+      "unit": "fluid",
+      "windows": [
+        305.15,
+        290.91,
+        310.79,
+        313.04,
+        293.28,
+        293.02
+      ]
+    },
+    "target": 200
+  },
+  "ad551f94deefcbbb7149ce3b53de2badf1ddd41aa4e447be6f20434d59201997": {
+    "elapsed": 3001.4,
+    "file": "2026-12-16-resources/branch.jsonl",
+    "item": "turbo-splitter",
+    "planet": "vulcanus",
+    "stability": {
+      "average": 3.15,
+      "seconds": 1487.6,
+      "status": "variable",
+      "target": 3,
+      "unit": "items",
+      "windows": [
+        3.34,
+        3.29,
+        2.86,
+        3.31,
+        3.1,
+        2.97
+      ]
+    },
+    "target": 3
+  },
+  "b5bf86973d32ded66580bee3ae25a73b6968cf859e74b0cd78376122bf1f4079": {
+    "elapsed": 3602.1,
+    "file": "2026-12-16-resources/verify45.jsonl",
+    "item": "carbon-fiber",
+    "planet": "gleba",
+    "stability": {
+      "average": 22.5,
+      "seconds": 1797.5,
+      "status": "high",
+      "target": 20,
+      "unit": "items",
+      "windows": [
+        22.36,
+        22.91,
+        22.26,
+        22.39,
+        22.67,
+        22.39
+      ]
+    },
+    "target": 20
+  },
+  "b667f826c07510484f8fb6d25b3da3d94e82a20418aed7a92126e9ac7b44c587": {
+    "elapsed": 962.4,
+    "file": "2026-12-15-aquilo/oil.jsonl",
+    "item": "petroleum-gas",
+    "planet": "aquilo",
+    "stability": {
+      "average": 540.94,
+      "seconds": 479.2,
+      "status": "high",
+      "target": 300,
+      "unit": "fluid",
+      "windows": [
+        523.11,
+        556.36,
+        533.88,
+        537.24,
+        527.9,
+        565.12
+      ]
+    },
+    "target": 300,
+    "thermal": {
+      "after": 0,
+      "before": 30,
+      "min_c": 495.4,
+      "seconds": 601.0,
+      "towers": 1
+    }
+  },
+  "bbb8ff3a3f0d8ec258c633db089ce2474a7de33d7efecd5db8ddc97030fae44d": {
+    "item": "water",
+    "planet": "aquilo",
+    "target": 600,
+    "thermal": {
+      "after": 0,
+      "before": 44,
+      "min_c": 283.6,
+      "seconds": 601.0,
+      "towers": 1
+    }
+  },
+  "c6fc71321e385c9cba60be9fcccbe907598e1b88f868889ba9fc27e77d10783d": {
+    "item": "heavy-oil",
+    "planet": "aquilo",
+    "target": 300,
+    "thermal": {
+      "after": 0,
+      "before": 91,
+      "min_c": 111.4,
+      "seconds": 601.0,
+      "towers": 2
+    }
+  },
+  "c700a7df0206ea37945eee15155887d92121d32890455fb762c423fe78ce767d": {
+    "item": "ammonia",
+    "planet": "aquilo",
+    "target": 300,
+    "thermal": {
+      "after": 0,
+      "before": 34,
+      "min_c": 575.6,
+      "seconds": 901.9,
+      "towers": 1
+    }
+  },
+  "cf0e2dc2f90036858861d07cb4736d1df142ba380918dce5d18983fd4fdeeff2": {
+    "elapsed": 962.9,
+    "file": "2026-12-15-aquilo/oil.jsonl",
+    "item": "petroleum-gas",
+    "planet": "nauvis",
+    "stability": {
+      "average": 535.12,
+      "seconds": 479.3,
+      "status": "high",
+      "target": 300,
+      "unit": "fluid",
+      "windows": [
+        523.11,
+        556.36,
+        532.78,
+        538.62,
+        527.9,
+        532.69
+      ]
+    },
+    "target": 300
+  },
+  "d4fd890c2b130c351768db34a875293c304a7a108c48d3b4ebaf60b87b49b77e": {
+    "elapsed": 3601.7,
+    "file": "2026-12-16-resources/verify45.jsonl",
+    "item": "electromagnetic-science-pack",
+    "metered": [
+      {
+        "elapsed": 3601.8,
+        "file": "2026-12-16-resources/verify45.jsonl",
+        "item": "electromagnetic-science-pack",
+        "limits": {
+          "battery": 120.001,
+          "copper-cable": 160.001,
+          "heavy-oil": 722.223,
+          "holmium-ore": 41.889,
+          "ice": 13.806,
+          "iron-gear-wheel": 186.667,
+          "low-density-structure": 10.667,
+          "stone": 84.278
+        },
+        "planet": "fulgora",
+        "stability": {
+          "average": 44.26,
+          "seconds": 1797.7,
+          "status": "variable",
+          "target": 45,
+          "unit": "items",
+          "windows": [
+            45.74,
+            44.62,
+            46.12,
+            44.97,
+            37.21,
+            46.95
+          ]
+        },
+        "target": 45
+      },
+      {
+        "elapsed": 3601.9,
+        "file": "2026-12-16-resources/verify45.jsonl",
+        "item": "electromagnetic-science-pack",
+        "limits": {
+          "battery": 144.001,
+          "copper-cable": 192.001,
+          "heavy-oil": 866.667,
+          "holmium-ore": 50.267,
+          "ice": 16.567,
+          "iron-gear-wheel": 224.001,
+          "low-density-structure": 12.801,
+          "stone": 101.134
+        },
+        "planet": "fulgora",
+        "stability": {
+          "average": 51.54,
+          "seconds": 1797.6,
+          "status": "high",
+          "target": 45,
+          "unit": "items",
+          "windows": [
+            51.99,
+            51.51,
+            51.54,
+            51.03,
+            51.13,
+            52.02
+          ]
+        },
+        "target": 45
+      },
+      {
+        "elapsed": 3601.9,
+        "file": "2026-12-16-resources/verify45.jsonl",
+        "item": "electromagnetic-science-pack",
+        "limits": {
+          "battery": 213.33336,
+          "copper-cable": 160.00001999999998,
+          "heavy-oil": 722.223,
+          "holmium-ore": 53.33334,
+          "ice": 266.6667,
+          "iron-gear-wheel": 1066.6668,
+          "low-density-structure": 53.33334,
+          "scrap": 5333.334,
+          "stone": 213.33336
+        },
+        "planet": "fulgora",
+        "salvage": {
+          "average": 45.12,
+          "elapsed": 3600.9,
+          "file": "2026-12-16-resources/salvage.jsonl",
+          "processed": 319699,
+          "seconds": 1799.2,
+          "status": "stable",
+          "target": 45,
+          "unit": "items",
+          "windows": [
+            45.19,
+            45.06,
+            45.31,
+            44.42,
+            45.35,
+            45.4
+          ]
+        },
+        "scrap": 5333.334,
+        "stability": {
+          "average": 44.9,
+          "seconds": 1797.5,
+          "status": "stable",
+          "target": 45,
+          "unit": "items",
+          "windows": [
+            44.53,
+            45.59,
+            44.72,
+            44.97,
+            45.36,
+            44.17
+          ]
+        },
+        "target": 45
+      }
+    ],
+    "planet": "fulgora",
+    "stability": {
+      "average": 51.1,
+      "seconds": 1797.8,
+      "status": "high",
+      "target": 45,
+      "unit": "items",
+      "windows": [
+        50.98,
+        51.15,
+        50.93,
+        51.82,
+        50.95,
+        50.77
+      ]
+    },
+    "target": 45
+  },
+  "dc33f506fecb0915539b125ee570c6797e0f5432e94291ed210637f51b2c97b4": {
+    "elapsed": 4500.9,
+    "file": "2026-12-16-resources/throughput.jsonl",
+    "item": "utility-science-pack",
+    "planet": "nauvis",
+    "stability": {
+      "average": 13.83,
+      "seconds": 2238.1,
+      "status": "low",
+      "target": 15,
+      "unit": "items",
+      "windows": [
+        14.06,
+        14.5,
+        14.1,
+        11.91,
+        13.48,
+        14.98
+      ]
+    },
+    "target": 15
+  },
+  "df3b45f5037954edd654ff8be9a4e280bb9afbdbd8ef8c65fbd8df4e4cd3df3d": {
+    "item": "ice",
+    "planet": "aquilo",
+    "target": 30,
+    "thermal": {
+      "after": 0,
+      "before": 55,
+      "min_c": 487.2,
+      "seconds": 901.9,
+      "towers": 2
+    }
+  },
+  "e04a9a3035d1a2244f42efa928fe720d016b9f2a9d538280aab11a3ca6fd3164": {
+    "elapsed": 2100.9,
+    "file": "2026-12-15-aquilo/production.jsonl",
+    "item": "utility-science-pack",
+    "planet": "nauvis",
+    "stability": {
+      "average": 29.65,
+      "seconds": 1038.2,
+      "status": "stable",
+      "target": 30,
+      "unit": "items",
+      "windows": [
+        28.34,
+        30.8,
+        29.17,
+        30.35,
+        30.97,
+        28.35
+      ]
+    },
+    "target": 30
+  },
+  "e0b6c3bed3762a1fe08688d87a471bc6a824983b3e0ec3ee0bc52fd53472ea3e": {
+    "elapsed": 2101.1,
+    "file": "2026-12-15-aquilo/production.jsonl",
+    "item": "water",
+    "metered": [
+      {
+        "elapsed": 2401.6,
+        "file": "2026-12-16-resources/metered1.jsonl",
+        "item": "water",
+        "limits": {
+          "ammoniacal-solution": 300.001
+        },
+        "planet": "aquilo",
+        "stability": {
+          "average": 597.91,
+          "seconds": 1198.1,
+          "status": "stable",
+          "target": 600,
+          "unit": "fluid",
+          "windows": [
+            592.42,
+            594.78,
+            604.94,
+            602.3,
+            599.51,
+            593.45
+          ]
+        },
+        "target": 600
+      }
+    ],
+    "planet": "aquilo",
+    "stability": {
+      "average": 1199.9,
+      "seconds": 1038.1,
+      "status": "high",
+      "target": 600,
+      "unit": "fluid",
+      "windows": [
+        1201.69,
+        1197.72,
+        1203.0,
+        1200.55,
+        1194.48,
+        1201.69
+      ]
+    },
+    "target": 600,
+    "thermal": {
+      "after": 0,
+      "before": 43,
+      "min_c": 442.0,
+      "seconds": 901.9,
+      "towers": 1
+    }
+  },
+  "e1cd2af4263fd6201ec14d34253b2cc01c49b0499b4f3c2f9827779d600bf1f4": {
+    "elapsed": 2101.0,
+    "file": "2026-12-15-aquilo/production.jsonl",
+    "item": "ice",
+    "planet": "aquilo",
+    "stability": {
+      "average": 167.62,
+      "seconds": 1038.1,
+      "status": "high",
+      "target": 30,
+      "unit": "items",
+      "windows": [
+        167.43,
+        168.37,
+        167.12,
+        167.27,
+        166.64,
+        168.78
+      ]
+    },
+    "target": 30,
+    "thermal": {
+      "after": 0,
+      "before": 23,
+      "min_c": 964.5,
+      "seconds": 901.9,
+      "towers": 2
+    }
+  },
+  "e4e4c603f85fbe58de03aa1affa023f4fa63a9f9be5a56abd39472d2912581ad": {
+    "elapsed": 1202.1,
+    "file": "2026-12-16-resources/first.jsonl",
+    "item": "iron-plate",
+    "planet": "fulgora",
+    "stability": {
+      "average": 225.77,
+      "seconds": 596.1,
+      "status": "high",
+      "target": 60,
+      "unit": "items",
+      "windows": [
+        227.4,
+        224.62,
+        205.71,
+        211.39,
+        241.24,
+        243.32
+      ]
+    },
+    "target": 60
+  },
+  "e871cea3fa8665c367f64393db6fc62be43c242c1207d7815321cb6a8ab175f7": {
+    "elapsed": 2101.2,
+    "file": "2026-12-15-aquilo/production.jsonl",
+    "item": "solid-fuel",
+    "planet": "aquilo",
+    "stability": {
+      "average": 60.0,
+      "seconds": 1038.1,
+      "status": "high",
+      "target": 30,
+      "unit": "items",
+      "windows": [
+        59.75,
+        60.2,
+        60.09,
+        60.11,
+        59.72,
+        60.08
+      ]
+    },
+    "target": 30,
+    "thermal": {
+      "after": 0,
+      "before": 16,
+      "min_c": 983.8,
+      "seconds": 901.9,
+      "towers": 1
+    }
+  },
+  "f0db3b27b010e9c707662ae56198680b78e3a07204189554ae6560d9aa424843": {
+    "elapsed": 2100.6,
+    "file": "2026-12-15-aquilo/production.jsonl",
+    "item": "utility-science-pack",
+    "planet": "nauvis",
+    "stability": {
+      "average": 14.91,
+      "seconds": 1038.0,
+      "status": "stable",
+      "target": 15,
+      "unit": "items",
+      "windows": [
+        15.18,
+        15.4,
+        15.13,
+        14.16,
+        15.48,
+        14.19
+      ]
+    },
+    "target": 15
+  },
+  "f3485c093f7d60ab5406e9b39bd84740526027e362f634205fd62fbe0aca59ef": {
+    "item": "solid-fuel",
+    "planet": "aquilo",
+    "target": 30,
+    "thermal": {
+      "after": 0,
+      "before": 46,
+      "min_c": 552.9,
+      "seconds": 901.9,
+      "towers": 1
+    }
+  },
+  "f3823881a7bedea1e3bf8b9ab78b0b6e48a249032cb0006e7d2568eb1a76b926": {
+    "elapsed": 3001.9,
+    "file": "2026-12-16-resources/branch.jsonl",
+    "item": "quantum-processor",
+    "planet": "aquilo",
+    "stability": {
+      "average": 6.01,
+      "seconds": 1487.6,
+      "status": "stable",
+      "target": 6,
+      "unit": "items",
+      "windows": [
+        6.2,
+        6.07,
+        5.74,
+        5.91,
+        6.2,
+        5.94
+      ]
+    },
+    "target": 6
+  },
+  "f9e8d7f6f6cb9c19b446517c14d66e5241ee677284fe2fd073672f566721c29a": {
+    "metered": [
+      {
+        "elapsed": 4201.5,
+        "file": "2026-12-16-resources/gated.jsonl",
+        "item": "electromagnetic-science-pack",
+        "limits": {
+          "battery": 94.81484,
+          "copper-cable": 71.11113,
+          "heavy-oil": 320.988,
+          "holmium-ore": 23.70371,
+          "ice": 118.51855,
+          "iron-gear-wheel": 474.0742,
+          "low-density-structure": 23.70371,
+          "scrap": 2370.371,
+          "stone": 94.81484
+        },
+        "planet": "fulgora",
+        "salvage": {
+          "average": 20.1,
+          "elapsed": 4201.4,
+          "file": "2026-12-16-resources/gated.jsonl",
+          "processed": 165844,
+          "seconds": 2092.7,
+          "status": "stable",
+          "target": 20,
+          "unit": "items",
+          "windows": [
+            20.22,
+            19.64,
+            19.92,
+            20.03,
+            20.48,
+            20.3
+          ]
+        },
+        "scrap": 2370.371,
+        "stability": {
+          "average": 20.07,
+          "seconds": 2092.3,
+          "status": "stable",
+          "target": 20,
+          "unit": "items",
+          "windows": [
+            20.38,
+            19.65,
+            20.09,
+            20.55,
+            19.97,
+            19.81
+          ]
+        },
+        "target": 20
+      }
+    ]
+  },
+  "fa34bcbbe6dbf5e92acdd6bf408d33daac573fcd61706580e2c2687e959752a6": {
+    "elapsed": 2100.8,
+    "file": "2026-12-15-aquilo/production.jsonl",
+    "item": "turbo-splitter",
+    "planet": "vulcanus",
+    "stability": {
+      "average": 6.42,
+      "seconds": 1038.2,
+      "status": "high",
+      "target": 6,
+      "unit": "items",
+      "windows": [
+        6.07,
+        6.5,
+        6.48,
+        6.74,
+        5.9,
+        6.75
+      ]
+    },
+    "target": 6
+  },
+  "facbdc4906243725b8e0a26d821f6c9bed03ee8a3f7d55eb2e68c88bfd574d56": {
+    "elapsed": 3001.7,
+    "file": "2026-12-16-resources/branch.jsonl",
+    "item": "copper-ore",
+    "planet": "gleba",
+    "stability": {
+      "average": 408.54,
+      "seconds": 1487.6,
+      "status": "low",
+      "target": 432,
+      "unit": "items",
+      "windows": [
+        419.36,
+        405.82,
+        395.83,
+        384.49,
+        416.5,
+        430.02
+      ]
+    },
+    "target": 432
+  },
+  "fb02b2fc201f3feb04fa24af4c288650ed50dd45a2733725f075283d86302481": {
+    "item": "light-oil",
+    "planet": "aquilo",
+    "target": 300,
+    "thermal": {
+      "after": 0,
+      "before": 107,
+      "min_c": 150.9,
+      "seconds": 901.9,
+      "towers": 1
+    }
+  }
+}

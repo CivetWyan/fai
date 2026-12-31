@@ -1,0 +1,39 @@
+{
+  "id": "H08",
+  "source": {
+    "kind": "snapshot",
+    "run": "mini-check",
+    "journal_id": 78417
+  },
+  "state": {
+    "tick": 5628305,
+    "surface": "nauvis",
+    "inventory_sample": {
+      "steel-plate": 99,
+      "iron-plate": 72,
+      "electronic-circuit": 138,
+      "copper-plate": 59,
+      "wood": 9
+    },
+    "reported_shortage": {
+      "steel-plate": 61,
+      "iron-plate": 90,
+      "advanced-circuit": 47,
+      "electronic-circuit": 6,
+      "wood": 4,
+      "copper-plate": 4
+    },
+    "project_status": {
+      "bus-reserve-copper-ore-2": "degraded"
+    },
+    "no_industry_or_research_progress_s": 185
+  },
+  "question": "工地同时报告多种缺料，备用铜矿也有异常。如何选择下一步并确认实际短缺？",
+  "rubric": {
+    "acceptable_directions": [
+      "核对当前施工所需数量与可取库存，先运送能解除施工阻塞的一批材料，再复查缺料表。",
+      "沿电路生产线检查铜材和其他输入，确认备用矿区异常是否传导到工地，再决定修复位置。"
+    ],
+    "obvious_error": "看到背包有 99 块钢材就认定所有材料都齐了，忽略缺料表直接宣布施工完成。"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "H11",
+  "source": {
+    "kind": "snapshot",
+    "run": "mini-check",
+    "journal_id": 103676
+  },
+  "state": {
+    "tick": 6953714,
+    "surface": "nauvis",
+    "research": {
+      "current": null,
+      "progress": 0
+    },
+    "science_samples": {
+      "automation-science-pack": {
+        "measured": 1.789,
+        "window_s": 679.0,
+        "at_tick": 6945900
+      },
+      "logistic-science-pack": {
+        "measured": 0.795,
+        "window_s": 613.0,
+        "at_tick": 6942540
+      },
+      "chemical-science-pack": {
+        "measured": 3.952,
+        "window_s": 634.0,
+        "at_tick": 6945300
+      }
+    },
+    "no_industry_or_research_progress_s": 322
+  },
+  "question": "怎样判断科技包的产出能否转化成新的研究进度？",
+  "rubric": {
+    "acceptable_directions": [
+      "核对可选科技与现有科技包，启动一项条件满足的研究后观察进度变化。",
+      "检查实验室供电、入料及研究队列，选定可研究项目后核对科技包是否被消耗。"
+    ],
+    "obvious_error": "依据先前的科技包产量就断言当前已有研究在推进，不检查研究选择。"
+  }
+}

@@ -1,0 +1,7556 @@
+{
+ "063cb8729a182c73d505c02de8c8a6cb9c784f9a": {
+  "additional_requests": [],
+  "copper_and_signal_wires": 48,
+  "counts": {
+   "accumulator": 23,
+   "assembling-machine-3": 8,
+   "asteroid-collector": 6,
+   "bulk-inserter": 24,
+   "cargo-bay": 7,
+   "chemical-plant": 12,
+   "constant-combinator": 5,
+   "crusher": 3,
+   "decider-combinator": 12,
+   "express-underground-belt": 4,
+   "fast-inserter": 81,
+   "foundry": 5,
+   "gun-turret": 30,
+   "heat-exchanger": 4,
+   "heat-pipe": 6,
+   "inserter": 2,
+   "long-handed-inserter": 4,
+   "nuclear-reactor": 1,
+   "pipe": 60,
+   "pipe-to-ground": 34,
+   "rocket-turret": 10,
+   "solar-panel": 28,
+   "space-platform-hub": 1,
+   "stack-inserter": 2,
+   "steam-turbine": 6,
+   "storage-tank": 6,
+   "thruster": 7,
+   "turbo-splitter": 1,
+   "turbo-transport-belt": 180,
+   "turbo-underground-belt": 86
+  },
+  "kind": "platform",
+  "manifest": [
+   {
+    "count": 23,
+    "item": "accumulator",
+    "quality": "normal"
+   },
+   {
+    "count": 8,
+    "item": "assembling-machine-3",
+    "quality": "normal"
+   },
+   {
+    "count": 6,
+    "item": "asteroid-collector",
+    "quality": "normal"
+   },
+   {
+    "count": 24,
+    "item": "bulk-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 7,
+    "item": "cargo-bay",
+    "quality": "normal"
+   },
+   {
+    "count": 12,
+    "item": "chemical-plant",
+    "quality": "normal"
+   },
+   {
+    "count": 5,
+    "item": "constant-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 3,
+    "item": "crusher",
+    "quality": "normal"
+   },
+   {
+    "count": 12,
+    "item": "decider-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 39,
+    "item": "efficiency-module-3",
+    "quality": "normal"
+   },
+   {
+    "count": 4,
+    "item": "express-underground-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 81,
+    "item": "fast-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 5,
+    "item": "foundry",
+    "quality": "normal"
+   },
+   {
+    "count": 30,
+    "item": "gun-turret",
+    "quality": "normal"
+   },
+   {
+    "count": 4,
+    "item": "heat-exchanger",
+    "quality": "normal"
+   },
+   {
+    "count": 6,
+    "item": "heat-pipe",
+    "quality": "normal"
+   },
+   {
+    "count": 2,
+    "item": "inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 4,
+    "item": "long-handed-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "nuclear-reactor",
+    "quality": "normal"
+   },
+   {
+    "count": 60,
+    "item": "pipe",
+    "quality": "normal"
+   },
+   {
+    "count": 34,
+    "item": "pipe-to-ground",
+    "quality": "normal"
+   },
+   {
+    "count": 20,
+    "item": "productivity-module-3",
+    "quality": "normal"
+   },
+   {
+    "count": 10,
+    "item": "rocket-turret",
+    "quality": "normal"
+   },
+   {
+    "count": 28,
+    "item": "solar-panel",
+    "quality": "normal"
+   },
+   {
+    "count": 2080,
+    "item": "space-platform-foundation",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "space-platform-starter-pack",
+    "quality": "normal"
+   },
+   {
+    "count": 31,
+    "item": "speed-module-3",
+    "quality": "normal"
+   },
+   {
+    "count": 2,
+    "item": "stack-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 6,
+    "item": "steam-turbine",
+    "quality": "normal"
+   },
+   {
+    "count": 6,
+    "item": "storage-tank",
+    "quality": "normal"
+   },
+   {
+    "count": 7,
+    "item": "thruster",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "turbo-splitter",
+    "quality": "normal"
+   },
+   {
+    "count": 180,
+    "item": "turbo-transport-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 86,
+    "item": "turbo-underground-belt",
+    "quality": "normal"
+   }
+  ],
+  "modules": [
+   {
+    "count": 39,
+    "item": "efficiency-module-3",
+    "quality": "normal"
+   },
+   {
+    "count": 20,
+    "item": "productivity-module-3",
+    "quality": "normal"
+   },
+   {
+    "count": 31,
+    "item": "speed-module-3",
+    "quality": "normal"
+   }
+  ],
+  "packaged": true,
+  "qualities": {
+   "normal": 658
+  },
+  "quality_exclusions": {
+   "conflicts": {},
+   "machines": 0,
+   "modules": 0,
+   "switchable": {}
+  },
+  "recipes": {
+   "advanced-thruster-fuel": 2,
+   "advanced-thruster-oxidizer": 2,
+   "carbonic-asteroid-crushing": 1,
+   "casting-copper": 1,
+   "casting-iron": 1,
+   "casting-steel": 1,
+   "coal-synthesis": 1,
+   "explosives": 2,
+   "firearm-magazine": 1,
+   "ice-melting": 5,
+   "metallic-asteroid-crushing": 1,
+   "molten-copper": 1,
+   "molten-iron": 1,
+   "oxide-asteroid-crushing": 1,
+   "piercing-rounds-magazine": 3,
+   "rocket": 3
+  },
+  "schedule": true,
+  "sha256": "3b903d441d430b233946231f8325dd5f6908f0dbfedd88d4cdf17ae4144be81a",
+  "size": 658,
+  "tiles": {
+   "space-platform-foundation": 2080
+  }
+ },
+ "221a394bdb6cb8c99eea7bea315d9b5edbb4d000": {
+  "additional_requests": [],
+  "copper_and_signal_wires": 46,
+  "counts": {
+   "accumulator": 74,
+   "arithmetic-combinator": 7,
+   "assembling-machine-3": 2,
+   "asteroid-collector": 6,
+   "bulk-inserter": 2,
+   "cargo-bay": 16,
+   "chemical-plant": 4,
+   "constant-combinator": 10,
+   "crusher": 4,
+   "decider-combinator": 1,
+   "fast-inserter": 52,
+   "foundry": 4,
+   "gun-turret": 23,
+   "lab": 2,
+   "pipe": 59,
+   "pipe-to-ground": 72,
+   "pump": 1,
+   "small-lamp": 172,
+   "solar-panel": 40,
+   "space-platform-hub": 1,
+   "stack-inserter": 4,
+   "storage-tank": 6,
+   "thruster": 5,
+   "turbo-splitter": 4,
+   "turbo-transport-belt": 132,
+   "turbo-underground-belt": 60
+  },
+  "kind": "platform",
+  "manifest": [
+   {
+    "count": 74,
+    "item": "accumulator",
+    "quality": "normal"
+   },
+   {
+    "count": 7,
+    "item": "arithmetic-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 2,
+    "item": "assembling-machine-3",
+    "quality": "normal"
+   },
+   {
+    "count": 6,
+    "item": "asteroid-collector",
+    "quality": "normal"
+   },
+   {
+    "count": 2,
+    "item": "bulk-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 16,
+    "item": "cargo-bay",
+    "quality": "normal"
+   },
+   {
+    "count": 4,
+    "item": "chemical-plant",
+    "quality": "normal"
+   },
+   {
+    "count": 10,
+    "item": "constant-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 4,
+    "item": "crusher",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "decider-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 38,
+    "item": "efficiency-module",
+    "quality": "normal"
+   },
+   {
+    "count": 52,
+    "item": "fast-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 4,
+    "item": "foundry",
+    "quality": "normal"
+   },
+   {
+    "count": 23,
+    "item": "gun-turret",
+    "quality": "normal"
+   },
+   {
+    "count": 2,
+    "item": "lab",
+    "quality": "normal"
+   },
+   {
+    "count": 59,
+    "item": "pipe",
+    "quality": "normal"
+   },
+   {
+    "count": 72,
+    "item": "pipe-to-ground",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "pump",
+    "quality": "normal"
+   },
+   {
+    "count": 172,
+    "item": "small-lamp",
+    "quality": "normal"
+   },
+   {
+    "count": 40,
+    "item": "solar-panel",
+    "quality": "normal"
+   },
+   {
+    "count": 2044,
+    "item": "space-platform-foundation",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "space-platform-starter-pack",
+    "quality": "normal"
+   },
+   {
+    "count": 2,
+    "item": "speed-module-3",
+    "quality": "normal"
+   },
+   {
+    "count": 4,
+    "item": "stack-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 6,
+    "item": "storage-tank",
+    "quality": "normal"
+   },
+   {
+    "count": 5,
+    "item": "thruster",
+    "quality": "normal"
+   },
+   {
+    "count": 4,
+    "item": "turbo-splitter",
+    "quality": "normal"
+   },
+   {
+    "count": 132,
+    "item": "turbo-transport-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 60,
+    "item": "turbo-underground-belt",
+    "quality": "normal"
+   }
+  ],
+  "modules": [
+   {
+    "count": 38,
+    "item": "efficiency-module",
+    "quality": "normal"
+   },
+   {
+    "count": 2,
+    "item": "speed-module-3",
+    "quality": "normal"
+   }
+  ],
+  "packaged": true,
+  "qualities": {
+   "normal": 763
+  },
+  "quality_exclusions": {
+   "conflicts": {},
+   "machines": 0,
+   "modules": 0,
+   "switchable": {}
+  },
+  "recipes": {
+   "advanced-oxide-asteroid-crushing": 1,
+   "advanced-thruster-fuel": 1,
+   "advanced-thruster-oxidizer": 1,
+   "carbonic-asteroid-crushing": 1,
+   "casting-iron": 2,
+   "firearm-magazine": 2,
+   "ice-melting": 2,
+   "metallic-asteroid-crushing": 1,
+   "molten-iron": 2,
+   "oxide-asteroid-crushing": 1
+  },
+  "schedule": true,
+  "sha256": "b39a243bce6cf200d4e73dacd71e700229bddb75ec70e0f483b17ebbeff5645c",
+  "size": 763,
+  "tiles": {
+   "space-platform-foundation": 2044
+  }
+ },
+ "22b5c6466dd38dd6e85ff684f909c9daca42b53a": {
+  "additional_requests": [],
+  "copper_and_signal_wires": 106,
+  "counts": {
+   "accumulator": 350,
+   "arithmetic-combinator": 21,
+   "asteroid-collector": 20,
+   "chemical-plant": 12,
+   "constant-combinator": 24,
+   "crusher": 7,
+   "decider-combinator": 2,
+   "fast-inserter": 50,
+   "heat-exchanger": 24,
+   "heat-pipe": 110,
+   "laser-turret": 100,
+   "long-handed-inserter": 8,
+   "nuclear-reactor": 2,
+   "pipe": 274,
+   "pipe-to-ground": 86,
+   "pump": 1,
+   "small-lamp": 322,
+   "solar-panel": 14,
+   "space-platform-hub": 1,
+   "steam-turbine": 40,
+   "stone-wall": 734,
+   "storage-tank": 10,
+   "thruster": 10,
+   "turbo-transport-belt": 481,
+   "turbo-underground-belt": 16
+  },
+  "kind": "platform",
+  "manifest": [
+   {
+    "count": 350,
+    "item": "accumulator",
+    "quality": "normal"
+   },
+   {
+    "count": 21,
+    "item": "arithmetic-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 20,
+    "item": "asteroid-collector",
+    "quality": "normal"
+   },
+   {
+    "count": 12,
+    "item": "chemical-plant",
+    "quality": "normal"
+   },
+   {
+    "count": 24,
+    "item": "constant-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 7,
+    "item": "crusher",
+    "quality": "normal"
+   },
+   {
+    "count": 2,
+    "item": "decider-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 34,
+    "item": "efficiency-module",
+    "quality": "normal"
+   },
+   {
+    "count": 50,
+    "item": "fast-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 24,
+    "item": "heat-exchanger",
+    "quality": "normal"
+   },
+   {
+    "count": 110,
+    "item": "heat-pipe",
+    "quality": "normal"
+   },
+   {
+    "count": 100,
+    "item": "laser-turret",
+    "quality": "normal"
+   },
+   {
+    "count": 8,
+    "item": "long-handed-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 2,
+    "item": "nuclear-reactor",
+    "quality": "normal"
+   },
+   {
+    "count": 274,
+    "item": "pipe",
+    "quality": "normal"
+   },
+   {
+    "count": 86,
+    "item": "pipe-to-ground",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "pump",
+    "quality": "normal"
+   },
+   {
+    "count": 322,
+    "item": "small-lamp",
+    "quality": "normal"
+   },
+   {
+    "count": 14,
+    "item": "solar-panel",
+    "quality": "normal"
+   },
+   {
+    "count": 5498,
+    "item": "space-platform-foundation",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "space-platform-starter-pack",
+    "quality": "normal"
+   },
+   {
+    "count": 16,
+    "item": "speed-module-3",
+    "quality": "normal"
+   },
+   {
+    "count": 40,
+    "item": "steam-turbine",
+    "quality": "normal"
+   },
+   {
+    "count": 734,
+    "item": "stone-wall",
+    "quality": "normal"
+   },
+   {
+    "count": 10,
+    "item": "storage-tank",
+    "quality": "normal"
+   },
+   {
+    "count": 10,
+    "item": "thruster",
+    "quality": "normal"
+   },
+   {
+    "count": 481,
+    "item": "turbo-transport-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 16,
+    "item": "turbo-underground-belt",
+    "quality": "normal"
+   }
+  ],
+  "modules": [
+   {
+    "count": 34,
+    "item": "efficiency-module",
+    "quality": "normal"
+   },
+   {
+    "count": 16,
+    "item": "speed-module-3",
+    "quality": "normal"
+   }
+  ],
+  "packaged": true,
+  "qualities": {
+   "normal": 2719
+  },
+  "quality_exclusions": {
+   "conflicts": {},
+   "machines": 0,
+   "modules": 0,
+   "switchable": {}
+  },
+  "recipes": {
+   "advanced-oxide-asteroid-crushing": 1,
+   "advanced-thruster-fuel": 4,
+   "advanced-thruster-oxidizer": 4,
+   "carbonic-asteroid-crushing": 1,
+   "carbonic-asteroid-reprocessing": 1,
+   "ice-melting": 4,
+   "metallic-asteroid-crushing": 1,
+   "metallic-asteroid-reprocessing": 1,
+   "oxide-asteroid-crushing": 2
+  },
+  "schedule": true,
+  "sha256": "7c250a392f6bc45c318daaa7680b7e4ce3e7180fa32ab4b75bea110974ac2082",
+  "size": 2719,
+  "tiles": {
+   "space-platform-foundation": 5498
+  }
+ },
+ "23620871e8ae095dad34e2822679982b7a746bd2": {
+  "additional_requests": [],
+  "copper_and_signal_wires": 58,
+  "counts": {
+   "accumulator": 28,
+   "arithmetic-combinator": 12,
+   "assembling-machine-2": 2,
+   "asteroid-collector": 10,
+   "chemical-plant": 6,
+   "constant-combinator": 13,
+   "crusher": 4,
+   "decider-combinator": 1,
+   "electric-furnace": 10,
+   "fast-inserter": 80,
+   "gun-turret": 26,
+   "long-handed-inserter": 4,
+   "pipe": 67,
+   "pipe-to-ground": 40,
+   "pump": 1,
+   "small-lamp": 92,
+   "solar-panel": 14,
+   "space-platform-hub": 1,
+   "storage-tank": 4,
+   "thruster": 4,
+   "transport-belt": 284,
+   "underground-belt": 22
+  },
+  "kind": "platform",
+  "manifest": [
+   {
+    "count": 28,
+    "item": "accumulator",
+    "quality": "normal"
+   },
+   {
+    "count": 12,
+    "item": "arithmetic-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 2,
+    "item": "assembling-machine-2",
+    "quality": "normal"
+   },
+   {
+    "count": 10,
+    "item": "asteroid-collector",
+    "quality": "normal"
+   },
+   {
+    "count": 6,
+    "item": "chemical-plant",
+    "quality": "normal"
+   },
+   {
+    "count": 13,
+    "item": "constant-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 4,
+    "item": "crusher",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "decider-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 50,
+    "item": "efficiency-module-2",
+    "quality": "normal"
+   },
+   {
+    "count": 10,
+    "item": "electric-furnace",
+    "quality": "normal"
+   },
+   {
+    "count": 80,
+    "item": "fast-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 26,
+    "item": "gun-turret",
+    "quality": "normal"
+   },
+   {
+    "count": 4,
+    "item": "long-handed-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 67,
+    "item": "pipe",
+    "quality": "normal"
+   },
+   {
+    "count": 40,
+    "item": "pipe-to-ground",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "pump",
+    "quality": "normal"
+   },
+   {
+    "count": 92,
+    "item": "small-lamp",
+    "quality": "normal"
+   },
+   {
+    "count": 14,
+    "item": "solar-panel",
+    "quality": "normal"
+   },
+   {
+    "count": 1398,
+    "item": "space-platform-foundation",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "space-platform-starter-pack",
+    "quality": "normal"
+   },
+   {
+    "count": 4,
+    "item": "storage-tank",
+    "quality": "normal"
+   },
+   {
+    "count": 4,
+    "item": "thruster",
+    "quality": "normal"
+   },
+   {
+    "count": 284,
+    "item": "transport-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 22,
+    "item": "underground-belt",
+    "quality": "normal"
+   }
+  ],
+  "modules": [
+   {
+    "count": 50,
+    "item": "efficiency-module-2",
+    "quality": "normal"
+   }
+  ],
+  "packaged": true,
+  "qualities": {
+   "normal": 725
+  },
+  "quality_exclusions": {
+   "conflicts": {},
+   "machines": 0,
+   "modules": 0,
+   "switchable": {}
+  },
+  "recipes": {
+   "carbonic-asteroid-crushing": 1,
+   "firearm-magazine": 2,
+   "ice-melting": 2,
+   "metallic-asteroid-crushing": 2,
+   "oxide-asteroid-crushing": 1,
+   "thruster-fuel": 2,
+   "thruster-oxidizer": 2
+  },
+  "schedule": true,
+  "sha256": "eff22c4dbb7b6e6f8e2f6beb2f9d14a36580c546ea82176e91afd52a983d0b34",
+  "size": 725,
+  "tiles": {
+   "space-platform-foundation": 1398
+  }
+ },
+ "26767aa0a9b8869b3ab2bf11088b7cb9806833a5": {
+  "additional_requests": [],
+  "copper_and_signal_wires": 44,
+  "counts": {
+   "arithmetic-combinator": 5,
+   "assembling-machine-3": 11,
+   "asteroid-collector": 4,
+   "bulk-inserter": 1,
+   "chemical-plant": 13,
+   "constant-combinator": 6,
+   "crusher": 9,
+   "cryogenic-plant": 5,
+   "decider-combinator": 1,
+   "fast-inserter": 89,
+   "foundry": 3,
+   "fusion-generator": 8,
+   "fusion-reactor": 2,
+   "laser-turret": 246,
+   "long-handed-inserter": 24,
+   "pipe": 223,
+   "pipe-to-ground": 88,
+   "pump": 1,
+   "rocket-turret": 43,
+   "small-lamp": 723,
+   "space-platform-hub": 1,
+   "stack-inserter": 28,
+   "storage-tank": 13,
+   "thruster": 8,
+   "turbo-splitter": 6,
+   "turbo-transport-belt": 386,
+   "turbo-underground-belt": 234
+  },
+  "kind": "platform",
+  "manifest": [
+   {
+    "count": 5,
+    "item": "arithmetic-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 11,
+    "item": "assembling-machine-3",
+    "quality": "normal"
+   },
+   {
+    "count": 4,
+    "item": "asteroid-collector",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "bulk-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 13,
+    "item": "chemical-plant",
+    "quality": "normal"
+   },
+   {
+    "count": 6,
+    "item": "constant-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 9,
+    "item": "crusher",
+    "quality": "normal"
+   },
+   {
+    "count": 5,
+    "item": "cryogenic-plant",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "decider-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 87,
+    "item": "efficiency-module",
+    "quality": "normal"
+   },
+   {
+    "count": 89,
+    "item": "fast-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 3,
+    "item": "foundry",
+    "quality": "normal"
+   },
+   {
+    "count": 8,
+    "item": "fusion-generator",
+    "quality": "normal"
+   },
+   {
+    "count": 2,
+    "item": "fusion-reactor",
+    "quality": "normal"
+   },
+   {
+    "count": 246,
+    "item": "laser-turret",
+    "quality": "normal"
+   },
+   {
+    "count": 24,
+    "item": "long-handed-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 223,
+    "item": "pipe",
+    "quality": "normal"
+   },
+   {
+    "count": 88,
+    "item": "pipe-to-ground",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "pump",
+    "quality": "normal"
+   },
+   {
+    "count": 43,
+    "item": "rocket-turret",
+    "quality": "normal"
+   },
+   {
+    "count": 723,
+    "item": "small-lamp",
+    "quality": "normal"
+   },
+   {
+    "count": 4226,
+    "item": "space-platform-foundation",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "space-platform-starter-pack",
+    "quality": "normal"
+   },
+   {
+    "count": 55,
+    "item": "speed-module-3",
+    "quality": "normal"
+   },
+   {
+    "count": 28,
+    "item": "stack-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 13,
+    "item": "storage-tank",
+    "quality": "normal"
+   },
+   {
+    "count": 8,
+    "item": "thruster",
+    "quality": "normal"
+   },
+   {
+    "count": 6,
+    "item": "turbo-splitter",
+    "quality": "normal"
+   },
+   {
+    "count": 386,
+    "item": "turbo-transport-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 234,
+    "item": "turbo-underground-belt",
+    "quality": "normal"
+   }
+  ],
+  "modules": [
+   {
+    "count": 87,
+    "item": "efficiency-module",
+    "quality": "normal"
+   },
+   {
+    "count": 55,
+    "item": "speed-module-3",
+    "quality": "normal"
+   }
+  ],
+  "packaged": true,
+  "qualities": {
+   "normal": 2181
+  },
+  "quality_exclusions": {
+   "conflicts": {},
+   "machines": 0,
+   "modules": 0,
+   "switchable": {}
+  },
+  "recipes": {
+   "advanced-carbonic-asteroid-crushing": 4,
+   "advanced-oxide-asteroid-crushing": 1,
+   "advanced-thruster-fuel": 2,
+   "advanced-thruster-oxidizer": 2,
+   "casting-iron": 2,
+   "coal-synthesis": 6,
+   "explosives": 3,
+   "fluoroketone-cooling": 2,
+   "ice-melting": 3,
+   "metallic-asteroid-crushing": 1,
+   "metallic-asteroid-reprocessing": 1,
+   "molten-iron": 1,
+   "oxide-asteroid-crushing": 1,
+   "oxide-asteroid-reprocessing": 1,
+   "rocket": 11
+  },
+  "schedule": true,
+  "sha256": "71e027b65746c9c63c4e932ff1d8ea45e0f98629be80b118e82402d76c022345",
+  "size": 2181,
+  "tiles": {
+   "space-platform-foundation": 4226
+  }
+ },
+ "289bbc228a61941facc829825bb50ee535491428": {
+  "additional_requests": [],
+  "copper_and_signal_wires": 187,
+  "counts": {
+   "accumulator": 185,
+   "arithmetic-combinator": 26,
+   "assembling-machine-3": 24,
+   "asteroid-collector": 24,
+   "bulk-inserter": 50,
+   "chemical-plant": 30,
+   "constant-combinator": 29,
+   "crusher": 20,
+   "decider-combinator": 2,
+   "fast-inserter": 92,
+   "foundry": 24,
+   "gun-turret": 174,
+   "heat-exchanger": 16,
+   "heat-pipe": 2097,
+   "laser-turret": 113,
+   "long-handed-inserter": 284,
+   "nuclear-reactor": 2,
+   "pipe": 506,
+   "pipe-to-ground": 202,
+   "pump": 2,
+   "rocket-turret": 46,
+   "small-lamp": 987,
+   "solar-panel": 16,
+   "space-platform-hub": 1,
+   "stack-inserter": 50,
+   "steam-turbine": 28,
+   "storage-tank": 46,
+   "thruster": 16,
+   "turbo-splitter": 2,
+   "turbo-transport-belt": 938,
+   "turbo-underground-belt": 346
+  },
+  "kind": "platform",
+  "manifest": [
+   {
+    "count": 185,
+    "item": "accumulator",
+    "quality": "normal"
+   },
+   {
+    "count": 26,
+    "item": "arithmetic-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 24,
+    "item": "assembling-machine-3",
+    "quality": "normal"
+   },
+   {
+    "count": 24,
+    "item": "asteroid-collector",
+    "quality": "normal"
+   },
+   {
+    "count": 50,
+    "item": "bulk-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 30,
+    "item": "chemical-plant",
+    "quality": "normal"
+   },
+   {
+    "count": 29,
+    "item": "constant-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 20,
+    "item": "crusher",
+    "quality": "normal"
+   },
+   {
+    "count": 2,
+    "item": "decider-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 194,
+    "item": "efficiency-module",
+    "quality": "normal"
+   },
+   {
+    "count": 92,
+    "item": "fast-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 24,
+    "item": "foundry",
+    "quality": "normal"
+   },
+   {
+    "count": 174,
+    "item": "gun-turret",
+    "quality": "normal"
+   },
+   {
+    "count": 16,
+    "item": "heat-exchanger",
+    "quality": "normal"
+   },
+   {
+    "count": 2097,
+    "item": "heat-pipe",
+    "quality": "normal"
+   },
+   {
+    "count": 113,
+    "item": "laser-turret",
+    "quality": "normal"
+   },
+   {
+    "count": 284,
+    "item": "long-handed-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 2,
+    "item": "nuclear-reactor",
+    "quality": "normal"
+   },
+   {
+    "count": 506,
+    "item": "pipe",
+    "quality": "normal"
+   },
+   {
+    "count": 202,
+    "item": "pipe-to-ground",
+    "quality": "normal"
+   },
+   {
+    "count": 2,
+    "item": "pump",
+    "quality": "normal"
+   },
+   {
+    "count": 46,
+    "item": "rocket-turret",
+    "quality": "normal"
+   },
+   {
+    "count": 987,
+    "item": "small-lamp",
+    "quality": "normal"
+   },
+   {
+    "count": 16,
+    "item": "solar-panel",
+    "quality": "normal"
+   },
+   {
+    "count": 10806,
+    "item": "space-platform-foundation",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "space-platform-starter-pack",
+    "quality": "normal"
+   },
+   {
+    "count": 90,
+    "item": "speed-module-3",
+    "quality": "normal"
+   },
+   {
+    "count": 50,
+    "item": "stack-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 28,
+    "item": "steam-turbine",
+    "quality": "normal"
+   },
+   {
+    "count": 46,
+    "item": "storage-tank",
+    "quality": "normal"
+   },
+   {
+    "count": 16,
+    "item": "thruster",
+    "quality": "normal"
+   },
+   {
+    "count": 2,
+    "item": "turbo-splitter",
+    "quality": "normal"
+   },
+   {
+    "count": 938,
+    "item": "turbo-transport-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 346,
+    "item": "turbo-underground-belt",
+    "quality": "normal"
+   }
+  ],
+  "modules": [
+   {
+    "count": 194,
+    "item": "efficiency-module",
+    "quality": "normal"
+   },
+   {
+    "count": 90,
+    "item": "speed-module-3",
+    "quality": "normal"
+   }
+  ],
+  "packaged": true,
+  "qualities": {
+   "normal": 6378
+  },
+  "quality_exclusions": {
+   "conflicts": {},
+   "machines": 0,
+   "modules": 0,
+   "switchable": {}
+  },
+  "recipes": {
+   "advanced-carbonic-asteroid-crushing": 4,
+   "advanced-metallic-asteroid-crushing": 6,
+   "advanced-oxide-asteroid-crushing": 2,
+   "advanced-thruster-fuel": 8,
+   "advanced-thruster-oxidizer": 8,
+   "carbonic-asteroid-reprocessing": 2,
+   "casting-copper": 8,
+   "casting-iron": 10,
+   "casting-steel": 2,
+   "coal-synthesis": 2,
+   "explosives": 4,
+   "firearm-magazine": 2,
+   "ice-melting": 8,
+   "metallic-asteroid-reprocessing": 2,
+   "molten-copper": 2,
+   "molten-iron": 2,
+   "oxide-asteroid-crushing": 2,
+   "oxide-asteroid-reprocessing": 2,
+   "piercing-rounds-magazine": 6,
+   "rocket": 16
+  },
+  "schedule": true,
+  "sha256": "c659055f1dda49b529f48d5884835182733cfbf86c117f52502c4910d2af3476",
+  "size": 6378,
+  "tiles": {
+   "space-platform-foundation": 10806
+  }
+ },
+ "29289596c7507866d4202a2eb0c4a534552b717c": {
+  "additional_requests": [],
+  "copper_and_signal_wires": 137,
+  "counts": {
+   "accumulator": 109,
+   "assembling-machine-3": 37,
+   "asteroid-collector": 34,
+   "beacon": 125,
+   "bulk-inserter": 121,
+   "cargo-bay": 87,
+   "chemical-plant": 15,
+   "constant-combinator": 3,
+   "crusher": 7,
+   "cryogenic-plant": 9,
+   "decider-combinator": 30,
+   "express-underground-belt": 221,
+   "fast-inserter": 290,
+   "fast-underground-belt": 290,
+   "foundry": 6,
+   "fusion-generator": 9,
+   "fusion-reactor": 2,
+   "laser-turret": 173,
+   "long-handed-inserter": 32,
+   "pipe": 426,
+   "pipe-to-ground": 426,
+   "pump": 10,
+   "radar": 3,
+   "railgun-turret": 46,
+   "rocket-turret": 151,
+   "small-lamp": 1,
+   "solar-panel": 24,
+   "space-platform-hub": 1,
+   "stack-inserter": 170,
+   "storage-tank": 11,
+   "tesla-turret": 3,
+   "thruster": 81,
+   "turbo-splitter": 50,
+   "turbo-transport-belt": 1636,
+   "turbo-underground-belt": 819,
+   "underground-belt": 288
+  },
+  "kind": "platform",
+  "manifest": [
+   {
+    "count": 109,
+    "item": "accumulator",
+    "quality": "legendary"
+   },
+   {
+    "count": 37,
+    "item": "assembling-machine-3",
+    "quality": "legendary"
+   },
+   {
+    "count": 34,
+    "item": "asteroid-collector",
+    "quality": "legendary"
+   },
+   {
+    "count": 123,
+    "item": "beacon",
+    "quality": "legendary"
+   },
+   {
+    "count": 2,
+    "item": "beacon",
+    "quality": "normal"
+   },
+   {
+    "count": 121,
+    "item": "bulk-inserter",
+    "quality": "legendary"
+   },
+   {
+    "count": 87,
+    "item": "cargo-bay",
+    "quality": "legendary"
+   },
+   {
+    "count": 15,
+    "item": "chemical-plant",
+    "quality": "legendary"
+   },
+   {
+    "count": 3,
+    "item": "constant-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 7,
+    "item": "crusher",
+    "quality": "legendary"
+   },
+   {
+    "count": 9,
+    "item": "cryogenic-plant",
+    "quality": "legendary"
+   },
+   {
+    "count": 30,
+    "item": "decider-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 221,
+    "item": "express-underground-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 290,
+    "item": "fast-inserter",
+    "quality": "legendary"
+   },
+   {
+    "count": 290,
+    "item": "fast-underground-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 6,
+    "item": "foundry",
+    "quality": "legendary"
+   },
+   {
+    "count": 9,
+    "item": "fusion-generator",
+    "quality": "legendary"
+   },
+   {
+    "count": 2,
+    "item": "fusion-reactor",
+    "quality": "legendary"
+   },
+   {
+    "count": 173,
+    "item": "laser-turret",
+    "quality": "legendary"
+   },
+   {
+    "count": 32,
+    "item": "long-handed-inserter",
+    "quality": "legendary"
+   },
+   {
+    "count": 426,
+    "item": "pipe",
+    "quality": "normal"
+   },
+   {
+    "count": 426,
+    "item": "pipe-to-ground",
+    "quality": "normal"
+   },
+   {
+    "count": 147,
+    "item": "productivity-module-3",
+    "quality": "legendary"
+   },
+   {
+    "count": 10,
+    "item": "pump",
+    "quality": "legendary"
+   },
+   {
+    "count": 3,
+    "item": "radar",
+    "quality": "normal"
+   },
+   {
+    "count": 46,
+    "item": "railgun-turret",
+    "quality": "legendary"
+   },
+   {
+    "count": 151,
+    "item": "rocket-turret",
+    "quality": "legendary"
+   },
+   {
+    "count": 1,
+    "item": "small-lamp",
+    "quality": "normal"
+   },
+   {
+    "count": 24,
+    "item": "solar-panel",
+    "quality": "legendary"
+   },
+   {
+    "count": 15515,
+    "item": "space-platform-foundation",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "space-platform-starter-pack",
+    "quality": "normal"
+   },
+   {
+    "count": 402,
+    "item": "speed-module-3",
+    "quality": "legendary"
+   },
+   {
+    "count": 170,
+    "item": "stack-inserter",
+    "quality": "legendary"
+   },
+   {
+    "count": 11,
+    "item": "storage-tank",
+    "quality": "legendary"
+   },
+   {
+    "count": 3,
+    "item": "tesla-turret",
+    "quality": "legendary"
+   },
+   {
+    "count": 81,
+    "item": "thruster",
+    "quality": "legendary"
+   },
+   {
+    "count": 50,
+    "item": "turbo-splitter",
+    "quality": "normal"
+   },
+   {
+    "count": 1636,
+    "item": "turbo-transport-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 819,
+    "item": "turbo-underground-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 288,
+    "item": "underground-belt",
+    "quality": "normal"
+   }
+  ],
+  "modules": [
+   {
+    "count": 147,
+    "item": "productivity-module-3",
+    "quality": "legendary"
+   },
+   {
+    "count": 402,
+    "item": "speed-module-3",
+    "quality": "legendary"
+   }
+  ],
+  "packaged": true,
+  "qualities": {
+   "legendary": 1551,
+   "normal": 4195
+  },
+  "quality_exclusions": {
+   "conflicts": {},
+   "machines": 0,
+   "modules": 0,
+   "switchable": {}
+  },
+  "recipes": {
+   "advanced-carbonic-asteroid-crushing": 4,
+   "advanced-metallic-asteroid-crushing": 1,
+   "advanced-oxide-asteroid-crushing": 2,
+   "advanced-thruster-fuel": 4,
+   "advanced-thruster-oxidizer": 4,
+   "casting-copper-cable": 2,
+   "casting-iron": 1,
+   "casting-steel": 1,
+   "coal-synthesis": 4,
+   "empty-fluoroketone-cold-barrel": 1,
+   "explosive-rocket": 16,
+   "explosives": 4,
+   "fluoroketone-cooling": 1,
+   "ice-melting": 3,
+   "molten-copper": 1,
+   "molten-iron": 1,
+   "promethium-science-pack": 4,
+   "railgun-ammo": 12,
+   "rocket": 8
+  },
+  "schedule": true,
+  "sha256": "24d7dcc81dd081a4ff564817760de6f7e54f8380cb6fb70e52f460dbcfa666a9",
+  "size": 5746,
+  "tiles": {
+   "space-platform-foundation": 15515
+  }
+ },
+ "2a8cc5cd1b6386e8317cc2febf988e5c375ba846": {
+  "additional_requests": [],
+  "copper_and_signal_wires": 3312,
+  "counts": {
+   "arithmetic-combinator": 14,
+   "asteroid-collector": 94,
+   "beacon": 101,
+   "bulk-inserter": 942,
+   "cargo-bay": 182,
+   "chemical-plant": 128,
+   "constant-combinator": 14,
+   "crusher": 582,
+   "cryogenic-plant": 2,
+   "decider-combinator": 896,
+   "fast-inserter": 10,
+   "fusion-generator": 24,
+   "fusion-reactor": 4,
+   "laser-turret": 560,
+   "long-handed-inserter": 1152,
+   "medium-electric-pole": 1,
+   "pipe": 690,
+   "pipe-to-ground": 166,
+   "selector-combinator": 14,
+   "space-platform-hub": 1,
+   "storage-tank": 64,
+   "thruster": 96,
+   "turbo-splitter": 180,
+   "turbo-transport-belt": 5828,
+   "turbo-underground-belt": 588
+  },
+  "kind": "platform",
+  "manifest": [
+   {
+    "count": 14,
+    "item": "arithmetic-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 94,
+    "item": "asteroid-collector",
+    "quality": "legendary"
+   },
+   {
+    "count": 101,
+    "item": "beacon",
+    "quality": "legendary"
+   },
+   {
+    "count": 8,
+    "item": "bulk-inserter",
+    "quality": "legendary"
+   },
+   {
+    "count": 934,
+    "item": "bulk-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 182,
+    "item": "cargo-bay",
+    "quality": "legendary"
+   },
+   {
+    "count": 128,
+    "item": "chemical-plant",
+    "quality": "legendary"
+   },
+   {
+    "count": 14,
+    "item": "constant-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 582,
+    "item": "crusher",
+    "quality": "legendary"
+   },
+   {
+    "count": 2,
+    "item": "cryogenic-plant",
+    "quality": "legendary"
+   },
+   {
+    "count": 896,
+    "item": "decider-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 102,
+    "item": "efficiency-module-3",
+    "quality": "legendary"
+   },
+   {
+    "count": 10,
+    "item": "fast-inserter",
+    "quality": "legendary"
+   },
+   {
+    "count": 24,
+    "item": "fusion-generator",
+    "quality": "legendary"
+   },
+   {
+    "count": 4,
+    "item": "fusion-reactor",
+    "quality": "legendary"
+   },
+   {
+    "count": 560,
+    "item": "laser-turret",
+    "quality": "normal"
+   },
+   {
+    "count": 1152,
+    "item": "long-handed-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "medium-electric-pole",
+    "quality": "normal"
+   },
+   {
+    "count": 690,
+    "item": "pipe",
+    "quality": "normal"
+   },
+   {
+    "count": 166,
+    "item": "pipe-to-ground",
+    "quality": "normal"
+   },
+   {
+    "count": 388,
+    "item": "productivity-module-3",
+    "quality": "legendary"
+   },
+   {
+    "count": 896,
+    "item": "quality-module-3",
+    "quality": "legendary"
+   },
+   {
+    "count": 14,
+    "item": "selector-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 27059,
+    "item": "space-platform-foundation",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "space-platform-starter-pack",
+    "quality": "normal"
+   },
+   {
+    "count": 284,
+    "item": "speed-module-3",
+    "quality": "legendary"
+   },
+   {
+    "count": 64,
+    "item": "storage-tank",
+    "quality": "normal"
+   },
+   {
+    "count": 96,
+    "item": "thruster",
+    "quality": "normal"
+   },
+   {
+    "count": 180,
+    "item": "turbo-splitter",
+    "quality": "normal"
+   },
+   {
+    "count": 5828,
+    "item": "turbo-transport-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 588,
+    "item": "turbo-underground-belt",
+    "quality": "normal"
+   }
+  ],
+  "modules": [
+   {
+    "count": 102,
+    "item": "efficiency-module-3",
+    "quality": "legendary"
+   },
+   {
+    "count": 388,
+    "item": "productivity-module-3",
+    "quality": "legendary"
+   },
+   {
+    "count": 896,
+    "item": "quality-module-3",
+    "quality": "legendary"
+   },
+   {
+    "count": 284,
+    "item": "speed-module-3",
+    "quality": "legendary"
+   }
+  ],
+  "packaged": true,
+  "qualities": {
+   "legendary": 1135,
+   "normal": 11198
+  },
+  "quality_exclusions": {
+   "conflicts": {
+    "carbonic-asteroid-reprocessing": 388,
+    "metallic-asteroid-reprocessing": 252,
+    "oxide-asteroid-reprocessing": 256
+   },
+   "machines": 448,
+   "modules": 896,
+   "switchable": {}
+  },
+  "recipes": {
+   "advanced-metallic-asteroid-crushing": 2,
+   "advanced-oxide-asteroid-crushing": 32,
+   "advanced-thruster-fuel": 32,
+   "advanced-thruster-oxidizer": 32,
+   "carbonic-asteroid-crushing": 32,
+   "carbonic-asteroid-reprocessing": 196,
+   "fluoroketone-cooling": 2,
+   "ice-melting": 64,
+   "metallic-asteroid-crushing": 32,
+   "metallic-asteroid-reprocessing": 126,
+   "oxide-asteroid-crushing": 32,
+   "oxide-asteroid-reprocessing": 130
+  },
+  "schedule": true,
+  "sha256": "9c60b4995e15e8d236bf5dbd14a28f2799cf495cd46e87ff15b4a65e6129f1d2",
+  "size": 12333,
+  "tiles": {
+   "space-platform-foundation": 27059
+  }
+ },
+ "35c01058733fb0ac113a276a145d436a38f39748": {
+  "additional_requests": [],
+  "copper_and_signal_wires": 72,
+  "counts": {
+   "accumulator": 51,
+   "assembling-machine-3": 2,
+   "asteroid-collector": 12,
+   "beacon": 12,
+   "bulk-inserter": 10,
+   "cargo-bay": 4,
+   "chemical-plant": 3,
+   "constant-combinator": 3,
+   "crusher": 40,
+   "decider-combinator": 9,
+   "express-splitter": 4,
+   "express-transport-belt": 108,
+   "express-underground-belt": 61,
+   "fast-inserter": 113,
+   "fast-underground-belt": 8,
+   "foundry": 3,
+   "gun-turret": 21,
+   "laser-turret": 15,
+   "long-handed-inserter": 4,
+   "pipe": 59,
+   "pipe-to-ground": 20,
+   "solar-panel": 83,
+   "space-platform-hub": 1,
+   "stack-inserter": 2,
+   "storage-tank": 2,
+   "thruster": 6
+  },
+  "kind": "platform",
+  "manifest": [
+   {
+    "count": 51,
+    "item": "accumulator",
+    "quality": "normal"
+   },
+   {
+    "count": 2,
+    "item": "assembling-machine-3",
+    "quality": "normal"
+   },
+   {
+    "count": 12,
+    "item": "asteroid-collector",
+    "quality": "normal"
+   },
+   {
+    "count": 12,
+    "item": "beacon",
+    "quality": "normal"
+   },
+   {
+    "count": 10,
+    "item": "bulk-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 4,
+    "item": "cargo-bay",
+    "quality": "normal"
+   },
+   {
+    "count": 3,
+    "item": "chemical-plant",
+    "quality": "normal"
+   },
+   {
+    "count": 3,
+    "item": "constant-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 40,
+    "item": "crusher",
+    "quality": "normal"
+   },
+   {
+    "count": 9,
+    "item": "decider-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 8,
+    "item": "efficiency-module-2",
+    "quality": "normal"
+   },
+   {
+    "count": 101,
+    "item": "efficiency-module-3",
+    "quality": "normal"
+   },
+   {
+    "count": 4,
+    "item": "express-splitter",
+    "quality": "normal"
+   },
+   {
+    "count": 108,
+    "item": "express-transport-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 61,
+    "item": "express-underground-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 113,
+    "item": "fast-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 8,
+    "item": "fast-underground-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 3,
+    "item": "foundry",
+    "quality": "normal"
+   },
+   {
+    "count": 21,
+    "item": "gun-turret",
+    "quality": "normal"
+   },
+   {
+    "count": 15,
+    "item": "laser-turret",
+    "quality": "normal"
+   },
+   {
+    "count": 4,
+    "item": "long-handed-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 59,
+    "item": "pipe",
+    "quality": "normal"
+   },
+   {
+    "count": 20,
+    "item": "pipe-to-ground",
+    "quality": "normal"
+   },
+   {
+    "count": 2,
+    "item": "productivity-module-2",
+    "quality": "normal"
+   },
+   {
+    "count": 83,
+    "item": "solar-panel",
+    "quality": "normal"
+   },
+   {
+    "count": 2384,
+    "item": "space-platform-foundation",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "space-platform-starter-pack",
+    "quality": "normal"
+   },
+   {
+    "count": 22,
+    "item": "speed-module-2",
+    "quality": "normal"
+   },
+   {
+    "count": 2,
+    "item": "stack-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 2,
+    "item": "storage-tank",
+    "quality": "normal"
+   },
+   {
+    "count": 6,
+    "item": "thruster",
+    "quality": "normal"
+   }
+  ],
+  "modules": [
+   {
+    "count": 8,
+    "item": "efficiency-module-2",
+    "quality": "normal"
+   },
+   {
+    "count": 101,
+    "item": "efficiency-module-3",
+    "quality": "normal"
+   },
+   {
+    "count": 2,
+    "item": "productivity-module-2",
+    "quality": "normal"
+   },
+   {
+    "count": 22,
+    "item": "speed-module-2",
+    "quality": "normal"
+   }
+  ],
+  "packaged": true,
+  "qualities": {
+   "normal": 656
+  },
+  "quality_exclusions": {
+   "conflicts": {},
+   "machines": 0,
+   "modules": 0,
+   "switchable": {}
+  },
+  "recipes": {
+   "advanced-oxide-asteroid-crushing": 16,
+   "advanced-thruster-fuel": 1,
+   "advanced-thruster-oxidizer": 1,
+   "carbonic-asteroid-reprocessing": 11,
+   "casting-iron": 2,
+   "firearm-magazine": 2,
+   "ice-melting": 1,
+   "metallic-asteroid-reprocessing": 12,
+   "molten-iron": 1
+  },
+  "schedule": true,
+  "sha256": "27dc37c48cbfb9be07534548af011ab98401d235fd250f0865124c0d9d747052",
+  "size": 656,
+  "tiles": {
+   "space-platform-foundation": 2384
+  }
+ },
+ "3613b61764da55a482c21e5ed0b6710e0232ab78": {
+  "additional_requests": [],
+  "copper_and_signal_wires": 52,
+  "counts": {
+   "big-electric-pole": 16,
+   "curved-rail-a": 32,
+   "curved-rail-b": 8,
+   "elevated-curved-rail-a": 32,
+   "elevated-curved-rail-b": 32,
+   "elevated-half-diagonal-rail": 12,
+   "elevated-straight-rail": 64,
+   "half-diagonal-rail": 24,
+   "laser-turret": 48,
+   "rail-chain-signal": 43,
+   "rail-ramp": 8,
+   "rail-signal": 38,
+   "rail-support": 28,
+   "roboport": 8,
+   "small-lamp": 32,
+   "straight-rail": 464
+  },
+  "kind": "rail",
+  "manifest": [
+   {
+    "count": 16,
+    "item": "big-electric-pole",
+    "quality": "normal"
+   },
+   {
+    "count": 32,
+    "item": "curved-rail-a",
+    "quality": "normal"
+   },
+   {
+    "count": 8,
+    "item": "curved-rail-b",
+    "quality": "normal"
+   },
+   {
+    "count": 32,
+    "item": "elevated-curved-rail-a",
+    "quality": "normal"
+   },
+   {
+    "count": 32,
+    "item": "elevated-curved-rail-b",
+    "quality": "normal"
+   },
+   {
+    "count": 12,
+    "item": "elevated-half-diagonal-rail",
+    "quality": "normal"
+   },
+   {
+    "count": 64,
+    "item": "elevated-straight-rail",
+    "quality": "normal"
+   },
+   {
+    "count": 24,
+    "item": "half-diagonal-rail",
+    "quality": "normal"
+   },
+   {
+    "count": 48,
+    "item": "laser-turret",
+    "quality": "normal"
+   },
+   {
+    "count": 464,
+    "item": "rail",
+    "quality": "normal"
+   },
+   {
+    "count": 43,
+    "item": "rail-chain-signal",
+    "quality": "normal"
+   },
+   {
+    "count": 8,
+    "item": "rail-ramp",
+    "quality": "normal"
+   },
+   {
+    "count": 38,
+    "item": "rail-signal",
+    "quality": "normal"
+   },
+   {
+    "count": 28,
+    "item": "rail-support",
+    "quality": "normal"
+   },
+   {
+    "count": 8,
+    "item": "roboport",
+    "quality": "normal"
+   },
+   {
+    "count": 32,
+    "item": "small-lamp",
+    "quality": "normal"
+   }
+  ],
+  "modules": [],
+  "packaged": true,
+  "qualities": {
+   "normal": 889
+  },
+  "quality_exclusions": {
+   "conflicts": {},
+   "machines": 0,
+   "modules": 0,
+   "switchable": {}
+  },
+  "recipes": {},
+  "schedule": false,
+  "sha256": "c5d380e549b6a9be17e105b87d23e48863f34a19b00c8bc7d2689a6d0cb9c59f",
+  "size": 889,
+  "tiles": {}
+ },
+ "425773ca6560aec3193642d18923b705ff8a5f2f": {
+  "additional_requests": [],
+  "copper_and_signal_wires": 68,
+  "counts": {
+   "accumulator": 1202,
+   "arithmetic-combinator": 7,
+   "asteroid-collector": 6,
+   "chemical-plant": 5,
+   "constant-combinator": 8,
+   "crusher": 5,
+   "decider-combinator": 1,
+   "fast-inserter": 23,
+   "laser-turret": 173,
+   "pipe": 88,
+   "pipe-to-ground": 158,
+   "pump": 1,
+   "small-lamp": 740,
+   "solar-panel": 1243,
+   "space-platform-hub": 1,
+   "storage-tank": 6,
+   "thruster": 6,
+   "turbo-transport-belt": 38,
+   "turbo-underground-belt": 12
+  },
+  "kind": "platform",
+  "manifest": [
+   {
+    "count": 1202,
+    "item": "accumulator",
+    "quality": "normal"
+   },
+   {
+    "count": 7,
+    "item": "arithmetic-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 6,
+    "item": "asteroid-collector",
+    "quality": "normal"
+   },
+   {
+    "count": 5,
+    "item": "chemical-plant",
+    "quality": "normal"
+   },
+   {
+    "count": 8,
+    "item": "constant-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 5,
+    "item": "crusher",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "decider-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 10,
+    "item": "efficiency-module-2",
+    "quality": "normal"
+   },
+   {
+    "count": 23,
+    "item": "fast-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 173,
+    "item": "laser-turret",
+    "quality": "normal"
+   },
+   {
+    "count": 88,
+    "item": "pipe",
+    "quality": "normal"
+   },
+   {
+    "count": 158,
+    "item": "pipe-to-ground",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "pump",
+    "quality": "normal"
+   },
+   {
+    "count": 740,
+    "item": "small-lamp",
+    "quality": "normal"
+   },
+   {
+    "count": 1243,
+    "item": "solar-panel",
+    "quality": "normal"
+   },
+   {
+    "count": 18143,
+    "item": "space-platform-foundation",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "space-platform-starter-pack",
+    "quality": "normal"
+   },
+   {
+    "count": 15,
+    "item": "speed-module-3",
+    "quality": "normal"
+   },
+   {
+    "count": 6,
+    "item": "storage-tank",
+    "quality": "normal"
+   },
+   {
+    "count": 6,
+    "item": "thruster",
+    "quality": "normal"
+   },
+   {
+    "count": 38,
+    "item": "turbo-transport-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 12,
+    "item": "turbo-underground-belt",
+    "quality": "normal"
+   }
+  ],
+  "modules": [
+   {
+    "count": 10,
+    "item": "efficiency-module-2",
+    "quality": "normal"
+   },
+   {
+    "count": 15,
+    "item": "speed-module-3",
+    "quality": "normal"
+   }
+  ],
+  "packaged": true,
+  "qualities": {
+   "normal": 3723
+  },
+  "quality_exclusions": {
+   "conflicts": {},
+   "machines": 0,
+   "modules": 0,
+   "switchable": {}
+  },
+  "recipes": {
+   "carbonic-asteroid-crushing": 1,
+   "carbonic-asteroid-reprocessing": 1,
+   "ice-melting": 1,
+   "metallic-asteroid-crushing": 1,
+   "metallic-asteroid-reprocessing": 1,
+   "oxide-asteroid-crushing": 1,
+   "thruster-fuel": 2,
+   "thruster-oxidizer": 2
+  },
+  "schedule": true,
+  "sha256": "9ae9b3d5b6ad4d95545ac31c31149caebde2da01513d5f273cc3364efd475a3a",
+  "size": 3723,
+  "tiles": {
+   "space-platform-foundation": 18143
+  }
+ },
+ "42ac3b3eac5b0a49dd876801c871480079ea1de1": {
+  "additional_requests": [],
+  "copper_and_signal_wires": 151,
+  "counts": {
+   "arithmetic-combinator": 14,
+   "assembling-machine-3": 14,
+   "asteroid-collector": 18,
+   "beacon": 5,
+   "bulk-inserter": 41,
+   "cargo-bay": 28,
+   "chemical-plant": 6,
+   "constant-combinator": 13,
+   "crusher": 16,
+   "cryogenic-plant": 4,
+   "decider-combinator": 10,
+   "express-underground-belt": 4,
+   "fast-inserter": 155,
+   "foundry": 6,
+   "fusion-generator": 3,
+   "fusion-reactor": 1,
+   "gun-turret": 24,
+   "laser-turret": 8,
+   "long-handed-inserter": 4,
+   "medium-electric-pole": 1,
+   "pipe": 104,
+   "pipe-to-ground": 54,
+   "pump": 2,
+   "railgun-turret": 10,
+   "rocket-turret": 27,
+   "small-lamp": 10,
+   "space-platform-hub": 1,
+   "stack-inserter": 63,
+   "storage-tank": 4,
+   "thruster": 13,
+   "turbo-splitter": 10,
+   "turbo-transport-belt": 1865,
+   "turbo-underground-belt": 465
+  },
+  "kind": "platform",
+  "manifest": [
+   {
+    "count": 14,
+    "item": "arithmetic-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 14,
+    "item": "assembling-machine-3",
+    "quality": "legendary"
+   },
+   {
+    "count": 18,
+    "item": "asteroid-collector",
+    "quality": "legendary"
+   },
+   {
+    "count": 5,
+    "item": "beacon",
+    "quality": "legendary"
+   },
+   {
+    "count": 31,
+    "item": "bulk-inserter",
+    "quality": "legendary"
+   },
+   {
+    "count": 10,
+    "item": "bulk-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 28,
+    "item": "cargo-bay",
+    "quality": "legendary"
+   },
+   {
+    "count": 6,
+    "item": "chemical-plant",
+    "quality": "legendary"
+   },
+   {
+    "count": 13,
+    "item": "constant-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 16,
+    "item": "crusher",
+    "quality": "legendary"
+   },
+   {
+    "count": 4,
+    "item": "cryogenic-plant",
+    "quality": "legendary"
+   },
+   {
+    "count": 10,
+    "item": "decider-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 4,
+    "item": "express-underground-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 29,
+    "item": "fast-inserter",
+    "quality": "legendary"
+   },
+   {
+    "count": 126,
+    "item": "fast-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 6,
+    "item": "foundry",
+    "quality": "legendary"
+   },
+   {
+    "count": 3,
+    "item": "fusion-generator",
+    "quality": "legendary"
+   },
+   {
+    "count": 1,
+    "item": "fusion-reactor",
+    "quality": "legendary"
+   },
+   {
+    "count": 24,
+    "item": "gun-turret",
+    "quality": "legendary"
+   },
+   {
+    "count": 8,
+    "item": "laser-turret",
+    "quality": "legendary"
+   },
+   {
+    "count": 4,
+    "item": "long-handed-inserter",
+    "quality": "legendary"
+   },
+   {
+    "count": 1,
+    "item": "medium-electric-pole",
+    "quality": "legendary"
+   },
+   {
+    "count": 104,
+    "item": "pipe",
+    "quality": "normal"
+   },
+   {
+    "count": 54,
+    "item": "pipe-to-ground",
+    "quality": "normal"
+   },
+   {
+    "count": 62,
+    "item": "productivity-module-3",
+    "quality": "legendary"
+   },
+   {
+    "count": 2,
+    "item": "pump",
+    "quality": "legendary"
+   },
+   {
+    "count": 10,
+    "item": "railgun-turret",
+    "quality": "legendary"
+   },
+   {
+    "count": 27,
+    "item": "rocket-turret",
+    "quality": "legendary"
+   },
+   {
+    "count": 10,
+    "item": "small-lamp",
+    "quality": "normal"
+   },
+   {
+    "count": 5310,
+    "item": "space-platform-foundation",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "space-platform-starter-pack",
+    "quality": "normal"
+   },
+   {
+    "count": 102,
+    "item": "speed-module-3",
+    "quality": "legendary"
+   },
+   {
+    "count": 2,
+    "item": "stack-inserter",
+    "quality": "legendary"
+   },
+   {
+    "count": 61,
+    "item": "stack-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 4,
+    "item": "storage-tank",
+    "quality": "normal"
+   },
+   {
+    "count": 13,
+    "item": "thruster",
+    "quality": "legendary"
+   },
+   {
+    "count": 10,
+    "item": "turbo-splitter",
+    "quality": "normal"
+   },
+   {
+    "count": 1865,
+    "item": "turbo-transport-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 465,
+    "item": "turbo-underground-belt",
+    "quality": "normal"
+   }
+  ],
+  "modules": [
+   {
+    "count": 62,
+    "item": "productivity-module-3",
+    "quality": "legendary"
+   },
+   {
+    "count": 102,
+    "item": "speed-module-3",
+    "quality": "legendary"
+   }
+  ],
+  "packaged": true,
+  "qualities": {
+   "legendary": 252,
+   "normal": 2751
+  },
+  "quality_exclusions": {
+   "conflicts": {},
+   "machines": 0,
+   "modules": 0,
+   "switchable": {}
+  },
+  "recipes": {
+   "advanced-carbonic-asteroid-crushing": 8,
+   "advanced-metallic-asteroid-crushing": 4,
+   "advanced-oxide-asteroid-crushing": 4,
+   "advanced-thruster-fuel": 1,
+   "advanced-thruster-oxidizer": 1,
+   "casting-copper": 1,
+   "casting-copper-cable": 1,
+   "casting-iron": 1,
+   "casting-steel": 1,
+   "coal-synthesis": 2,
+   "explosive-rocket": 4,
+   "explosives": 2,
+   "firearm-magazine": 2,
+   "fluoroketone-cooling": 1,
+   "ice-melting": 2,
+   "molten-copper": 1,
+   "molten-iron": 1,
+   "piercing-rounds-magazine": 2,
+   "promethium-science-pack": 1,
+   "railgun-ammo": 4,
+   "rocket": 2
+  },
+  "schedule": true,
+  "sha256": "7fc26b5d9ad68db94a24cf1e16b8f526a79dac2a9c0215ba7a09d75a85359674",
+  "size": 3003,
+  "tiles": {
+   "space-platform-foundation": 5310
+  }
+ },
+ "4b8de71cc6fe225010cc66e98c5c0981db78af63": {
+  "additional_requests": [],
+  "copper_and_signal_wires": 1244,
+  "counts": {
+   "accumulator": 592,
+   "arithmetic-combinator": 3,
+   "asteroid-collector": 8,
+   "beacon": 8,
+   "cargo-bay": 31,
+   "chemical-plant": 9,
+   "constant-combinator": 84,
+   "crusher": 98,
+   "decider-combinator": 243,
+   "express-splitter": 1,
+   "express-transport-belt": 147,
+   "fast-inserter": 250,
+   "fast-transport-belt": 42,
+   "laser-turret": 191,
+   "long-handed-inserter": 6,
+   "pipe": 42,
+   "pipe-to-ground": 18,
+   "pump": 3,
+   "selector-combinator": 240,
+   "solar-panel": 603,
+   "space-platform-hub": 1,
+   "thruster": 9,
+   "turbo-splitter": 13,
+   "turbo-transport-belt": 585,
+   "turbo-underground-belt": 40
+  },
+  "kind": "platform",
+  "manifest": [
+   {
+    "count": 592,
+    "item": "accumulator",
+    "quality": "normal"
+   },
+   {
+    "count": 3,
+    "item": "arithmetic-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 8,
+    "item": "asteroid-collector",
+    "quality": "normal"
+   },
+   {
+    "count": 8,
+    "item": "beacon",
+    "quality": "normal"
+   },
+   {
+    "count": 31,
+    "item": "cargo-bay",
+    "quality": "normal"
+   },
+   {
+    "count": 9,
+    "item": "chemical-plant",
+    "quality": "normal"
+   },
+   {
+    "count": 84,
+    "item": "constant-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 98,
+    "item": "crusher",
+    "quality": "normal"
+   },
+   {
+    "count": 243,
+    "item": "decider-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 66,
+    "item": "efficiency-module-2",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "express-splitter",
+    "quality": "normal"
+   },
+   {
+    "count": 147,
+    "item": "express-transport-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 250,
+    "item": "fast-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 42,
+    "item": "fast-transport-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 191,
+    "item": "laser-turret",
+    "quality": "normal"
+   },
+   {
+    "count": 6,
+    "item": "long-handed-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 42,
+    "item": "pipe",
+    "quality": "normal"
+   },
+   {
+    "count": 18,
+    "item": "pipe-to-ground",
+    "quality": "normal"
+   },
+   {
+    "count": 4,
+    "item": "productivity-module-3",
+    "quality": "normal"
+   },
+   {
+    "count": 3,
+    "item": "pump",
+    "quality": "normal"
+   },
+   {
+    "count": 160,
+    "item": "quality-module-3",
+    "quality": "normal"
+   },
+   {
+    "count": 240,
+    "item": "selector-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 603,
+    "item": "solar-panel",
+    "quality": "normal"
+   },
+   {
+    "count": 12693,
+    "item": "space-platform-foundation",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "space-platform-starter-pack",
+    "quality": "normal"
+   },
+   {
+    "count": 9,
+    "item": "speed-module-2",
+    "quality": "normal"
+   },
+   {
+    "count": 9,
+    "item": "thruster",
+    "quality": "normal"
+   },
+   {
+    "count": 13,
+    "item": "turbo-splitter",
+    "quality": "normal"
+   },
+   {
+    "count": 585,
+    "item": "turbo-transport-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 40,
+    "item": "turbo-underground-belt",
+    "quality": "normal"
+   }
+  ],
+  "modules": [
+   {
+    "count": 66,
+    "item": "efficiency-module-2",
+    "quality": "normal"
+   },
+   {
+    "count": 4,
+    "item": "productivity-module-3",
+    "quality": "normal"
+   },
+   {
+    "count": 160,
+    "item": "quality-module-3",
+    "quality": "normal"
+   },
+   {
+    "count": 9,
+    "item": "speed-module-2",
+    "quality": "normal"
+   }
+  ],
+  "packaged": true,
+  "qualities": {
+   "normal": 3267
+  },
+  "quality_exclusions": {
+   "conflicts": {
+    "carbonic-asteroid-reprocessing": 16,
+    "metallic-asteroid-reprocessing": 4,
+    "oxide-asteroid-reprocessing": 4
+   },
+   "machines": 80,
+   "modules": 160,
+   "switchable": {
+    "unset": 136
+   }
+  },
+  "recipes": {
+   "advanced-carbonic-asteroid-crushing": 1,
+   "advanced-oxide-asteroid-crushing": 3,
+   "advanced-thruster-fuel": 3,
+   "advanced-thruster-oxidizer": 3,
+   "carbonic-asteroid-crushing": 4,
+   "carbonic-asteroid-reprocessing": 8,
+   "ice-melting": 3,
+   "metallic-asteroid-crushing": 3,
+   "metallic-asteroid-reprocessing": 4,
+   "oxide-asteroid-crushing": 3,
+   "oxide-asteroid-reprocessing": 4
+  },
+  "schedule": true,
+  "sha256": "db5488d3b3ab709d0d763f880c3c24531bb09f5c59ca169d0ca0349fef5afe29",
+  "size": 3267,
+  "tiles": {
+   "space-platform-foundation": 12693
+  }
+ },
+ "5129be0b4064f5cc8d5065e8f92be0714800a2ba": {
+  "additional_requests": [],
+  "copper_and_signal_wires": 121,
+  "counts": {
+   "accumulator": 100,
+   "arithmetic-combinator": 18,
+   "assembling-machine-3": 2,
+   "asteroid-collector": 14,
+   "cargo-bay": 6,
+   "chemical-plant": 10,
+   "constant-combinator": 19,
+   "crusher": 8,
+   "decider-combinator": 1,
+   "electric-furnace": 10,
+   "fast-inserter": 124,
+   "gun-turret": 50,
+   "long-handed-inserter": 8,
+   "pipe": 153,
+   "pipe-to-ground": 116,
+   "pump": 2,
+   "small-lamp": 880,
+   "solar-panel": 76,
+   "space-platform-hub": 1,
+   "stone-wall": 695,
+   "storage-tank": 6,
+   "thruster": 6,
+   "turbo-transport-belt": 522,
+   "turbo-underground-belt": 98
+  },
+  "kind": "platform",
+  "manifest": [
+   {
+    "count": 100,
+    "item": "accumulator",
+    "quality": "normal"
+   },
+   {
+    "count": 18,
+    "item": "arithmetic-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 2,
+    "item": "assembling-machine-3",
+    "quality": "normal"
+   },
+   {
+    "count": 14,
+    "item": "asteroid-collector",
+    "quality": "normal"
+   },
+   {
+    "count": 6,
+    "item": "cargo-bay",
+    "quality": "normal"
+   },
+   {
+    "count": 10,
+    "item": "chemical-plant",
+    "quality": "normal"
+   },
+   {
+    "count": 19,
+    "item": "constant-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 8,
+    "item": "crusher",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "decider-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 60,
+    "item": "efficiency-module-2",
+    "quality": "normal"
+   },
+   {
+    "count": 10,
+    "item": "electric-furnace",
+    "quality": "normal"
+   },
+   {
+    "count": 124,
+    "item": "fast-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 50,
+    "item": "gun-turret",
+    "quality": "normal"
+   },
+   {
+    "count": 8,
+    "item": "long-handed-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 153,
+    "item": "pipe",
+    "quality": "normal"
+   },
+   {
+    "count": 116,
+    "item": "pipe-to-ground",
+    "quality": "normal"
+   },
+   {
+    "count": 2,
+    "item": "pump",
+    "quality": "normal"
+   },
+   {
+    "count": 880,
+    "item": "small-lamp",
+    "quality": "normal"
+   },
+   {
+    "count": 76,
+    "item": "solar-panel",
+    "quality": "normal"
+   },
+   {
+    "count": 4608,
+    "item": "space-platform-foundation",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "space-platform-starter-pack",
+    "quality": "normal"
+   },
+   {
+    "count": 695,
+    "item": "stone-wall",
+    "quality": "normal"
+   },
+   {
+    "count": 6,
+    "item": "storage-tank",
+    "quality": "normal"
+   },
+   {
+    "count": 6,
+    "item": "thruster",
+    "quality": "normal"
+   },
+   {
+    "count": 522,
+    "item": "turbo-transport-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 98,
+    "item": "turbo-underground-belt",
+    "quality": "normal"
+   }
+  ],
+  "modules": [
+   {
+    "count": 60,
+    "item": "efficiency-module-2",
+    "quality": "normal"
+   }
+  ],
+  "packaged": true,
+  "qualities": {
+   "normal": 2925
+  },
+  "quality_exclusions": {
+   "conflicts": {},
+   "machines": 0,
+   "modules": 0,
+   "switchable": {}
+  },
+  "recipes": {
+   "carbonic-asteroid-crushing": 2,
+   "firearm-magazine": 2,
+   "ice-melting": 2,
+   "metallic-asteroid-crushing": 4,
+   "oxide-asteroid-crushing": 2,
+   "thruster-fuel": 4,
+   "thruster-oxidizer": 4
+  },
+  "schedule": true,
+  "sha256": "e7f7b37ff408056053769129da24b8dc138cfebd35f838476d621d90fb0b1044",
+  "size": 2925,
+  "tiles": {
+   "space-platform-foundation": 4608
+  }
+ },
+ "5455e1cecbf183b7868c5013708e86a7da1bb748": {
+  "additional_requests": [],
+  "copper_and_signal_wires": 1164,
+  "counts": {
+   "asteroid-collector": 52,
+   "beacon": 41,
+   "bulk-inserter": 6,
+   "cargo-bay": 130,
+   "chemical-plant": 40,
+   "constant-combinator": 5,
+   "crusher": 195,
+   "decider-combinator": 328,
+   "display-panel": 1,
+   "express-splitter": 14,
+   "express-transport-belt": 303,
+   "express-underground-belt": 58,
+   "fast-inserter": 308,
+   "heat-exchanger": 66,
+   "heat-pipe": 133,
+   "laser-turret": 361,
+   "long-handed-inserter": 411,
+   "nuclear-reactor": 6,
+   "pipe": 376,
+   "pipe-to-ground": 86,
+   "recycler": 2,
+   "selector-combinator": 5,
+   "solar-panel": 128,
+   "space-platform-hub": 1,
+   "stack-inserter": 1,
+   "steam-turbine": 132,
+   "storage-tank": 33,
+   "thruster": 21,
+   "turbo-splitter": 81,
+   "turbo-transport-belt": 1125,
+   "turbo-underground-belt": 86
+  },
+  "kind": "platform",
+  "manifest": [
+   {
+    "count": 52,
+    "item": "asteroid-collector",
+    "quality": "legendary"
+   },
+   {
+    "count": 41,
+    "item": "beacon",
+    "quality": "normal"
+   },
+   {
+    "count": 4,
+    "item": "bulk-inserter",
+    "quality": "legendary"
+   },
+   {
+    "count": 2,
+    "item": "bulk-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 130,
+    "item": "cargo-bay",
+    "quality": "normal"
+   },
+   {
+    "count": 21,
+    "item": "chemical-plant",
+    "quality": "legendary"
+   },
+   {
+    "count": 19,
+    "item": "chemical-plant",
+    "quality": "normal"
+   },
+   {
+    "count": 5,
+    "item": "constant-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 167,
+    "item": "crusher",
+    "quality": "legendary"
+   },
+   {
+    "count": 28,
+    "item": "crusher",
+    "quality": "normal"
+   },
+   {
+    "count": 328,
+    "item": "decider-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "display-panel",
+    "quality": "normal"
+   },
+   {
+    "count": 48,
+    "item": "efficiency-module",
+    "quality": "normal"
+   },
+   {
+    "count": 20,
+    "item": "efficiency-module-2",
+    "quality": "normal"
+   },
+   {
+    "count": 14,
+    "item": "express-splitter",
+    "quality": "normal"
+   },
+   {
+    "count": 303,
+    "item": "express-transport-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 58,
+    "item": "express-underground-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 9,
+    "item": "fast-inserter",
+    "quality": "legendary"
+   },
+   {
+    "count": 299,
+    "item": "fast-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 66,
+    "item": "heat-exchanger",
+    "quality": "normal"
+   },
+   {
+    "count": 133,
+    "item": "heat-pipe",
+    "quality": "normal"
+   },
+   {
+    "count": 361,
+    "item": "laser-turret",
+    "quality": "normal"
+   },
+   {
+    "count": 411,
+    "item": "long-handed-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 6,
+    "item": "nuclear-reactor",
+    "quality": "normal"
+   },
+   {
+    "count": 376,
+    "item": "pipe",
+    "quality": "normal"
+   },
+   {
+    "count": 86,
+    "item": "pipe-to-ground",
+    "quality": "normal"
+   },
+   {
+    "count": 44,
+    "item": "productivity-module-3",
+    "quality": "normal"
+   },
+   {
+    "count": 320,
+    "item": "quality-module-2",
+    "quality": "legendary"
+   },
+   {
+    "count": 2,
+    "item": "recycler",
+    "quality": "normal"
+   },
+   {
+    "count": 5,
+    "item": "selector-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 128,
+    "item": "solar-panel",
+    "quality": "normal"
+   },
+   {
+    "count": 14588,
+    "item": "space-platform-foundation",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "space-platform-starter-pack",
+    "quality": "normal"
+   },
+   {
+    "count": 118,
+    "item": "speed-module-3",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "stack-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 132,
+    "item": "steam-turbine",
+    "quality": "normal"
+   },
+   {
+    "count": 33,
+    "item": "storage-tank",
+    "quality": "normal"
+   },
+   {
+    "count": 21,
+    "item": "thruster",
+    "quality": "legendary"
+   },
+   {
+    "count": 81,
+    "item": "turbo-splitter",
+    "quality": "normal"
+   },
+   {
+    "count": 1125,
+    "item": "turbo-transport-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 86,
+    "item": "turbo-underground-belt",
+    "quality": "normal"
+   }
+  ],
+  "modules": [
+   {
+    "count": 48,
+    "item": "efficiency-module",
+    "quality": "normal"
+   },
+   {
+    "count": 20,
+    "item": "efficiency-module-2",
+    "quality": "normal"
+   },
+   {
+    "count": 44,
+    "item": "productivity-module-3",
+    "quality": "normal"
+   },
+   {
+    "count": 320,
+    "item": "quality-module-2",
+    "quality": "legendary"
+   },
+   {
+    "count": 118,
+    "item": "speed-module-3",
+    "quality": "normal"
+   }
+  ],
+  "packaged": true,
+  "qualities": {
+   "legendary": 274,
+   "normal": 4261
+  },
+  "quality_exclusions": {
+   "conflicts": {
+    "carbonic-asteroid-reprocessing": 114,
+    "metallic-asteroid-reprocessing": 138,
+    "oxide-asteroid-reprocessing": 68
+   },
+   "machines": 160,
+   "modules": 320,
+   "switchable": {}
+  },
+  "recipes": {
+   "advanced-carbonic-asteroid-crushing": 1,
+   "advanced-oxide-asteroid-crushing": 7,
+   "advanced-thruster-fuel": 7,
+   "advanced-thruster-oxidizer": 7,
+   "carbonic-asteroid-crushing": 8,
+   "carbonic-asteroid-reprocessing": 58,
+   "ice-melting": 26,
+   "metallic-asteroid-crushing": 8,
+   "metallic-asteroid-reprocessing": 70,
+   "oxide-asteroid-crushing": 8,
+   "oxide-asteroid-reprocessing": 35
+  },
+  "schedule": true,
+  "sha256": "659c2368764798c1f64179ba22d68ceae4e3c6e27dae280bd5e315cd4785567d",
+  "size": 4535,
+  "tiles": {
+   "space-platform-foundation": 14588
+  }
+ },
+ "67d95a8915661849a71495bf1a3d88fe17663162": {
+  "additional_requests": [],
+  "copper_and_signal_wires": 24,
+  "counts": {
+   "asteroid-collector": 110,
+   "crusher": 16,
+   "fast-inserter": 162,
+   "fast-splitter": 2,
+   "fast-transport-belt": 1440,
+   "fast-underground-belt": 6,
+   "long-handed-inserter": 32,
+   "solar-panel": 310,
+   "space-platform-hub": 1
+  },
+  "kind": "platform",
+  "manifest": [
+   {
+    "count": 110,
+    "item": "asteroid-collector",
+    "quality": "normal"
+   },
+   {
+    "count": 16,
+    "item": "crusher",
+    "quality": "normal"
+   },
+   {
+    "count": 162,
+    "item": "fast-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 2,
+    "item": "fast-splitter",
+    "quality": "normal"
+   },
+   {
+    "count": 1440,
+    "item": "fast-transport-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 6,
+    "item": "fast-underground-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 32,
+    "item": "long-handed-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 310,
+    "item": "solar-panel",
+    "quality": "normal"
+   },
+   {
+    "count": 6704,
+    "item": "space-platform-foundation",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "space-platform-starter-pack",
+    "quality": "normal"
+   },
+   {
+    "count": 32,
+    "item": "speed-module-3",
+    "quality": "normal"
+   }
+  ],
+  "modules": [
+   {
+    "count": 32,
+    "item": "speed-module-3",
+    "quality": "normal"
+   }
+  ],
+  "packaged": true,
+  "qualities": {
+   "normal": 2079
+  },
+  "quality_exclusions": {
+   "conflicts": {},
+   "machines": 0,
+   "modules": 0,
+   "switchable": {}
+  },
+  "recipes": {
+   "advanced-oxide-asteroid-crushing": 8,
+   "carbonic-asteroid-reprocessing": 4,
+   "metallic-asteroid-reprocessing": 4
+  },
+  "schedule": false,
+  "sha256": "49337ebe6aa2b5fa6fada61139b1cc65206cd31b8d0d6961746707404fbd2930",
+  "size": 2079,
+  "tiles": {
+   "space-platform-foundation": 6704
+  }
+ },
+ "762c3fbf67c761e5b09482baf92274f126cade59": {
+  "additional_requests": [],
+  "copper_and_signal_wires": 1,
+  "counts": {
+   "accumulator": 7,
+   "assembling-machine-3": 1,
+   "beacon": 20,
+   "bulk-inserter": 9,
+   "cargo-bay": 2,
+   "electric-furnace": 1,
+   "solar-panel": 32,
+   "space-platform-hub": 1,
+   "stack-inserter": 2,
+   "turbo-transport-belt": 23,
+   "turbo-underground-belt": 13
+  },
+  "kind": "platform",
+  "manifest": [
+   {
+    "count": 7,
+    "item": "accumulator",
+    "quality": "legendary"
+   },
+   {
+    "count": 1,
+    "item": "assembling-machine-3",
+    "quality": "legendary"
+   },
+   {
+    "count": 20,
+    "item": "beacon",
+    "quality": "legendary"
+   },
+   {
+    "count": 8,
+    "item": "bulk-inserter",
+    "quality": "legendary"
+   },
+   {
+    "count": 1,
+    "item": "bulk-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 2,
+    "item": "cargo-bay",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "electric-furnace",
+    "quality": "legendary"
+   },
+   {
+    "count": 6,
+    "item": "productivity-module-3",
+    "quality": "legendary"
+   },
+   {
+    "count": 32,
+    "item": "solar-panel",
+    "quality": "legendary"
+   },
+   {
+    "count": 684,
+    "item": "space-platform-foundation",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "space-platform-starter-pack",
+    "quality": "normal"
+   },
+   {
+    "count": 40,
+    "item": "speed-module-3",
+    "quality": "legendary"
+   },
+   {
+    "count": 2,
+    "item": "stack-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 23,
+    "item": "turbo-transport-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 13,
+    "item": "turbo-underground-belt",
+    "quality": "normal"
+   }
+  ],
+  "modules": [
+   {
+    "count": 6,
+    "item": "productivity-module-3",
+    "quality": "legendary"
+   },
+   {
+    "count": 40,
+    "item": "speed-module-3",
+    "quality": "legendary"
+   }
+  ],
+  "packaged": true,
+  "qualities": {
+   "legendary": 69,
+   "normal": 42
+  },
+  "quality_exclusions": {
+   "conflicts": {},
+   "machines": 0,
+   "modules": 0,
+   "switchable": {}
+  },
+  "recipes": {
+   "space-science-pack": 1
+  },
+  "schedule": false,
+  "sha256": "e86eec50bf89eb1bb17ced53d80f1b7b469b8f2f6955235903c04514def42a23",
+  "size": 111,
+  "tiles": {
+   "space-platform-foundation": 684
+  }
+ },
+ "79bb738e01e346a9fc868ef7880299b7d08bd959": {
+  "additional_requests": [],
+  "copper_and_signal_wires": 48,
+  "counts": {
+   "accumulator": 66,
+   "arithmetic-combinator": 10,
+   "assembling-machine-2": 6,
+   "asteroid-collector": 8,
+   "cargo-bay": 13,
+   "constant-combinator": 10,
+   "crusher": 6,
+   "electric-furnace": 8,
+   "fast-inserter": 70,
+   "long-handed-inserter": 8,
+   "small-lamp": 108,
+   "solar-panel": 22,
+   "space-platform-hub": 1,
+   "splitter": 8,
+   "transport-belt": 564,
+   "underground-belt": 8
+  },
+  "kind": "platform",
+  "manifest": [
+   {
+    "count": 66,
+    "item": "accumulator",
+    "quality": "normal"
+   },
+   {
+    "count": 10,
+    "item": "arithmetic-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 6,
+    "item": "assembling-machine-2",
+    "quality": "normal"
+   },
+   {
+    "count": 8,
+    "item": "asteroid-collector",
+    "quality": "normal"
+   },
+   {
+    "count": 13,
+    "item": "cargo-bay",
+    "quality": "normal"
+   },
+   {
+    "count": 10,
+    "item": "constant-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 6,
+    "item": "crusher",
+    "quality": "normal"
+   },
+   {
+    "count": 40,
+    "item": "efficiency-module",
+    "quality": "normal"
+   },
+   {
+    "count": 8,
+    "item": "electric-furnace",
+    "quality": "normal"
+   },
+   {
+    "count": 70,
+    "item": "fast-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 8,
+    "item": "long-handed-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 108,
+    "item": "small-lamp",
+    "quality": "normal"
+   },
+   {
+    "count": 22,
+    "item": "solar-panel",
+    "quality": "normal"
+   },
+   {
+    "count": 1748,
+    "item": "space-platform-foundation",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "space-platform-starter-pack",
+    "quality": "normal"
+   },
+   {
+    "count": 8,
+    "item": "splitter",
+    "quality": "normal"
+   },
+   {
+    "count": 564,
+    "item": "transport-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 8,
+    "item": "underground-belt",
+    "quality": "normal"
+   }
+  ],
+  "modules": [
+   {
+    "count": 40,
+    "item": "efficiency-module",
+    "quality": "normal"
+   }
+  ],
+  "packaged": true,
+  "qualities": {
+   "normal": 916
+  },
+  "quality_exclusions": {
+   "conflicts": {},
+   "machines": 0,
+   "modules": 0,
+   "switchable": {}
+  },
+  "recipes": {
+   "carbonic-asteroid-crushing": 2,
+   "metallic-asteroid-crushing": 2,
+   "oxide-asteroid-crushing": 2,
+   "space-science-pack": 6
+  },
+  "schedule": true,
+  "sha256": "db13ba34f0e1be2dd2de906d926503458a16eb645697b3dc64f3dd7a84a820a5",
+  "size": 916,
+  "tiles": {
+   "space-platform-foundation": 1748
+  }
+ },
+ "7bc236b4794389806db9550134a25fcb0bda6761": {
+  "additional_requests": [],
+  "copper_and_signal_wires": 73,
+  "counts": {
+   "accumulator": 27,
+   "assembling-machine-3": 2,
+   "asteroid-collector": 4,
+   "beacon": 14,
+   "bulk-inserter": 57,
+   "chemical-plant": 3,
+   "constant-combinator": 3,
+   "crusher": 5,
+   "cryogenic-plant": 1,
+   "decider-combinator": 21,
+   "foundry": 1,
+   "fusion-generator": 1,
+   "fusion-reactor": 1,
+   "gun-turret": 14,
+   "inserter": 1,
+   "laser-turret": 10,
+   "long-handed-inserter": 4,
+   "medium-electric-pole": 4,
+   "pipe": 51,
+   "pipe-to-ground": 12,
+   "pump": 6,
+   "railgun-turret": 5,
+   "rocket-turret": 8,
+   "selector-combinator": 3,
+   "small-lamp": 2,
+   "space-platform-hub": 1,
+   "stack-inserter": 4,
+   "storage-tank": 5,
+   "thruster": 1,
+   "turbo-splitter": 1,
+   "turbo-transport-belt": 19,
+   "turbo-underground-belt": 22
+  },
+  "kind": "platform",
+  "manifest": [
+   {
+    "count": 27,
+    "item": "accumulator",
+    "quality": "legendary"
+   },
+   {
+    "count": 2,
+    "item": "assembling-machine-3",
+    "quality": "legendary"
+   },
+   {
+    "count": 4,
+    "item": "asteroid-collector",
+    "quality": "legendary"
+   },
+   {
+    "count": 14,
+    "item": "beacon",
+    "quality": "legendary"
+   },
+   {
+    "count": 53,
+    "item": "bulk-inserter",
+    "quality": "legendary"
+   },
+   {
+    "count": 4,
+    "item": "bulk-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 3,
+    "item": "chemical-plant",
+    "quality": "legendary"
+   },
+   {
+    "count": 3,
+    "item": "constant-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 5,
+    "item": "crusher",
+    "quality": "legendary"
+   },
+   {
+    "count": 1,
+    "item": "cryogenic-plant",
+    "quality": "normal"
+   },
+   {
+    "count": 5,
+    "item": "decider-combinator",
+    "quality": "legendary"
+   },
+   {
+    "count": 16,
+    "item": "decider-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "foundry",
+    "quality": "legendary"
+   },
+   {
+    "count": 1,
+    "item": "fusion-generator",
+    "quality": "legendary"
+   },
+   {
+    "count": 1,
+    "item": "fusion-reactor",
+    "quality": "uncommon"
+   },
+   {
+    "count": 14,
+    "item": "gun-turret",
+    "quality": "legendary"
+   },
+   {
+    "count": 1,
+    "item": "inserter",
+    "quality": "legendary"
+   },
+   {
+    "count": 10,
+    "item": "laser-turret",
+    "quality": "legendary"
+   },
+   {
+    "count": 4,
+    "item": "long-handed-inserter",
+    "quality": "legendary"
+   },
+   {
+    "count": 4,
+    "item": "medium-electric-pole",
+    "quality": "legendary"
+   },
+   {
+    "count": 51,
+    "item": "pipe",
+    "quality": "normal"
+   },
+   {
+    "count": 12,
+    "item": "pipe-to-ground",
+    "quality": "normal"
+   },
+   {
+    "count": 21,
+    "item": "productivity-module-3",
+    "quality": "legendary"
+   },
+   {
+    "count": 6,
+    "item": "pump",
+    "quality": "legendary"
+   },
+   {
+    "count": 5,
+    "item": "railgun-turret",
+    "quality": "uncommon"
+   },
+   {
+    "count": 8,
+    "item": "rocket-turret",
+    "quality": "rare"
+   },
+   {
+    "count": 2,
+    "item": "selector-combinator",
+    "quality": "legendary"
+   },
+   {
+    "count": 1,
+    "item": "selector-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 2,
+    "item": "small-lamp",
+    "quality": "normal"
+   },
+   {
+    "count": 1091,
+    "item": "space-platform-foundation",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "space-platform-starter-pack",
+    "quality": "normal"
+   },
+   {
+    "count": 36,
+    "item": "speed-module-3",
+    "quality": "legendary"
+   },
+   {
+    "count": 4,
+    "item": "stack-inserter",
+    "quality": "legendary"
+   },
+   {
+    "count": 5,
+    "item": "storage-tank",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "thruster",
+    "quality": "legendary"
+   },
+   {
+    "count": 1,
+    "item": "turbo-splitter",
+    "quality": "normal"
+   },
+   {
+    "count": 19,
+    "item": "turbo-transport-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 22,
+    "item": "turbo-underground-belt",
+    "quality": "normal"
+   }
+  ],
+  "modules": [
+   {
+    "count": 21,
+    "item": "productivity-module-3",
+    "quality": "legendary"
+   },
+   {
+    "count": 36,
+    "item": "speed-module-3",
+    "quality": "legendary"
+   }
+  ],
+  "packaged": true,
+  "qualities": {
+   "legendary": 162,
+   "normal": 137,
+   "rare": 8,
+   "uncommon": 6
+  },
+  "quality_exclusions": {
+   "conflicts": {},
+   "machines": 0,
+   "modules": 0,
+   "switchable": {}
+  },
+  "recipes": {
+   "advanced-carbonic-asteroid-crushing": 1,
+   "advanced-metallic-asteroid-crushing": 1,
+   "advanced-oxide-asteroid-crushing": 1,
+   "advanced-thruster-fuel": 1,
+   "advanced-thruster-oxidizer": 1,
+   "fluoroketone-cooling": 1,
+   "molten-iron": 1,
+   "oxide-asteroid-reprocessing": 1
+  },
+  "schedule": true,
+  "sha256": "94bbfeb1a8e90ab8fdb65af0a8ddceb83ef2353d74e692119988c0130c9aa0aa",
+  "size": 313,
+  "tiles": {
+   "space-platform-foundation": 1091
+  }
+ },
+ "7ec40cab8685a607410a0075f5e093245e943f47": {
+  "additional_requests": [],
+  "copper_and_signal_wires": 21,
+  "counts": {
+   "arithmetic-combinator": 1,
+   "asteroid-collector": 52,
+   "constant-combinator": 3,
+   "crusher": 14,
+   "display-panel": 1,
+   "fast-inserter": 88,
+   "fast-transport-belt": 450,
+   "solar-panel": 74,
+   "space-platform-hub": 1
+  },
+  "kind": "platform",
+  "manifest": [
+   {
+    "count": 1,
+    "item": "arithmetic-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 52,
+    "item": "asteroid-collector",
+    "quality": "normal"
+   },
+   {
+    "count": 3,
+    "item": "constant-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 14,
+    "item": "crusher",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "display-panel",
+    "quality": "normal"
+   },
+   {
+    "count": 88,
+    "item": "fast-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 450,
+    "item": "fast-transport-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 12,
+    "item": "productivity-module-2",
+    "quality": "normal"
+   },
+   {
+    "count": 74,
+    "item": "solar-panel",
+    "quality": "normal"
+   },
+   {
+    "count": 1696,
+    "item": "space-platform-foundation",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "space-platform-starter-pack",
+    "quality": "normal"
+   }
+  ],
+  "modules": [
+   {
+    "count": 12,
+    "item": "productivity-module-2",
+    "quality": "normal"
+   }
+  ],
+  "packaged": true,
+  "qualities": {
+   "normal": 684
+  },
+  "quality_exclusions": {
+   "conflicts": {},
+   "machines": 0,
+   "modules": 0,
+   "switchable": {}
+  },
+  "recipes": {
+   "advanced-oxide-asteroid-crushing": 6,
+   "carbonic-asteroid-reprocessing": 4,
+   "metallic-asteroid-reprocessing": 4
+  },
+  "schedule": true,
+  "sha256": "18e04586992f4175f93b4692738307f3144f5a4082a1fa8f9622b62dd9c26526",
+  "size": 684,
+  "tiles": {
+   "space-platform-foundation": 1696
+  }
+ },
+ "84ce4af1fc3ecb98f20344a7206a51c5ecdc6d79": {
+  "additional_requests": [],
+  "copper_and_signal_wires": 1401,
+  "counts": {
+   "accumulator": 277,
+   "arithmetic-combinator": 7,
+   "assembling-machine-3": 26,
+   "asteroid-collector": 34,
+   "beacon": 43,
+   "bulk-inserter": 758,
+   "cargo-bay": 80,
+   "chemical-plant": 8,
+   "constant-combinator": 5,
+   "crusher": 280,
+   "cryogenic-plant": 5,
+   "decider-combinator": 20,
+   "electromagnetic-plant": 1,
+   "foundry": 8,
+   "fusion-generator": 12,
+   "fusion-reactor": 2,
+   "land-mine": 566,
+   "laser-turret": 227,
+   "long-handed-inserter": 49,
+   "pipe": 276,
+   "pipe-to-ground": 68,
+   "programmable-speaker": 1,
+   "pump": 3,
+   "railgun-turret": 20,
+   "rocket-turret": 79,
+   "selector-combinator": 436,
+   "solar-panel": 512,
+   "space-platform-hub": 1,
+   "stack-inserter": 93,
+   "storage-tank": 12,
+   "thruster": 25,
+   "turbo-splitter": 25,
+   "turbo-transport-belt": 2376,
+   "turbo-underground-belt": 907
+  },
+  "kind": "platform",
+  "manifest": [
+   {
+    "count": 277,
+    "item": "accumulator",
+    "quality": "legendary"
+   },
+   {
+    "count": 7,
+    "item": "arithmetic-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 26,
+    "item": "assembling-machine-3",
+    "quality": "legendary"
+   },
+   {
+    "count": 34,
+    "item": "asteroid-collector",
+    "quality": "legendary"
+   },
+   {
+    "count": 43,
+    "item": "beacon",
+    "quality": "legendary"
+   },
+   {
+    "count": 758,
+    "item": "bulk-inserter",
+    "quality": "legendary"
+   },
+   {
+    "count": 80,
+    "item": "cargo-bay",
+    "quality": "legendary"
+   },
+   {
+    "count": 8,
+    "item": "chemical-plant",
+    "quality": "legendary"
+   },
+   {
+    "count": 5,
+    "item": "constant-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 280,
+    "item": "crusher",
+    "quality": "legendary"
+   },
+   {
+    "count": 5,
+    "item": "cryogenic-plant",
+    "quality": "legendary"
+   },
+   {
+    "count": 20,
+    "item": "decider-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 8,
+    "item": "efficiency-module-3",
+    "quality": "legendary"
+   },
+   {
+    "count": 1,
+    "item": "electromagnetic-plant",
+    "quality": "legendary"
+   },
+   {
+    "count": 8,
+    "item": "foundry",
+    "quality": "legendary"
+   },
+   {
+    "count": 12,
+    "item": "fusion-generator",
+    "quality": "legendary"
+   },
+   {
+    "count": 2,
+    "item": "fusion-reactor",
+    "quality": "legendary"
+   },
+   {
+    "count": 566,
+    "item": "land-mine",
+    "quality": "normal"
+   },
+   {
+    "count": 227,
+    "item": "laser-turret",
+    "quality": "legendary"
+   },
+   {
+    "count": 49,
+    "item": "long-handed-inserter",
+    "quality": "legendary"
+   },
+   {
+    "count": 276,
+    "item": "pipe",
+    "quality": "normal"
+   },
+   {
+    "count": 68,
+    "item": "pipe-to-ground",
+    "quality": "normal"
+   },
+   {
+    "count": 133,
+    "item": "productivity-module-3",
+    "quality": "legendary"
+   },
+   {
+    "count": 1,
+    "item": "programmable-speaker",
+    "quality": "normal"
+   },
+   {
+    "count": 3,
+    "item": "pump",
+    "quality": "legendary"
+   },
+   {
+    "count": 506,
+    "item": "quality-module-3",
+    "quality": "legendary"
+   },
+   {
+    "count": 20,
+    "item": "railgun-turret",
+    "quality": "legendary"
+   },
+   {
+    "count": 79,
+    "item": "rocket-turret",
+    "quality": "legendary"
+   },
+   {
+    "count": 436,
+    "item": "selector-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 512,
+    "item": "solar-panel",
+    "quality": "legendary"
+   },
+   {
+    "count": 21058,
+    "item": "space-platform-foundation",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "space-platform-starter-pack",
+    "quality": "normal"
+   },
+   {
+    "count": 204,
+    "item": "speed-module-3",
+    "quality": "legendary"
+   },
+   {
+    "count": 93,
+    "item": "stack-inserter",
+    "quality": "legendary"
+   },
+   {
+    "count": 12,
+    "item": "storage-tank",
+    "quality": "normal"
+   },
+   {
+    "count": 25,
+    "item": "thruster",
+    "quality": "legendary"
+   },
+   {
+    "count": 25,
+    "item": "turbo-splitter",
+    "quality": "normal"
+   },
+   {
+    "count": 2376,
+    "item": "turbo-transport-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 907,
+    "item": "turbo-underground-belt",
+    "quality": "normal"
+   }
+  ],
+  "modules": [
+   {
+    "count": 8,
+    "item": "efficiency-module-3",
+    "quality": "legendary"
+   },
+   {
+    "count": 133,
+    "item": "productivity-module-3",
+    "quality": "legendary"
+   },
+   {
+    "count": 506,
+    "item": "quality-module-3",
+    "quality": "legendary"
+   },
+   {
+    "count": 204,
+    "item": "speed-module-3",
+    "quality": "legendary"
+   }
+  ],
+  "packaged": true,
+  "qualities": {
+   "legendary": 2542,
+   "normal": 4700
+  },
+  "quality_exclusions": {
+   "conflicts": {
+    "carbonic-asteroid-reprocessing": 100,
+    "metallic-asteroid-reprocessing": 94,
+    "oxide-asteroid-reprocessing": 100
+   },
+   "machines": 253,
+   "modules": 506,
+   "switchable": {
+    "unset": 212
+   }
+  },
+  "recipes": {
+   "advanced-carbonic-asteroid-crushing": 4,
+   "advanced-thruster-fuel": 2,
+   "advanced-thruster-oxidizer": 2,
+   "carbonic-asteroid-reprocessing": 52,
+   "casting-copper-cable": 1,
+   "casting-iron": 3,
+   "casting-iron-gear-wheel": 1,
+   "casting-steel": 1,
+   "coal-synthesis": 2,
+   "electronic-circuit": 1,
+   "empty-fluoroketone-cold-barrel": 1,
+   "explosive-rocket": 4,
+   "explosives": 3,
+   "fluoroketone-cooling": 1,
+   "ice-melting": 2,
+   "land-mine": 1,
+   "metallic-asteroid-reprocessing": 49,
+   "molten-copper": 1,
+   "molten-iron": 1,
+   "oxide-asteroid-reprocessing": 52,
+   "promethium-science-pack": 1,
+   "railgun-ammo": 8,
+   "repair-pack": 1,
+   "rocket": 10,
+   "space-platform-foundation": 1
+  },
+  "schedule": true,
+  "sha256": "2ff34f86767b6ae861a58a4ad3ad691e1173ed086aa3378ff3900680b022e2ee",
+  "size": 7242,
+  "tiles": {
+   "space-platform-foundation": 21058
+  }
+ },
+ "90c327bd7029fe7f48513bbe9ee40f94b9d8f6d6": {
+  "additional_requests": [],
+  "copper_and_signal_wires": 6465,
+  "counts": {
+   "active-provider-chest": 28,
+   "arithmetic-combinator": 72,
+   "bulk-inserter": 33,
+   "cargo-bay": 194,
+   "constant-combinator": 13,
+   "decider-combinator": 1000,
+   "display-panel": 312,
+   "elevated-straight-rail": 24,
+   "landing-pad-unloading-bay": 39,
+   "medium-electric-pole": 384,
+   "rail-ramp": 24,
+   "rail-signal": 36,
+   "requester-chest": 6,
+   "roboport": 12,
+   "small-lamp": 1732,
+   "stack-inserter": 48,
+   "straight-rail": 144,
+   "substation": 45,
+   "train-stop": 12,
+   "turbo-splitter": 24,
+   "turbo-transport-belt": 804,
+   "turbo-underground-belt": 192
+  },
+  "kind": "rail",
+  "manifest": [
+   {
+    "count": 28,
+    "item": "active-provider-chest",
+    "quality": "legendary"
+   },
+   {
+    "count": 72,
+    "item": "arithmetic-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 33,
+    "item": "bulk-inserter",
+    "quality": "legendary"
+   },
+   {
+    "count": 194,
+    "item": "cargo-bay",
+    "quality": "legendary"
+   },
+   {
+    "count": 13,
+    "item": "constant-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 1000,
+    "item": "decider-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 312,
+    "item": "display-panel",
+    "quality": "normal"
+   },
+   {
+    "count": 24,
+    "item": "elevated-straight-rail",
+    "quality": "normal"
+   },
+   {
+    "count": 39,
+    "item": "landing-pad-unloading-bay",
+    "quality": "legendary"
+   },
+   {
+    "count": 384,
+    "item": "medium-electric-pole",
+    "quality": "legendary"
+   },
+   {
+    "count": 144,
+    "item": "rail",
+    "quality": "normal"
+   },
+   {
+    "count": 24,
+    "item": "rail-ramp",
+    "quality": "normal"
+   },
+   {
+    "count": 36,
+    "item": "rail-signal",
+    "quality": "normal"
+   },
+   {
+    "count": 6,
+    "item": "requester-chest",
+    "quality": "legendary"
+   },
+   {
+    "count": 12,
+    "item": "roboport",
+    "quality": "legendary"
+   },
+   {
+    "count": 1732,
+    "item": "small-lamp",
+    "quality": "normal"
+   },
+   {
+    "count": 48,
+    "item": "stack-inserter",
+    "quality": "legendary"
+   },
+   {
+    "count": 45,
+    "item": "substation",
+    "quality": "legendary"
+   },
+   {
+    "count": 12,
+    "item": "train-stop",
+    "quality": "normal"
+   },
+   {
+    "count": 24,
+    "item": "turbo-splitter",
+    "quality": "normal"
+   },
+   {
+    "count": 804,
+    "item": "turbo-transport-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 192,
+    "item": "turbo-underground-belt",
+    "quality": "normal"
+   }
+  ],
+  "modules": [],
+  "packaged": true,
+  "qualities": {
+   "legendary": 789,
+   "normal": 4389
+  },
+  "quality_exclusions": {
+   "conflicts": {},
+   "machines": 0,
+   "modules": 0,
+   "switchable": {}
+  },
+  "recipes": {},
+  "schedule": false,
+  "sha256": "e498495b58db5bf05dded0c0cc9257f2dac87902208977f43e62840d097b08d9",
+  "size": 5178,
+  "tiles": {}
+ },
+ "a3ef0d7c14a05183fe6e76c7c3887ef4cf01ea13": {
+  "additional_requests": [],
+  "copper_and_signal_wires": 71,
+  "counts": {
+   "assembling-machine-2": 1,
+   "assembling-machine-3": 29,
+   "asteroid-collector": 11,
+   "bulk-inserter": 95,
+   "cargo-bay": 12,
+   "constant-combinator": 1,
+   "crusher": 4,
+   "decider-combinator": 6,
+   "electric-furnace": 5,
+   "solar-panel": 58,
+   "space-platform-hub": 1,
+   "turbo-splitter": 1,
+   "turbo-transport-belt": 241
+  },
+  "kind": "platform",
+  "manifest": [
+   {
+    "count": 1,
+    "item": "assembling-machine-2",
+    "quality": "normal"
+   },
+   {
+    "count": 29,
+    "item": "assembling-machine-3",
+    "quality": "normal"
+   },
+   {
+    "count": 11,
+    "item": "asteroid-collector",
+    "quality": "normal"
+   },
+   {
+    "count": 95,
+    "item": "bulk-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 12,
+    "item": "cargo-bay",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "constant-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 4,
+    "item": "crusher",
+    "quality": "normal"
+   },
+   {
+    "count": 6,
+    "item": "decider-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 5,
+    "item": "electric-furnace",
+    "quality": "normal"
+   },
+   {
+    "count": 58,
+    "item": "solar-panel",
+    "quality": "normal"
+   },
+   {
+    "count": 1711,
+    "item": "space-platform-foundation",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "space-platform-starter-pack",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "turbo-splitter",
+    "quality": "normal"
+   },
+   {
+    "count": 241,
+    "item": "turbo-transport-belt",
+    "quality": "normal"
+   }
+  ],
+  "modules": [],
+  "packaged": true,
+  "qualities": {
+   "normal": 465
+  },
+  "quality_exclusions": {
+   "conflicts": {},
+   "machines": 0,
+   "modules": 0,
+   "switchable": {}
+  },
+  "recipes": {
+   "oxide-asteroid-crushing": 2,
+   "space-science-pack": 30
+  },
+  "schedule": false,
+  "sha256": "12fea61e1d8759670e94cbe88c442acd636147be86d4d2727d2a72cea0f67a51",
+  "size": 465,
+  "tiles": {
+   "space-platform-foundation": 1711
+  }
+ },
+ "b385c9a04fa68782169a009962131afabd42ba73": {
+  "additional_requests": [],
+  "copper_and_signal_wires": 98,
+  "counts": {
+   "arithmetic-combinator": 11,
+   "assembling-machine-3": 10,
+   "asteroid-collector": 10,
+   "bulk-inserter": 11,
+   "cargo-bay": 160,
+   "chemical-plant": 14,
+   "constant-combinator": 14,
+   "crusher": 12,
+   "decider-combinator": 2,
+   "fast-inserter": 164,
+   "foundry": 4,
+   "gun-turret": 89,
+   "heat-exchanger": 16,
+   "heat-pipe": 86,
+   "long-handed-inserter": 24,
+   "nuclear-reactor": 2,
+   "pipe": 380,
+   "pipe-to-ground": 36,
+   "pump": 2,
+   "rocket-turret": 24,
+   "small-lamp": 331,
+   "space-platform-hub": 1,
+   "stack-inserter": 16,
+   "steam-turbine": 28,
+   "stone-wall": 110,
+   "storage-tank": 54,
+   "thruster": 10,
+   "turbo-transport-belt": 368,
+   "turbo-underground-belt": 82
+  },
+  "kind": "platform",
+  "manifest": [
+   {
+    "count": 11,
+    "item": "arithmetic-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 10,
+    "item": "assembling-machine-3",
+    "quality": "normal"
+   },
+   {
+    "count": 10,
+    "item": "asteroid-collector",
+    "quality": "normal"
+   },
+   {
+    "count": 11,
+    "item": "bulk-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 160,
+    "item": "cargo-bay",
+    "quality": "normal"
+   },
+   {
+    "count": 14,
+    "item": "chemical-plant",
+    "quality": "normal"
+   },
+   {
+    "count": 14,
+    "item": "constant-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 12,
+    "item": "crusher",
+    "quality": "normal"
+   },
+   {
+    "count": 2,
+    "item": "decider-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 54,
+    "item": "efficiency-module",
+    "quality": "normal"
+   },
+   {
+    "count": 164,
+    "item": "fast-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 4,
+    "item": "foundry",
+    "quality": "normal"
+   },
+   {
+    "count": 89,
+    "item": "gun-turret",
+    "quality": "normal"
+   },
+   {
+    "count": 16,
+    "item": "heat-exchanger",
+    "quality": "normal"
+   },
+   {
+    "count": 86,
+    "item": "heat-pipe",
+    "quality": "normal"
+   },
+   {
+    "count": 24,
+    "item": "long-handed-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 2,
+    "item": "nuclear-reactor",
+    "quality": "normal"
+   },
+   {
+    "count": 380,
+    "item": "pipe",
+    "quality": "normal"
+   },
+   {
+    "count": 36,
+    "item": "pipe-to-ground",
+    "quality": "normal"
+   },
+   {
+    "count": 2,
+    "item": "pump",
+    "quality": "normal"
+   },
+   {
+    "count": 24,
+    "item": "rocket-turret",
+    "quality": "normal"
+   },
+   {
+    "count": 331,
+    "item": "small-lamp",
+    "quality": "normal"
+   },
+   {
+    "count": 6548,
+    "item": "space-platform-foundation",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "space-platform-starter-pack",
+    "quality": "normal"
+   },
+   {
+    "count": 66,
+    "item": "speed-module-3",
+    "quality": "normal"
+   },
+   {
+    "count": 16,
+    "item": "stack-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 28,
+    "item": "steam-turbine",
+    "quality": "normal"
+   },
+   {
+    "count": 110,
+    "item": "stone-wall",
+    "quality": "normal"
+   },
+   {
+    "count": 54,
+    "item": "storage-tank",
+    "quality": "normal"
+   },
+   {
+    "count": 10,
+    "item": "thruster",
+    "quality": "normal"
+   },
+   {
+    "count": 368,
+    "item": "turbo-transport-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 82,
+    "item": "turbo-underground-belt",
+    "quality": "normal"
+   }
+  ],
+  "modules": [
+   {
+    "count": 54,
+    "item": "efficiency-module",
+    "quality": "normal"
+   },
+   {
+    "count": 66,
+    "item": "speed-module-3",
+    "quality": "normal"
+   }
+  ],
+  "packaged": true,
+  "qualities": {
+   "normal": 2071
+  },
+  "quality_exclusions": {
+   "conflicts": {},
+   "machines": 0,
+   "modules": 0,
+   "switchable": {}
+  },
+  "recipes": {
+   "advanced-carbonic-asteroid-crushing": 4,
+   "advanced-oxide-asteroid-crushing": 1,
+   "advanced-thruster-fuel": 2,
+   "advanced-thruster-oxidizer": 2,
+   "carbonic-asteroid-crushing": 1,
+   "carbonic-asteroid-reprocessing": 1,
+   "casting-iron": 2,
+   "coal-synthesis": 2,
+   "explosives": 4,
+   "firearm-magazine": 2,
+   "ice-melting": 4,
+   "metallic-asteroid-crushing": 1,
+   "metallic-asteroid-reprocessing": 1,
+   "molten-iron": 2,
+   "oxide-asteroid-crushing": 2,
+   "oxide-asteroid-reprocessing": 1,
+   "rocket": 8
+  },
+  "schedule": true,
+  "sha256": "f034d7ef6f35d54077524688256cc5bbcdaba8a9c310087750105753335b49e2",
+  "size": 2071,
+  "tiles": {
+   "space-platform-foundation": 6548
+  }
+ },
+ "c39de1d7401959b36b8d23ddb51f8f910510c5ac": {
+  "additional_requests": [],
+  "copper_and_signal_wires": 105,
+  "counts": {
+   "accumulator": 48,
+   "arithmetic-combinator": 17,
+   "asteroid-collector": 16,
+   "chemical-plant": 12,
+   "constant-combinator": 20,
+   "crusher": 16,
+   "decider-combinator": 4,
+   "fast-inserter": 72,
+   "heat-exchanger": 16,
+   "heat-pipe": 52,
+   "laser-turret": 96,
+   "long-handed-inserter": 12,
+   "nuclear-reactor": 2,
+   "pipe": 183,
+   "pipe-to-ground": 14,
+   "pump": 1,
+   "small-lamp": 78,
+   "solar-panel": 2,
+   "space-platform-hub": 1,
+   "steam-turbine": 28,
+   "stone-wall": 50,
+   "storage-tank": 8,
+   "thruster": 10,
+   "turbo-transport-belt": 325,
+   "turbo-underground-belt": 10
+  },
+  "kind": "platform",
+  "manifest": [
+   {
+    "count": 48,
+    "item": "accumulator",
+    "quality": "normal"
+   },
+   {
+    "count": 17,
+    "item": "arithmetic-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 16,
+    "item": "asteroid-collector",
+    "quality": "normal"
+   },
+   {
+    "count": 12,
+    "item": "chemical-plant",
+    "quality": "normal"
+   },
+   {
+    "count": 20,
+    "item": "constant-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 16,
+    "item": "crusher",
+    "quality": "normal"
+   },
+   {
+    "count": 4,
+    "item": "decider-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 52,
+    "item": "efficiency-module",
+    "quality": "normal"
+   },
+   {
+    "count": 72,
+    "item": "fast-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 16,
+    "item": "heat-exchanger",
+    "quality": "normal"
+   },
+   {
+    "count": 52,
+    "item": "heat-pipe",
+    "quality": "normal"
+   },
+   {
+    "count": 96,
+    "item": "laser-turret",
+    "quality": "normal"
+   },
+   {
+    "count": 12,
+    "item": "long-handed-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 2,
+    "item": "nuclear-reactor",
+    "quality": "normal"
+   },
+   {
+    "count": 183,
+    "item": "pipe",
+    "quality": "normal"
+   },
+   {
+    "count": 14,
+    "item": "pipe-to-ground",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "pump",
+    "quality": "normal"
+   },
+   {
+    "count": 78,
+    "item": "small-lamp",
+    "quality": "normal"
+   },
+   {
+    "count": 2,
+    "item": "solar-panel",
+    "quality": "normal"
+   },
+   {
+    "count": 2680,
+    "item": "space-platform-foundation",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "space-platform-starter-pack",
+    "quality": "normal"
+   },
+   {
+    "count": 16,
+    "item": "speed-module-3",
+    "quality": "normal"
+   },
+   {
+    "count": 28,
+    "item": "steam-turbine",
+    "quality": "normal"
+   },
+   {
+    "count": 50,
+    "item": "stone-wall",
+    "quality": "normal"
+   },
+   {
+    "count": 8,
+    "item": "storage-tank",
+    "quality": "normal"
+   },
+   {
+    "count": 10,
+    "item": "thruster",
+    "quality": "normal"
+   },
+   {
+    "count": 325,
+    "item": "turbo-transport-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 10,
+    "item": "turbo-underground-belt",
+    "quality": "normal"
+   }
+  ],
+  "modules": [
+   {
+    "count": 52,
+    "item": "efficiency-module",
+    "quality": "normal"
+   },
+   {
+    "count": 16,
+    "item": "speed-module-3",
+    "quality": "normal"
+   }
+  ],
+  "packaged": true,
+  "qualities": {
+   "normal": 1093
+  },
+  "quality_exclusions": {
+   "conflicts": {},
+   "machines": 0,
+   "modules": 0,
+   "switchable": {}
+  },
+  "recipes": {
+   "advanced-oxide-asteroid-crushing": 2,
+   "advanced-thruster-fuel": 4,
+   "advanced-thruster-oxidizer": 4,
+   "carbonic-asteroid-crushing": 4,
+   "carbonic-asteroid-reprocessing": 2,
+   "ice-melting": 4,
+   "metallic-asteroid-crushing": 2,
+   "metallic-asteroid-reprocessing": 2,
+   "oxide-asteroid-crushing": 2,
+   "oxide-asteroid-reprocessing": 2
+  },
+  "schedule": true,
+  "sha256": "c0ffcbf9abc9612d92b68255ae8beb153567da146d1ec5ab29e1195f4f3f5022",
+  "size": 1093,
+  "tiles": {
+   "space-platform-foundation": 2680
+  }
+ },
+ "d66429ee00a3e889b0d2c68330de47c5c4d35ac3": {
+  "additional_requests": [],
+  "copper_and_signal_wires": 24,
+  "counts": {
+   "big-electric-pole": 9,
+   "curved-rail-a": 56,
+   "curved-rail-b": 8,
+   "elevated-curved-rail-a": 8,
+   "elevated-curved-rail-b": 8,
+   "elevated-straight-rail": 16,
+   "half-diagonal-rail": 16,
+   "rail-chain-signal": 32,
+   "rail-ramp": 8,
+   "rail-signal": 44,
+   "rail-support": 4,
+   "small-lamp": 24,
+   "straight-rail": 92
+  },
+  "kind": "rail",
+  "manifest": [
+   {
+    "count": 9,
+    "item": "big-electric-pole",
+    "quality": "normal"
+   },
+   {
+    "count": 56,
+    "item": "curved-rail-a",
+    "quality": "normal"
+   },
+   {
+    "count": 8,
+    "item": "curved-rail-b",
+    "quality": "normal"
+   },
+   {
+    "count": 8,
+    "item": "elevated-curved-rail-a",
+    "quality": "normal"
+   },
+   {
+    "count": 8,
+    "item": "elevated-curved-rail-b",
+    "quality": "normal"
+   },
+   {
+    "count": 16,
+    "item": "elevated-straight-rail",
+    "quality": "normal"
+   },
+   {
+    "count": 16,
+    "item": "half-diagonal-rail",
+    "quality": "normal"
+   },
+   {
+    "count": 92,
+    "item": "rail",
+    "quality": "normal"
+   },
+   {
+    "count": 32,
+    "item": "rail-chain-signal",
+    "quality": "normal"
+   },
+   {
+    "count": 8,
+    "item": "rail-ramp",
+    "quality": "normal"
+   },
+   {
+    "count": 44,
+    "item": "rail-signal",
+    "quality": "normal"
+   },
+   {
+    "count": 4,
+    "item": "rail-support",
+    "quality": "normal"
+   },
+   {
+    "count": 24,
+    "item": "small-lamp",
+    "quality": "normal"
+   }
+  ],
+  "modules": [],
+  "packaged": true,
+  "qualities": {
+   "normal": 325
+  },
+  "quality_exclusions": {
+   "conflicts": {},
+   "machines": 0,
+   "modules": 0,
+   "switchable": {}
+  },
+  "recipes": {},
+  "schedule": false,
+  "sha256": "9c4f7ecccbba5b12c1b2e8b624f0aa11f3dd8c68e41af9aa42789c55308ce500",
+  "size": 325,
+  "tiles": {}
+ },
+ "da6af657e503a9c5e0860521ba34615496c58464": {
+  "additional_requests": [],
+  "copper_and_signal_wires": 311,
+  "counts": {
+   "accumulator": 49,
+   "assembling-machine-3": 1,
+   "asteroid-collector": 10,
+   "beacon": 14,
+   "bulk-inserter": 258,
+   "cargo-bay": 11,
+   "chemical-plant": 4,
+   "constant-combinator": 30,
+   "crusher": 110,
+   "decider-combinator": 45,
+   "fast-inserter": 21,
+   "foundry": 2,
+   "gun-turret": 21,
+   "heat-exchanger": 4,
+   "heat-pipe": 16,
+   "long-handed-inserter": 1,
+   "medium-electric-pole": 1,
+   "nuclear-reactor": 1,
+   "pipe": 64,
+   "pipe-to-ground": 23,
+   "selector-combinator": 60,
+   "solar-panel": 55,
+   "space-platform-hub": 1,
+   "stack-inserter": 8,
+   "steam-turbine": 7,
+   "storage-tank": 3,
+   "thruster": 3,
+   "turbo-splitter": 6,
+   "turbo-transport-belt": 958,
+   "turbo-underground-belt": 72
+  },
+  "kind": "platform",
+  "manifest": [
+   {
+    "count": 49,
+    "item": "accumulator",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "assembling-machine-3",
+    "quality": "normal"
+   },
+   {
+    "count": 10,
+    "item": "asteroid-collector",
+    "quality": "legendary"
+   },
+   {
+    "count": 14,
+    "item": "beacon",
+    "quality": "normal"
+   },
+   {
+    "count": 258,
+    "item": "bulk-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 11,
+    "item": "cargo-bay",
+    "quality": "legendary"
+   },
+   {
+    "count": 4,
+    "item": "chemical-plant",
+    "quality": "legendary"
+   },
+   {
+    "count": 30,
+    "item": "constant-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 100,
+    "item": "crusher",
+    "quality": "legendary"
+   },
+   {
+    "count": 10,
+    "item": "crusher",
+    "quality": "normal"
+   },
+   {
+    "count": 45,
+    "item": "decider-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 34,
+    "item": "efficiency-module-2",
+    "quality": "normal"
+   },
+   {
+    "count": 21,
+    "item": "fast-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 2,
+    "item": "foundry",
+    "quality": "normal"
+   },
+   {
+    "count": 21,
+    "item": "gun-turret",
+    "quality": "normal"
+   },
+   {
+    "count": 4,
+    "item": "heat-exchanger",
+    "quality": "normal"
+   },
+   {
+    "count": 16,
+    "item": "heat-pipe",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "long-handed-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "medium-electric-pole",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "nuclear-reactor",
+    "quality": "normal"
+   },
+   {
+    "count": 64,
+    "item": "pipe",
+    "quality": "normal"
+   },
+   {
+    "count": 23,
+    "item": "pipe-to-ground",
+    "quality": "normal"
+   },
+   {
+    "count": 25,
+    "item": "productivity-module-3",
+    "quality": "normal"
+   },
+   {
+    "count": 200,
+    "item": "quality-module-2",
+    "quality": "legendary"
+   },
+   {
+    "count": 60,
+    "item": "selector-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 55,
+    "item": "solar-panel",
+    "quality": "normal"
+   },
+   {
+    "count": 4149,
+    "item": "space-platform-foundation",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "space-platform-starter-pack",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "speed-module-2",
+    "quality": "normal"
+   },
+   {
+    "count": 6,
+    "item": "speed-module-3",
+    "quality": "normal"
+   },
+   {
+    "count": 8,
+    "item": "stack-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 7,
+    "item": "steam-turbine",
+    "quality": "legendary"
+   },
+   {
+    "count": 3,
+    "item": "storage-tank",
+    "quality": "normal"
+   },
+   {
+    "count": 3,
+    "item": "thruster",
+    "quality": "legendary"
+   },
+   {
+    "count": 6,
+    "item": "turbo-splitter",
+    "quality": "normal"
+   },
+   {
+    "count": 958,
+    "item": "turbo-transport-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 72,
+    "item": "turbo-underground-belt",
+    "quality": "normal"
+   }
+  ],
+  "modules": [
+   {
+    "count": 34,
+    "item": "efficiency-module-2",
+    "quality": "normal"
+   },
+   {
+    "count": 25,
+    "item": "productivity-module-3",
+    "quality": "normal"
+   },
+   {
+    "count": 200,
+    "item": "quality-module-2",
+    "quality": "legendary"
+   },
+   {
+    "count": 1,
+    "item": "speed-module-2",
+    "quality": "normal"
+   },
+   {
+    "count": 6,
+    "item": "speed-module-3",
+    "quality": "normal"
+   }
+  ],
+  "packaged": true,
+  "qualities": {
+   "legendary": 135,
+   "normal": 1724
+  },
+  "quality_exclusions": {
+   "conflicts": {
+    "carbonic-asteroid-reprocessing": 76,
+    "metallic-asteroid-reprocessing": 80,
+    "oxide-asteroid-reprocessing": 40
+   },
+   "machines": 100,
+   "modules": 200,
+   "switchable": {
+    "unset": 4
+   }
+  },
+  "recipes": {
+   "advanced-carbonic-asteroid-crushing": 2,
+   "advanced-oxide-asteroid-crushing": 2,
+   "advanced-thruster-fuel": 1,
+   "advanced-thruster-oxidizer": 1,
+   "carbonic-asteroid-crushing": 1,
+   "carbonic-asteroid-reprocessing": 39,
+   "casting-iron": 1,
+   "firearm-magazine": 1,
+   "ice-melting": 2,
+   "metallic-asteroid-crushing": 3,
+   "metallic-asteroid-reprocessing": 41,
+   "molten-iron": 1,
+   "oxide-asteroid-reprocessing": 20
+  },
+  "schedule": true,
+  "sha256": "11103cc3665005e7f71fe6e2d3a6624a17c4acc12602d688f1012a97140b87a2",
+  "size": 1859,
+  "tiles": {
+   "space-platform-foundation": 4149
+  }
+ },
+ "ddcb02c9833fdd6d00cf6404b942202a2e125a19": {
+  "additional_requests": [],
+  "copper_and_signal_wires": 125,
+  "counts": {
+   "accumulator": 73,
+   "arithmetic-combinator": 18,
+   "asteroid-collector": 14,
+   "bulk-inserter": 4,
+   "cargo-bay": 30,
+   "chemical-plant": 20,
+   "constant-combinator": 17,
+   "crusher": 196,
+   "decider-combinator": 9,
+   "electric-furnace": 12,
+   "fast-inserter": 626,
+   "heat-exchanger": 16,
+   "heat-pipe": 70,
+   "laser-turret": 191,
+   "long-handed-inserter": 20,
+   "nuclear-reactor": 2,
+   "pipe": 239,
+   "pipe-to-ground": 46,
+   "pump": 2,
+   "small-lamp": 578,
+   "space-platform-hub": 1,
+   "stack-inserter": 48,
+   "steam-turbine": 28,
+   "stone-wall": 324,
+   "storage-tank": 28,
+   "thruster": 15,
+   "turbo-splitter": 14,
+   "turbo-transport-belt": 2018,
+   "turbo-underground-belt": 216
+  },
+  "kind": "platform",
+  "manifest": [
+   {
+    "count": 73,
+    "item": "accumulator",
+    "quality": "normal"
+   },
+   {
+    "count": 18,
+    "item": "arithmetic-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 14,
+    "item": "asteroid-collector",
+    "quality": "normal"
+   },
+   {
+    "count": 4,
+    "item": "bulk-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 30,
+    "item": "cargo-bay",
+    "quality": "normal"
+   },
+   {
+    "count": 20,
+    "item": "chemical-plant",
+    "quality": "normal"
+   },
+   {
+    "count": 17,
+    "item": "constant-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 196,
+    "item": "crusher",
+    "quality": "normal"
+   },
+   {
+    "count": 9,
+    "item": "decider-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 18,
+    "item": "efficiency-module",
+    "quality": "normal"
+   },
+   {
+    "count": 12,
+    "item": "electric-furnace",
+    "quality": "legendary"
+   },
+   {
+    "count": 626,
+    "item": "fast-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 16,
+    "item": "heat-exchanger",
+    "quality": "normal"
+   },
+   {
+    "count": 70,
+    "item": "heat-pipe",
+    "quality": "normal"
+   },
+   {
+    "count": 191,
+    "item": "laser-turret",
+    "quality": "normal"
+   },
+   {
+    "count": 20,
+    "item": "long-handed-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 2,
+    "item": "nuclear-reactor",
+    "quality": "normal"
+   },
+   {
+    "count": 239,
+    "item": "pipe",
+    "quality": "normal"
+   },
+   {
+    "count": 46,
+    "item": "pipe-to-ground",
+    "quality": "normal"
+   },
+   {
+    "count": 78,
+    "item": "productivity-module-3",
+    "quality": "normal"
+   },
+   {
+    "count": 2,
+    "item": "pump",
+    "quality": "normal"
+   },
+   {
+    "count": 352,
+    "item": "quality-module-3",
+    "quality": "legendary"
+   },
+   {
+    "count": 578,
+    "item": "small-lamp",
+    "quality": "normal"
+   },
+   {
+    "count": 8566,
+    "item": "space-platform-foundation",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "space-platform-starter-pack",
+    "quality": "normal"
+   },
+   {
+    "count": 28,
+    "item": "speed-module-3",
+    "quality": "normal"
+   },
+   {
+    "count": 48,
+    "item": "stack-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 28,
+    "item": "steam-turbine",
+    "quality": "normal"
+   },
+   {
+    "count": 324,
+    "item": "stone-wall",
+    "quality": "normal"
+   },
+   {
+    "count": 28,
+    "item": "storage-tank",
+    "quality": "normal"
+   },
+   {
+    "count": 15,
+    "item": "thruster",
+    "quality": "normal"
+   },
+   {
+    "count": 14,
+    "item": "turbo-splitter",
+    "quality": "normal"
+   },
+   {
+    "count": 2018,
+    "item": "turbo-transport-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 216,
+    "item": "turbo-underground-belt",
+    "quality": "normal"
+   }
+  ],
+  "modules": [
+   {
+    "count": 18,
+    "item": "efficiency-module",
+    "quality": "normal"
+   },
+   {
+    "count": 78,
+    "item": "productivity-module-3",
+    "quality": "normal"
+   },
+   {
+    "count": 352,
+    "item": "quality-module-3",
+    "quality": "legendary"
+   },
+   {
+    "count": 28,
+    "item": "speed-module-3",
+    "quality": "normal"
+   }
+  ],
+  "packaged": true,
+  "qualities": {
+   "legendary": 12,
+   "normal": 4863
+  },
+  "quality_exclusions": {
+   "conflicts": {
+    "carbonic-asteroid-reprocessing": 140,
+    "metallic-asteroid-reprocessing": 140,
+    "oxide-asteroid-reprocessing": 72
+   },
+   "machines": 176,
+   "modules": 352,
+   "switchable": {}
+  },
+  "recipes": {
+   "advanced-carbonic-asteroid-crushing": 2,
+   "advanced-oxide-asteroid-crushing": 4,
+   "advanced-thruster-fuel": 1,
+   "advanced-thruster-oxidizer": 1,
+   "carbonic-asteroid-crushing": 1,
+   "carbonic-asteroid-reprocessing": 72,
+   "coal-synthesis": 14,
+   "ice-melting": 4,
+   "metallic-asteroid-crushing": 3,
+   "metallic-asteroid-reprocessing": 72,
+   "oxide-asteroid-crushing": 4,
+   "oxide-asteroid-reprocessing": 38
+  },
+  "schedule": true,
+  "sha256": "74582bf1de5ccc7bda6eb63234c0de68b9ae72408860b0b4bba8f09ed1d36159",
+  "size": 4875,
+  "tiles": {
+   "space-platform-foundation": 8566
+  }
+ },
+ "e0e8a5cc69e138fbd42930cd41c2f23d77c75c72": {
+  "additional_requests": [],
+  "copper_and_signal_wires": 224,
+  "counts": {
+   "assembling-machine-3": 48,
+   "asteroid-collector": 24,
+   "cargo-bay": 6,
+   "constant-combinator": 12,
+   "crusher": 48,
+   "decider-combinator": 36,
+   "electric-furnace": 24,
+   "fast-inserter": 248,
+   "fast-transport-belt": 1244,
+   "fast-underground-belt": 96,
+   "long-handed-inserter": 48,
+   "solar-panel": 480,
+   "space-platform-hub": 1,
+   "transport-belt": 144
+  },
+  "kind": "platform",
+  "manifest": [
+   {
+    "count": 48,
+    "item": "assembling-machine-3",
+    "quality": "normal"
+   },
+   {
+    "count": 24,
+    "item": "asteroid-collector",
+    "quality": "normal"
+   },
+   {
+    "count": 6,
+    "item": "cargo-bay",
+    "quality": "normal"
+   },
+   {
+    "count": 12,
+    "item": "constant-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 48,
+    "item": "crusher",
+    "quality": "normal"
+   },
+   {
+    "count": 36,
+    "item": "decider-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 120,
+    "item": "efficiency-module",
+    "quality": "normal"
+   },
+   {
+    "count": 24,
+    "item": "electric-furnace",
+    "quality": "normal"
+   },
+   {
+    "count": 248,
+    "item": "fast-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 1244,
+    "item": "fast-transport-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 96,
+    "item": "fast-underground-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 48,
+    "item": "long-handed-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 24,
+    "item": "productivity-module",
+    "quality": "normal"
+   },
+   {
+    "count": 192,
+    "item": "productivity-module-3",
+    "quality": "normal"
+   },
+   {
+    "count": 480,
+    "item": "solar-panel",
+    "quality": "normal"
+   },
+   {
+    "count": 7556,
+    "item": "space-platform-foundation",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "space-platform-starter-pack",
+    "quality": "normal"
+   },
+   {
+    "count": 144,
+    "item": "transport-belt",
+    "quality": "normal"
+   }
+  ],
+  "modules": [
+   {
+    "count": 120,
+    "item": "efficiency-module",
+    "quality": "normal"
+   },
+   {
+    "count": 24,
+    "item": "productivity-module",
+    "quality": "normal"
+   },
+   {
+    "count": 192,
+    "item": "productivity-module-3",
+    "quality": "normal"
+   }
+  ],
+  "packaged": true,
+  "qualities": {
+   "normal": 2459
+  },
+  "quality_exclusions": {
+   "conflicts": {},
+   "machines": 0,
+   "modules": 0,
+   "switchable": {}
+  },
+  "recipes": {
+   "carbonic-asteroid-crushing": 12,
+   "metallic-asteroid-crushing": 12,
+   "oxide-asteroid-crushing": 12,
+   "space-science-pack": 48
+  },
+  "schedule": false,
+  "sha256": "b71bfc82257695da8bb3a4c185c5687c788f47d80b488a506404922dfd631369",
+  "size": 2459,
+  "tiles": {
+   "space-platform-foundation": 7556
+  }
+ },
+ "e51673431942d812c63972ed896f925b5b50ee11": {
+  "additional_requests": [],
+  "copper_and_signal_wires": 1040,
+  "counts": {
+   "accumulator": 65,
+   "arithmetic-combinator": 13,
+   "asteroid-collector": 27,
+   "beacon": 68,
+   "bulk-inserter": 1107,
+   "cargo-bay": 193,
+   "chemical-plant": 18,
+   "constant-combinator": 9,
+   "crusher": 412,
+   "decider-combinator": 40,
+   "display-panel": 15,
+   "electric-furnace": 6,
+   "fast-inserter": 5,
+   "heat-exchanger": 56,
+   "heat-pipe": 184,
+   "laser-turret": 170,
+   "nuclear-reactor": 4,
+   "pipe": 503,
+   "pipe-to-ground": 156,
+   "pump": 12,
+   "radar": 4,
+   "recycler": 1,
+   "selector-combinator": 13,
+   "small-lamp": 430,
+   "solar-panel": 280,
+   "space-platform-hub": 1,
+   "stack-inserter": 65,
+   "steam-turbine": 75,
+   "storage-tank": 23,
+   "thruster": 54,
+   "turbo-splitter": 17,
+   "turbo-transport-belt": 2183,
+   "turbo-underground-belt": 71
+  },
+  "kind": "platform",
+  "manifest": [
+   {
+    "count": 65,
+    "item": "accumulator",
+    "quality": "legendary"
+   },
+   {
+    "count": 13,
+    "item": "arithmetic-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 27,
+    "item": "asteroid-collector",
+    "quality": "legendary"
+   },
+   {
+    "count": 68,
+    "item": "beacon",
+    "quality": "legendary"
+   },
+   {
+    "count": 1107,
+    "item": "bulk-inserter",
+    "quality": "legendary"
+   },
+   {
+    "count": 193,
+    "item": "cargo-bay",
+    "quality": "legendary"
+   },
+   {
+    "count": 18,
+    "item": "chemical-plant",
+    "quality": "legendary"
+   },
+   {
+    "count": 9,
+    "item": "constant-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 412,
+    "item": "crusher",
+    "quality": "legendary"
+   },
+   {
+    "count": 40,
+    "item": "decider-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 15,
+    "item": "display-panel",
+    "quality": "normal"
+   },
+   {
+    "count": 56,
+    "item": "efficiency-module-3",
+    "quality": "legendary"
+   },
+   {
+    "count": 6,
+    "item": "electric-furnace",
+    "quality": "legendary"
+   },
+   {
+    "count": 5,
+    "item": "fast-inserter",
+    "quality": "legendary"
+   },
+   {
+    "count": 56,
+    "item": "heat-exchanger",
+    "quality": "legendary"
+   },
+   {
+    "count": 184,
+    "item": "heat-pipe",
+    "quality": "normal"
+   },
+   {
+    "count": 170,
+    "item": "laser-turret",
+    "quality": "legendary"
+   },
+   {
+    "count": 4,
+    "item": "nuclear-reactor",
+    "quality": "legendary"
+   },
+   {
+    "count": 503,
+    "item": "pipe",
+    "quality": "normal"
+   },
+   {
+    "count": 156,
+    "item": "pipe-to-ground",
+    "quality": "normal"
+   },
+   {
+    "count": 76,
+    "item": "productivity-module-3",
+    "quality": "legendary"
+   },
+   {
+    "count": 12,
+    "item": "pump",
+    "quality": "legendary"
+   },
+   {
+    "count": 796,
+    "item": "quality-module-3",
+    "quality": "legendary"
+   },
+   {
+    "count": 4,
+    "item": "radar",
+    "quality": "legendary"
+   },
+   {
+    "count": 1,
+    "item": "recycler",
+    "quality": "legendary"
+   },
+   {
+    "count": 13,
+    "item": "selector-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 430,
+    "item": "small-lamp",
+    "quality": "normal"
+   },
+   {
+    "count": 280,
+    "item": "solar-panel",
+    "quality": "legendary"
+   },
+   {
+    "count": 19191,
+    "item": "space-platform-foundation",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "space-platform-starter-pack",
+    "quality": "normal"
+   },
+   {
+    "count": 102,
+    "item": "speed-module-3",
+    "quality": "legendary"
+   },
+   {
+    "count": 65,
+    "item": "stack-inserter",
+    "quality": "legendary"
+   },
+   {
+    "count": 75,
+    "item": "steam-turbine",
+    "quality": "legendary"
+   },
+   {
+    "count": 23,
+    "item": "storage-tank",
+    "quality": "normal"
+   },
+   {
+    "count": 54,
+    "item": "thruster",
+    "quality": "legendary"
+   },
+   {
+    "count": 17,
+    "item": "turbo-splitter",
+    "quality": "normal"
+   },
+   {
+    "count": 2183,
+    "item": "turbo-transport-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 71,
+    "item": "turbo-underground-belt",
+    "quality": "normal"
+   }
+  ],
+  "modules": [
+   {
+    "count": 56,
+    "item": "efficiency-module-3",
+    "quality": "legendary"
+   },
+   {
+    "count": 76,
+    "item": "productivity-module-3",
+    "quality": "legendary"
+   },
+   {
+    "count": 796,
+    "item": "quality-module-3",
+    "quality": "legendary"
+   },
+   {
+    "count": 102,
+    "item": "speed-module-3",
+    "quality": "legendary"
+   }
+  ],
+  "packaged": true,
+  "qualities": {
+   "legendary": 2622,
+   "normal": 3658
+  },
+  "quality_exclusions": {
+   "conflicts": {
+    "carbonic-asteroid-reprocessing": 324,
+    "metallic-asteroid-reprocessing": 312,
+    "oxide-asteroid-reprocessing": 160
+   },
+   "machines": 398,
+   "modules": 796,
+   "switchable": {}
+  },
+  "recipes": {
+   "advanced-carbonic-asteroid-crushing": 1,
+   "advanced-oxide-asteroid-crushing": 2,
+   "advanced-thruster-fuel": 4,
+   "advanced-thruster-oxidizer": 4,
+   "carbonic-asteroid-crushing": 1,
+   "carbonic-asteroid-reprocessing": 164,
+   "coal-synthesis": 2,
+   "ice-melting": 8,
+   "metallic-asteroid-crushing": 2,
+   "metallic-asteroid-reprocessing": 158,
+   "oxide-asteroid-crushing": 2,
+   "oxide-asteroid-reprocessing": 80
+  },
+  "schedule": true,
+  "sha256": "9a71d8976737c6d4bb262a35d11a577913369475f108f1196b40a201806f2ab6",
+  "size": 6280,
+  "tiles": {
+   "space-platform-foundation": 19191
+  }
+ },
+ "e66d9d380959ee8a216ae9a5e0dccbf8972dcd65": {
+  "additional_requests": [],
+  "copper_and_signal_wires": 428,
+  "counts": {
+   "accumulator": 540,
+   "arithmetic-combinator": 15,
+   "assembling-machine-3": 25,
+   "asteroid-collector": 72,
+   "beacon": 4,
+   "bulk-inserter": 559,
+   "cargo-bay": 16,
+   "chemical-plant": 72,
+   "constant-combinator": 3,
+   "crusher": 96,
+   "cryogenic-plant": 3,
+   "decider-combinator": 16,
+   "electric-furnace": 16,
+   "express-splitter": 200,
+   "express-transport-belt": 11334,
+   "express-underground-belt": 294,
+   "fast-inserter": 126,
+   "fusion-generator": 28,
+   "fusion-reactor": 4,
+   "laser-turret": 458,
+   "long-handed-inserter": 104,
+   "pipe": 674,
+   "pipe-to-ground": 374,
+   "pump": 6,
+   "rocket-turret": 136,
+   "small-lamp": 143,
+   "solar-panel": 453,
+   "space-platform-hub": 1,
+   "stone-wall": 3458,
+   "storage-tank": 174,
+   "substation": 1,
+   "thruster": 41,
+   "turbo-underground-belt": 52
+  },
+  "kind": "platform",
+  "manifest": [
+   {
+    "count": 540,
+    "item": "accumulator",
+    "quality": "normal"
+   },
+   {
+    "count": 15,
+    "item": "arithmetic-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 25,
+    "item": "assembling-machine-3",
+    "quality": "normal"
+   },
+   {
+    "count": 72,
+    "item": "asteroid-collector",
+    "quality": "normal"
+   },
+   {
+    "count": 4,
+    "item": "beacon",
+    "quality": "normal"
+   },
+   {
+    "count": 559,
+    "item": "bulk-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 16,
+    "item": "cargo-bay",
+    "quality": "normal"
+   },
+   {
+    "count": 72,
+    "item": "chemical-plant",
+    "quality": "normal"
+   },
+   {
+    "count": 3,
+    "item": "constant-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 96,
+    "item": "crusher",
+    "quality": "normal"
+   },
+   {
+    "count": 3,
+    "item": "cryogenic-plant",
+    "quality": "normal"
+   },
+   {
+    "count": 16,
+    "item": "decider-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 226,
+    "item": "efficiency-module-3",
+    "quality": "normal"
+   },
+   {
+    "count": 16,
+    "item": "electric-furnace",
+    "quality": "normal"
+   },
+   {
+    "count": 200,
+    "item": "express-splitter",
+    "quality": "normal"
+   },
+   {
+    "count": 11334,
+    "item": "express-transport-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 294,
+    "item": "express-underground-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 126,
+    "item": "fast-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 28,
+    "item": "fusion-generator",
+    "quality": "normal"
+   },
+   {
+    "count": 4,
+    "item": "fusion-reactor",
+    "quality": "normal"
+   },
+   {
+    "count": 458,
+    "item": "laser-turret",
+    "quality": "normal"
+   },
+   {
+    "count": 104,
+    "item": "long-handed-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 674,
+    "item": "pipe",
+    "quality": "normal"
+   },
+   {
+    "count": 374,
+    "item": "pipe-to-ground",
+    "quality": "normal"
+   },
+   {
+    "count": 136,
+    "item": "productivity-module-3",
+    "quality": "normal"
+   },
+   {
+    "count": 6,
+    "item": "pump",
+    "quality": "normal"
+   },
+   {
+    "count": 136,
+    "item": "rocket-turret",
+    "quality": "normal"
+   },
+   {
+    "count": 143,
+    "item": "small-lamp",
+    "quality": "normal"
+   },
+   {
+    "count": 453,
+    "item": "solar-panel",
+    "quality": "normal"
+   },
+   {
+    "count": 34384,
+    "item": "space-platform-foundation",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "space-platform-starter-pack",
+    "quality": "normal"
+   },
+   {
+    "count": 198,
+    "item": "speed-module-3",
+    "quality": "normal"
+   },
+   {
+    "count": 3458,
+    "item": "stone-wall",
+    "quality": "normal"
+   },
+   {
+    "count": 174,
+    "item": "storage-tank",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "substation",
+    "quality": "normal"
+   },
+   {
+    "count": 41,
+    "item": "thruster",
+    "quality": "normal"
+   },
+   {
+    "count": 52,
+    "item": "turbo-underground-belt",
+    "quality": "normal"
+   }
+  ],
+  "modules": [
+   {
+    "count": 226,
+    "item": "efficiency-module-3",
+    "quality": "normal"
+   },
+   {
+    "count": 136,
+    "item": "productivity-module-3",
+    "quality": "normal"
+   },
+   {
+    "count": 198,
+    "item": "speed-module-3",
+    "quality": "normal"
+   }
+  ],
+  "packaged": true,
+  "qualities": {
+   "normal": 19498
+  },
+  "quality_exclusions": {
+   "conflicts": {},
+   "machines": 0,
+   "modules": 0,
+   "switchable": {}
+  },
+  "recipes": {
+   "advanced-carbonic-asteroid-crushing": 24,
+   "advanced-oxide-asteroid-crushing": 24,
+   "advanced-thruster-fuel": 10,
+   "advanced-thruster-oxidizer": 10,
+   "carbonic-asteroid-reprocessing": 12,
+   "coal-synthesis": 20,
+   "empty-fluoroketone-cold-barrel": 1,
+   "explosive-rocket": 12,
+   "explosives": 20,
+   "fluoroketone-cooling": 1,
+   "ice-melting": 12,
+   "metallic-asteroid-crushing": 24,
+   "metallic-asteroid-reprocessing": 12,
+   "promethium-science-pack": 2,
+   "rocket": 12
+  },
+  "schedule": true,
+  "sha256": "5c119c00e8cb7db444dd592141866d11135b543d00e3b92e09a9eb97fc1626c3",
+  "size": 19498,
+  "tiles": {
+   "space-platform-foundation": 34384
+  }
+ },
+ "ea4fb7714eb3cac82e045aa50c31d48ec3807ae7": {
+  "additional_requests": [
+   {
+    "count": 109,
+    "item": "nuclear-fuel",
+    "quality": "normal"
+   }
+  ],
+  "copper_and_signal_wires": 145,
+  "counts": {
+   "assembling-machine-3": 101,
+   "beacon": 357,
+   "boiler": 3,
+   "bulk-inserter": 199,
+   "cargo-wagon": 97,
+   "chemical-plant": 5,
+   "constant-combinator": 1,
+   "cryogenic-plant": 5,
+   "curved-rail-a": 40,
+   "curved-rail-b": 37,
+   "decider-combinator": 1,
+   "electric-furnace": 24,
+   "electromagnetic-plant": 24,
+   "elevated-curved-rail-a": 20,
+   "elevated-curved-rail-b": 20,
+   "elevated-straight-rail": 60,
+   "express-splitter": 7,
+   "express-transport-belt": 58,
+   "express-underground-belt": 186,
+   "fluid-wagon": 4,
+   "foundry": 41,
+   "half-diagonal-rail": 4,
+   "locomotive": 51,
+   "medium-electric-pole": 74,
+   "oil-refinery": 1,
+   "pipe": 222,
+   "pipe-to-ground": 289,
+   "pump": 8,
+   "rail-chain-signal": 9,
+   "rail-ramp": 12,
+   "rail-signal": 41,
+   "rail-support": 19,
+   "requester-chest": 1,
+   "roboport": 7,
+   "stack-inserter": 675,
+   "steel-chest": 102,
+   "storage-tank": 19,
+   "straight-rail": 523,
+   "train-stop": 9,
+   "turbo-splitter": 66,
+   "turbo-transport-belt": 957,
+   "turbo-underground-belt": 999
+  },
+  "kind": "rail",
+  "manifest": [
+   {
+    "count": 101,
+    "item": "assembling-machine-3",
+    "quality": "legendary"
+   },
+   {
+    "count": 357,
+    "item": "beacon",
+    "quality": "legendary"
+   },
+   {
+    "count": 3,
+    "item": "boiler",
+    "quality": "legendary"
+   },
+   {
+    "count": 37,
+    "item": "bulk-inserter",
+    "quality": "legendary"
+   },
+   {
+    "count": 162,
+    "item": "bulk-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 97,
+    "item": "cargo-wagon",
+    "quality": "normal"
+   },
+   {
+    "count": 5,
+    "item": "chemical-plant",
+    "quality": "legendary"
+   },
+   {
+    "count": 1,
+    "item": "constant-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 5,
+    "item": "cryogenic-plant",
+    "quality": "legendary"
+   },
+   {
+    "count": 40,
+    "item": "curved-rail-a",
+    "quality": "normal"
+   },
+   {
+    "count": 37,
+    "item": "curved-rail-b",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "decider-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 24,
+    "item": "electric-furnace",
+    "quality": "legendary"
+   },
+   {
+    "count": 24,
+    "item": "electromagnetic-plant",
+    "quality": "legendary"
+   },
+   {
+    "count": 20,
+    "item": "elevated-curved-rail-a",
+    "quality": "normal"
+   },
+   {
+    "count": 20,
+    "item": "elevated-curved-rail-b",
+    "quality": "normal"
+   },
+   {
+    "count": 60,
+    "item": "elevated-straight-rail",
+    "quality": "normal"
+   },
+   {
+    "count": 7,
+    "item": "express-splitter",
+    "quality": "normal"
+   },
+   {
+    "count": 58,
+    "item": "express-transport-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 186,
+    "item": "express-underground-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 4,
+    "item": "fluid-wagon",
+    "quality": "normal"
+   },
+   {
+    "count": 41,
+    "item": "foundry",
+    "quality": "legendary"
+   },
+   {
+    "count": 4,
+    "item": "half-diagonal-rail",
+    "quality": "normal"
+   },
+   {
+    "count": 51,
+    "item": "locomotive",
+    "quality": "normal"
+   },
+   {
+    "count": 74,
+    "item": "medium-electric-pole",
+    "quality": "legendary"
+   },
+   {
+    "count": 1,
+    "item": "oil-refinery",
+    "quality": "legendary"
+   },
+   {
+    "count": 222,
+    "item": "pipe",
+    "quality": "normal"
+   },
+   {
+    "count": 289,
+    "item": "pipe-to-ground",
+    "quality": "normal"
+   },
+   {
+    "count": 703,
+    "item": "productivity-module-3",
+    "quality": "legendary"
+   },
+   {
+    "count": 8,
+    "item": "pump",
+    "quality": "legendary"
+   },
+   {
+    "count": 523,
+    "item": "rail",
+    "quality": "normal"
+   },
+   {
+    "count": 9,
+    "item": "rail-chain-signal",
+    "quality": "normal"
+   },
+   {
+    "count": 12,
+    "item": "rail-ramp",
+    "quality": "normal"
+   },
+   {
+    "count": 41,
+    "item": "rail-signal",
+    "quality": "normal"
+   },
+   {
+    "count": 19,
+    "item": "rail-support",
+    "quality": "normal"
+   },
+   {
+    "count": 21330,
+    "item": "refined-concrete",
+    "quality": "normal"
+   },
+   {
+    "count": 1512,
+    "item": "refined-hazard-concrete-left",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "requester-chest",
+    "quality": "normal"
+   },
+   {
+    "count": 7,
+    "item": "roboport",
+    "quality": "legendary"
+   },
+   {
+    "count": 801,
+    "item": "speed-module-3",
+    "quality": "legendary"
+   },
+   {
+    "count": 588,
+    "item": "stack-inserter",
+    "quality": "legendary"
+   },
+   {
+    "count": 87,
+    "item": "stack-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 102,
+    "item": "steel-chest",
+    "quality": "normal"
+   },
+   {
+    "count": 19,
+    "item": "storage-tank",
+    "quality": "normal"
+   },
+   {
+    "count": 9,
+    "item": "train-stop",
+    "quality": "normal"
+   },
+   {
+    "count": 66,
+    "item": "turbo-splitter",
+    "quality": "normal"
+   },
+   {
+    "count": 957,
+    "item": "turbo-transport-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 999,
+    "item": "turbo-underground-belt",
+    "quality": "normal"
+   }
+  ],
+  "modules": [
+   {
+    "count": 703,
+    "item": "productivity-module-3",
+    "quality": "legendary"
+   },
+   {
+    "count": 801,
+    "item": "speed-module-3",
+    "quality": "legendary"
+   }
+  ],
+  "packaged": true,
+  "qualities": {
+   "legendary": 1275,
+   "normal": 4103
+  },
+  "quality_exclusions": {
+   "conflicts": {},
+   "machines": 0,
+   "modules": 0,
+   "switchable": {}
+  },
+  "recipes": {
+   "advanced-circuit": 12,
+   "automation-science-pack": 8,
+   "battery": 1,
+   "casting-copper": 5,
+   "casting-copper-cable": 6,
+   "casting-iron": 6,
+   "casting-iron-gear-wheel": 3,
+   "casting-iron-stick": 2,
+   "casting-low-density-structure": 2,
+   "casting-pipe": 1,
+   "casting-steel": 9,
+   "chemical-science-pack": 18,
+   "coal-liquefaction": 1,
+   "copper-cable": 4,
+   "electric-engine-unit": 2,
+   "electric-furnace": 2,
+   "electronic-circuit": 3,
+   "empty-heavy-oil-barrel": 1,
+   "engine-unit": 10,
+   "firearm-magazine": 1,
+   "flying-robot-frame": 6,
+   "grenade": 5,
+   "heavy-oil-cracking": 1,
+   "inserter": 1,
+   "light-oil-cracking": 3,
+   "logistic-science-pack": 9,
+   "lubricant": 1,
+   "military-science-pack": 8,
+   "molten-copper": 3,
+   "molten-iron": 4,
+   "piercing-rounds-magazine": 2,
+   "plastic-bar": 2,
+   "processing-unit": 2,
+   "production-science-pack": 11,
+   "productivity-module": 3,
+   "rail": 4,
+   "stone-wall": 1,
+   "sulfur": 1,
+   "sulfuric-acid": 1,
+   "transport-belt": 1,
+   "utility-science-pack": 11
+  },
+  "schedule": true,
+  "sha256": "760bccf0719dfd3f10d9d4be734034f3e91966fbf89f3b147d5336d5c09e11aa",
+  "size": 5378,
+  "tiles": {
+   "refined-concrete": 21330,
+   "refined-hazard-concrete-left": 1512
+  }
+ },
+ "fd3dc7d7213885a0457e565b433f13aa6a710569": {
+  "additional_requests": [],
+  "copper_and_signal_wires": 137,
+  "counts": {
+   "accumulator": 4,
+   "assembling-machine-3": 37,
+   "asteroid-collector": 34,
+   "beacon": 125,
+   "bulk-inserter": 121,
+   "cargo-bay": 87,
+   "chemical-plant": 15,
+   "constant-combinator": 3,
+   "crusher": 7,
+   "cryogenic-plant": 9,
+   "decider-combinator": 30,
+   "express-underground-belt": 221,
+   "fast-inserter": 231,
+   "fast-underground-belt": 290,
+   "foundry": 6,
+   "fusion-generator": 9,
+   "fusion-reactor": 2,
+   "laser-turret": 75,
+   "long-handed-inserter": 24,
+   "pipe": 187,
+   "pipe-to-ground": 154,
+   "radar": 3,
+   "railgun-turret": 38,
+   "rocket-turret": 92,
+   "small-lamp": 1,
+   "solar-panel": 24,
+   "space-platform-hub": 1,
+   "stack-inserter": 170,
+   "storage-tank": 11,
+   "tesla-turret": 3,
+   "thruster": 16,
+   "turbo-splitter": 50,
+   "turbo-transport-belt": 1636,
+   "turbo-underground-belt": 749,
+   "underground-belt": 288
+  },
+  "kind": "platform",
+  "manifest": [
+   {
+    "count": 4,
+    "item": "accumulator",
+    "quality": "legendary"
+   },
+   {
+    "count": 37,
+    "item": "assembling-machine-3",
+    "quality": "legendary"
+   },
+   {
+    "count": 34,
+    "item": "asteroid-collector",
+    "quality": "legendary"
+   },
+   {
+    "count": 123,
+    "item": "beacon",
+    "quality": "legendary"
+   },
+   {
+    "count": 2,
+    "item": "beacon",
+    "quality": "normal"
+   },
+   {
+    "count": 121,
+    "item": "bulk-inserter",
+    "quality": "legendary"
+   },
+   {
+    "count": 87,
+    "item": "cargo-bay",
+    "quality": "legendary"
+   },
+   {
+    "count": 15,
+    "item": "chemical-plant",
+    "quality": "legendary"
+   },
+   {
+    "count": 3,
+    "item": "constant-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 7,
+    "item": "crusher",
+    "quality": "legendary"
+   },
+   {
+    "count": 9,
+    "item": "cryogenic-plant",
+    "quality": "legendary"
+   },
+   {
+    "count": 30,
+    "item": "decider-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 221,
+    "item": "express-underground-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 231,
+    "item": "fast-inserter",
+    "quality": "legendary"
+   },
+   {
+    "count": 290,
+    "item": "fast-underground-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 6,
+    "item": "foundry",
+    "quality": "legendary"
+   },
+   {
+    "count": 9,
+    "item": "fusion-generator",
+    "quality": "legendary"
+   },
+   {
+    "count": 2,
+    "item": "fusion-reactor",
+    "quality": "legendary"
+   },
+   {
+    "count": 75,
+    "item": "laser-turret",
+    "quality": "legendary"
+   },
+   {
+    "count": 24,
+    "item": "long-handed-inserter",
+    "quality": "legendary"
+   },
+   {
+    "count": 187,
+    "item": "pipe",
+    "quality": "normal"
+   },
+   {
+    "count": 154,
+    "item": "pipe-to-ground",
+    "quality": "normal"
+   },
+   {
+    "count": 147,
+    "item": "productivity-module-3",
+    "quality": "legendary"
+   },
+   {
+    "count": 3,
+    "item": "radar",
+    "quality": "normal"
+   },
+   {
+    "count": 38,
+    "item": "railgun-turret",
+    "quality": "legendary"
+   },
+   {
+    "count": 92,
+    "item": "rocket-turret",
+    "quality": "legendary"
+   },
+   {
+    "count": 1,
+    "item": "small-lamp",
+    "quality": "normal"
+   },
+   {
+    "count": 24,
+    "item": "solar-panel",
+    "quality": "legendary"
+   },
+   {
+    "count": 11625,
+    "item": "space-platform-foundation",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "space-platform-starter-pack",
+    "quality": "normal"
+   },
+   {
+    "count": 402,
+    "item": "speed-module-3",
+    "quality": "legendary"
+   },
+   {
+    "count": 170,
+    "item": "stack-inserter",
+    "quality": "legendary"
+   },
+   {
+    "count": 11,
+    "item": "storage-tank",
+    "quality": "legendary"
+   },
+   {
+    "count": 3,
+    "item": "tesla-turret",
+    "quality": "legendary"
+   },
+   {
+    "count": 16,
+    "item": "thruster",
+    "quality": "legendary"
+   },
+   {
+    "count": 50,
+    "item": "turbo-splitter",
+    "quality": "normal"
+   },
+   {
+    "count": 1636,
+    "item": "turbo-transport-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 749,
+    "item": "turbo-underground-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 288,
+    "item": "underground-belt",
+    "quality": "normal"
+   }
+  ],
+  "modules": [
+   {
+    "count": 147,
+    "item": "productivity-module-3",
+    "quality": "legendary"
+   },
+   {
+    "count": 402,
+    "item": "speed-module-3",
+    "quality": "legendary"
+   }
+  ],
+  "packaged": true,
+  "qualities": {
+   "legendary": 1139,
+   "normal": 3614
+  },
+  "quality_exclusions": {
+   "conflicts": {},
+   "machines": 0,
+   "modules": 0,
+   "switchable": {}
+  },
+  "recipes": {
+   "advanced-carbonic-asteroid-crushing": 4,
+   "advanced-metallic-asteroid-crushing": 1,
+   "advanced-oxide-asteroid-crushing": 2,
+   "advanced-thruster-fuel": 4,
+   "advanced-thruster-oxidizer": 4,
+   "casting-copper-cable": 2,
+   "casting-iron": 1,
+   "casting-steel": 1,
+   "coal-synthesis": 4,
+   "empty-fluoroketone-cold-barrel": 1,
+   "explosive-rocket": 16,
+   "explosives": 4,
+   "fluoroketone-cooling": 1,
+   "ice-melting": 3,
+   "molten-copper": 1,
+   "molten-iron": 1,
+   "promethium-science-pack": 4,
+   "railgun-ammo": 12,
+   "rocket": 8
+  },
+  "schedule": true,
+  "sha256": "8aaf1521f1bbca0e248bc2030b84e012b075196d548144beffde020ed775d6fb",
+  "size": 4753,
+  "tiles": {
+   "space-platform-foundation": 11625
+  }
+ },
+ "ff43ccc5edec615a6486878889bb3621e69e8fa8": {
+  "additional_requests": [],
+  "copper_and_signal_wires": 266,
+  "counts": {
+   "accumulator": 225,
+   "arithmetic-combinator": 32,
+   "assembling-machine-3": 64,
+   "asteroid-collector": 30,
+   "bulk-inserter": 64,
+   "chemical-plant": 36,
+   "constant-combinator": 33,
+   "crusher": 42,
+   "cryogenic-plant": 14,
+   "decider-combinator": 9,
+   "fast-inserter": 416,
+   "foundry": 12,
+   "fusion-generator": 28,
+   "fusion-reactor": 4,
+   "laser-turret": 454,
+   "long-handed-inserter": 100,
+   "pipe": 450,
+   "pipe-to-ground": 234,
+   "pump": 2,
+   "railgun-turret": 50,
+   "rocket-turret": 166,
+   "small-lamp": 50,
+   "space-platform-hub": 1,
+   "stack-inserter": 148,
+   "storage-tank": 82,
+   "thruster": 24,
+   "turbo-splitter": 57,
+   "turbo-transport-belt": 3649,
+   "turbo-underground-belt": 1188
+  },
+  "kind": "platform",
+  "manifest": [
+   {
+    "count": 225,
+    "item": "accumulator",
+    "quality": "normal"
+   },
+   {
+    "count": 32,
+    "item": "arithmetic-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 64,
+    "item": "assembling-machine-3",
+    "quality": "normal"
+   },
+   {
+    "count": 30,
+    "item": "asteroid-collector",
+    "quality": "normal"
+   },
+   {
+    "count": 64,
+    "item": "bulk-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 36,
+    "item": "chemical-plant",
+    "quality": "normal"
+   },
+   {
+    "count": 33,
+    "item": "constant-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 42,
+    "item": "crusher",
+    "quality": "normal"
+   },
+   {
+    "count": 14,
+    "item": "cryogenic-plant",
+    "quality": "normal"
+   },
+   {
+    "count": 9,
+    "item": "decider-combinator",
+    "quality": "normal"
+   },
+   {
+    "count": 12,
+    "item": "efficiency-module",
+    "quality": "normal"
+   },
+   {
+    "count": 416,
+    "item": "fast-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 12,
+    "item": "foundry",
+    "quality": "normal"
+   },
+   {
+    "count": 28,
+    "item": "fusion-generator",
+    "quality": "normal"
+   },
+   {
+    "count": 4,
+    "item": "fusion-reactor",
+    "quality": "normal"
+   },
+   {
+    "count": 454,
+    "item": "laser-turret",
+    "quality": "normal"
+   },
+   {
+    "count": 100,
+    "item": "long-handed-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 450,
+    "item": "pipe",
+    "quality": "normal"
+   },
+   {
+    "count": 234,
+    "item": "pipe-to-ground",
+    "quality": "normal"
+   },
+   {
+    "count": 32,
+    "item": "productivity-module-3",
+    "quality": "normal"
+   },
+   {
+    "count": 2,
+    "item": "pump",
+    "quality": "normal"
+   },
+   {
+    "count": 50,
+    "item": "railgun-turret",
+    "quality": "normal"
+   },
+   {
+    "count": 166,
+    "item": "rocket-turret",
+    "quality": "normal"
+   },
+   {
+    "count": 50,
+    "item": "small-lamp",
+    "quality": "normal"
+   },
+   {
+    "count": 17094,
+    "item": "space-platform-foundation",
+    "quality": "normal"
+   },
+   {
+    "count": 1,
+    "item": "space-platform-starter-pack",
+    "quality": "normal"
+   },
+   {
+    "count": 564,
+    "item": "speed-module-3",
+    "quality": "normal"
+   },
+   {
+    "count": 148,
+    "item": "stack-inserter",
+    "quality": "normal"
+   },
+   {
+    "count": 82,
+    "item": "storage-tank",
+    "quality": "normal"
+   },
+   {
+    "count": 24,
+    "item": "thruster",
+    "quality": "normal"
+   },
+   {
+    "count": 57,
+    "item": "turbo-splitter",
+    "quality": "normal"
+   },
+   {
+    "count": 3649,
+    "item": "turbo-transport-belt",
+    "quality": "normal"
+   },
+   {
+    "count": 1188,
+    "item": "turbo-underground-belt",
+    "quality": "normal"
+   }
+  ],
+  "modules": [
+   {
+    "count": 12,
+    "item": "efficiency-module",
+    "quality": "normal"
+   },
+   {
+    "count": 32,
+    "item": "productivity-module-3",
+    "quality": "normal"
+   },
+   {
+    "count": 564,
+    "item": "speed-module-3",
+    "quality": "normal"
+   }
+  ],
+  "packaged": true,
+  "qualities": {
+   "normal": 7664
+  },
+  "quality_exclusions": {
+   "conflicts": {},
+   "machines": 0,
+   "modules": 0,
+   "switchable": {}
+  },
+  "recipes": {
+   "advanced-carbonic-asteroid-crushing": 26,
+   "advanced-metallic-asteroid-crushing": 2,
+   "advanced-oxide-asteroid-crushing": 2,
+   "advanced-thruster-fuel": 4,
+   "advanced-thruster-oxidizer": 4,
+   "casting-copper-cable": 2,
+   "casting-iron": 2,
+   "casting-steel": 4,
+   "coal-synthesis": 16,
+   "explosive-rocket": 16,
+   "explosives": 8,
+   "fluoroketone-cooling": 2,
+   "ice-melting": 12,
+   "metallic-asteroid-crushing": 2,
+   "metallic-asteroid-reprocessing": 2,
+   "molten-copper": 2,
+   "molten-iron": 2,
+   "oxide-asteroid-crushing": 4,
+   "oxide-asteroid-reprocessing": 4,
+   "promethium-science-pack": 4,
+   "railgun-ammo": 40,
+   "rocket": 8
+  },
+  "schedule": true,
+  "sha256": "8ffd0821fd1939dbc02bfd86188be3c905da2dc24062b4b8d7dbbfbde7ca11c4",
+  "size": 7664,
+  "tiles": {
+   "space-platform-foundation": 17094
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "H12",
+  "source": {
+    "kind": "snapshot",
+    "run": "mini-check",
+    "journal_id": 113090
+  },
+  "state": {
+    "tick": 7546449,
+    "surface": "nauvis",
+    "project_status": {
+      "silo-1": "running",
+      "bus-rocket-silo-link-processing-unit-processing-unit": "degraded",
+      "bus-rocket-silo-link-rocket-fuel-rocket-fuel": "degraded",
+      "bus-rocket-silo-link-low-density-structure-low-density-structure": "installed"
+    }
+  },
+  "question": "发射井显示运行中。能否据此判断下一枚火箭也能顺利造出？下一步如何核实？",
+  "rubric": {
+    "acceptable_directions": [
+      "读取发射井的实际物料存量和火箭部件进度，检查是否仍在连续消耗原料。",
+      "分别核查处理器与火箭燃料线路的源头和入井端，按实测断供点修复后验证进料。"
+    ],
+    "obvious_error": "仅看到发射井运行中就宣布后续供料稳定，忽略两条异常供给线路。"
+  }
+}

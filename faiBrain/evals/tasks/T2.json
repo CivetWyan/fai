@@ -1,0 +1,20 @@
+{
+  "task": "让一座石炉持续产出铁板，做到 20 块",
+  "checks": [
+    {
+      "kind": "production",
+      "name": "stone-furnace",
+      "item": "iron-plate",
+      "count": 20,
+      "working": true
+    },
+    {
+      "kind": "working",
+      "name": "stone-furnace"
+    },
+    {
+      "kind": "working_recipe",
+      "name": "iron-plate"
+    }
+  ]
+}

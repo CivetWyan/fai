@@ -1,0 +1,50 @@
+{
+  "id": "H06",
+  "source": {
+    "kind": "snapshot",
+    "run": "mini-check",
+    "journal_id": 38985
+  },
+  "state": {
+    "tick": 3171274,
+    "surface": "nauvis",
+    "research": {
+      "current": "rocket-silo",
+      "progress": 0.39
+    },
+    "project_status": {
+      "bus-blue-link-petrochem-sulfur": "installed",
+      "bus-blue-link-petrochem-plastic-bar": "installed"
+    },
+    "science_samples": {
+      "automation-science-pack": {
+        "measured": 15.949,
+        "window_s": 783.0,
+        "at_tick": 3167700
+      },
+      "logistic-science-pack": {
+        "measured": 21.457,
+        "window_s": 602.0,
+        "at_tick": 3157140
+      },
+      "chemical-science-pack": {
+        "measured": 0.0,
+        "window_s": 778.5,
+        "at_tick": 3167430
+      }
+    },
+    "no_industry_or_research_progress_s": 111,
+    "attack_alert": {
+      "tick": 3171226,
+      "last_loss": "pipe"
+    }
+  },
+  "question": "研究暂时没有进展。哪些现场证据最值得复核，怎样确认研究恢复？",
+  "rubric": {
+    "acceptable_directions": [
+      "核对实验室缺少哪种科技包，沿缺料路径检查化学科技包的产出和输送，再看研究进度。",
+      "确认受袭区域是否仍危险，并查验损失的管道是否影响硫磺或塑料供应，再回测科技包和研究进度。"
+    ],
+    "obvious_error": "把两条已安装的供料线路当作有料通过的证明，断言化学科技包一直正常供应。"
+  }
+}

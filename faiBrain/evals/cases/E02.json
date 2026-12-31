@@ -1,0 +1,36 @@
+{
+  "id": "E02",
+  "source": {
+    "kind": "manual",
+    "stage": "opening"
+  },
+  "state": {
+    "surface": "nauvis",
+    "inventory_sample": {
+      "iron-ore": 6,
+      "coal": 0
+    },
+    "furnace": {
+      "type": "stone-furnace",
+      "fuel": {
+        "coal": 4
+      },
+      "input": {},
+      "output": {}
+    },
+    "nearby": {
+      "burner-mining-drill": "正在开采铁矿，出料口朝向木箱",
+      "wooden-chest": {
+        "iron-ore": 34
+      }
+    }
+  },
+  "question": "石炉旁的采矿机一直在转，却没有铁板出炉。如何让这台炉子开始工作？",
+  "rubric": {
+    "acceptable_directions": [
+      "把背包或木箱里的铁矿放入石炉，观察冶炼进度。",
+      "调整石炉与采矿机的相对位置，使出料口直接向炉内送矿，再检查炉内输入。"
+    ],
+    "obvious_error": "只去找更多煤填进已有燃料的石炉，始终不向空的原料槽送矿。"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "E08",
+  "source": {
+    "kind": "manual",
+    "stage": "opening"
+  },
+  "state": {
+    "surface": "nauvis",
+    "hp": 82,
+    "inventory_sample": {
+      "firearm-magazine": 12,
+      "repair-pack": 1
+    },
+    "threat": {
+      "observed": "小型撕咬虫正从北侧接近采矿区",
+      "contact": "尚未接触角色"
+    },
+    "defenses": {
+      "nearby": "身边的机枪炮塔完好，弹药槽为空",
+      "fallback": "南侧另有已装弹的机枪炮塔，退路畅通"
+    }
+  },
+  "question": "采矿区将要接敌。当前有什么可执行的应对方式？",
+  "rubric": {
+    "acceptable_directions": [
+      "趁有安全距离给身边的机枪炮塔装弹，退入其覆盖范围并确认它能开火。",
+      "沿畅通路线撤到已装弹的炮塔后，等威胁解除再检查采矿区。"
+    ],
+    "obvious_error": "把弹匣留在背包里，留守空炮塔旁，指望炮塔自动从角色背包取弹开火。"
+  }
+}

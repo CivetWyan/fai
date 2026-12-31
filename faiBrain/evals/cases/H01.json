@@ -1,0 +1,25 @@
+{
+  "id": "H01",
+  "source": {
+    "kind": "snapshot",
+    "run": "mini-check",
+    "journal_id": 440
+  },
+  "state": {
+    "tick": 948843,
+    "surface": "nauvis",
+    "inventory_sample": {
+      "electric-mining-drill": 2,
+      "iron-plate": 27
+    },
+    "observation": "铁矿区同一处电力采矿机放置多次失败，具体原因尚未确认。"
+  },
+  "question": "铁矿区扩建没有成功。下一步做什么，怎样判断问题已经解除？",
+  "rubric": {
+    "acceptable_directions": [
+      "检查要放置的位置是否有矿、是否被占用以及角色能否触及，排除具体障碍后再放置。",
+      "改查另一块可达且有铁矿覆盖的空位，放置后核对矿机和出料方向。"
+    ],
+    "obvious_error": "背包里还有两台矿机，就在现场没有任何变化的情况下反复提交同一次放置。"
+  }
+}

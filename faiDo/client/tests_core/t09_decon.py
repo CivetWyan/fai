@@ -1,0 +1,16 @@
+exec(open('tests_core/lib.py').read())
+x0, y0 = ppos(); x0, y0 = round(x0), round(y0)
+clear_area(x0, y0, 10)
+lua('p.get_main_inventory().clear() p.clear_cursor()')
+give('wooden-chest', 2); hand('wooden-chest')
+act(A.build(x0 + 2.5, y0 + 0.5)); act(A.build(x0 + 3.5, y0 + 0.5)); act(A.clear_cursor())
+lua('p.cursor_stack.set_stack{name="deconstruction-planner"}')   # TEST-ONLY: planner (real: shortcut bar / Alt-D)
+marked = lambda: q('(function() local n=0 for _,e in pairs(p.surface.find_entities_filtered{name="wooden-chest", position=p.position, radius=8}) do if e.to_be_deconstructed() then n=n+1 end end return n end)()')
+act(A.deconstruct(x0 + 1.5, y0 - 0.5, x0 + 4.5, y0 + 1.5), 0.3)
+m1 = marked(); check('Deconstruct marks 2 chests', m1 == 2, m1)
+for sm in (1, 2, 3, 4):
+    act(A.deconstruct(x0 + 1.5, y0 - 0.5, x0 + 4.5, y0 + 1.5, selection_mode=sm, cancel=True), 0.3)
+    m2 = marked(); log(f'CancelDeconstruct selection_mode {sm}: marked {m2}')
+    if m2 == 0: break
+check('CancelDeconstruct unmarks (selection_mode %d)' % sm, m2 == 0, m2)
+act(A.clear_cursor())

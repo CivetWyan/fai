@@ -1,0 +1,6 @@
+# 沿用 faiThink 的模型名与超时。大脑只按滚动 24 小时金额限额。
+daily_yuan = 10.0
+max_tokens = 4096
+thinking_max_tokens = 16384
+# 每百万 token 人民币高峰价，依次为缓存命中、未命中、输出。按上限估算。
+fast = [0.04, 2.0, 8.0]

@@ -1,0 +1,39 @@
+{
+  "id": "E03",
+  "source": {
+    "kind": "manual",
+    "stage": "opening"
+  },
+  "state": {
+    "surface": "nauvis",
+    "inventory_sample": {
+      "transport-belt": 8,
+      "iron-plate": 0
+    },
+    "furnace": {
+      "type": "stone-furnace",
+      "input": {
+        "iron-ore": 12
+      },
+      "fuel": {
+        "coal": 3
+      },
+      "output": {
+        "iron-plate": 100
+      },
+      "status": "成品槽已满"
+    },
+    "delivery": {
+      "inserter": "有电，手里拿着铁板，放置端被占满",
+      "belt": "下游铁板堆到末端，没有接收设备"
+    }
+  },
+  "question": "要拿铁板做齿轮，同时让这座炉子继续冶炼。下一步怎么做？",
+  "rubric": {
+    "acceptable_directions": [
+      "直接取走炉内铁板用于制作，观察成品槽释放空间后是否恢复冶炼。",
+      "从输送带末端取走铁板并安排持续收料，确认机械臂重新放下铁板。"
+    ],
+    "obvious_error": "给已有煤和铁矿的炉子继续加矿，声称能靠增加输入解除成品堵塞。"
+  }
+}

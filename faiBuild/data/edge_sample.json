@@ -1,0 +1,875 @@
+{
+ "kind": "commission",
+ "target": {
+  "kind": "flight",
+  "mission": "edge",
+  "template": "e66d9d38"
+ },
+ "platform": 62,
+ "previous": {
+  "platforms": [
+   {
+    "index": 62,
+    "name": "fbi-solarEdgeA",
+    "t": 7035807,
+    "drive": {
+     "paired": 41,
+     "total": 41,
+     "fuel": 7078.59,
+     "oxidizer": 7004.67,
+     "pairs": [
+      [
+       [
+        -238,
+        29.5
+       ],
+       177.78,
+       172.99,
+       "thrust_not_required"
+      ],
+      [
+       [
+        -229,
+        29.5
+       ],
+       177.78,
+       172.99,
+       "thrust_not_required"
+      ],
+      [
+       [
+        -220,
+        29.5
+       ],
+       177.78,
+       172.99,
+       "thrust_not_required"
+      ],
+      [
+       [
+        -211,
+        29.5
+       ],
+       177.78,
+       172.99,
+       "thrust_not_required"
+      ],
+      [
+       [
+        -202,
+        29.5
+       ],
+       177.78,
+       172.99,
+       "thrust_not_required"
+      ],
+      [
+       [
+        -151,
+        32.5
+       ],
+       177.78,
+       172.99,
+       "thrust_not_required"
+      ],
+      [
+       [
+        -142,
+        32.5
+       ],
+       177.78,
+       172.99,
+       "thrust_not_required"
+      ],
+      [
+       [
+        -133,
+        32.5
+       ],
+       177.78,
+       172.99,
+       "thrust_not_required"
+      ],
+      [
+       [
+        -124,
+        32.5
+       ],
+       177.78,
+       172.99,
+       "thrust_not_required"
+      ],
+      [
+       [
+        -93,
+        32.5
+       ],
+       177.78,
+       172.99,
+       "thrust_not_required"
+      ],
+      [
+       [
+        -84,
+        32.5
+       ],
+       177.78,
+       172.99,
+       "thrust_not_required"
+      ],
+      [
+       [
+        -75,
+        32.5
+       ],
+       177.78,
+       172.99,
+       "thrust_not_required"
+      ],
+      [
+       [
+        -65,
+        44.5
+       ],
+       177.78,
+       172.99,
+       "thrust_not_required"
+      ],
+      [
+       [
+        -54,
+        47.5
+       ],
+       177.78,
+       172.99,
+       "thrust_not_required"
+      ],
+      [
+       [
+        -41,
+        47.5
+       ],
+       177.78,
+       172.99,
+       "thrust_not_required"
+      ],
+      [
+       [
+        -33,
+        49.5
+       ],
+       177.78,
+       172.99,
+       "thrust_not_required"
+      ],
+      [
+       [
+        -26,
+        47.5
+       ],
+       177.78,
+       172.99,
+       "thrust_not_required"
+      ],
+      [
+       [
+        -18,
+        50.5
+       ],
+       0.01,
+       172.99,
+       "thrust_not_required"
+      ],
+      [
+       [
+        -11,
+        47.5
+       ],
+       0.01,
+       0.01,
+       "thrust_not_required"
+      ],
+      [
+       [
+        -6,
+        53.5
+       ],
+       0.01,
+       0.01,
+       "thrust_not_required"
+      ],
+      [
+       [
+        0,
+        55.5
+       ],
+       0.01,
+       0.01,
+       "thrust_not_required"
+      ],
+      [
+       [
+        6,
+        53.5
+       ],
+       0.01,
+       0.01,
+       "thrust_not_required"
+      ],
+      [
+       [
+        11,
+        47.5
+       ],
+       0.01,
+       0.01,
+       "thrust_not_required"
+      ],
+      [
+       [
+        18,
+        50.5
+       ],
+       205.46,
+       0.01,
+       "thrust_not_required"
+      ],
+      [
+       [
+        26,
+        47.5
+       ],
+       205.46,
+       210.46,
+       "thrust_not_required"
+      ],
+      [
+       [
+        33,
+        49.5
+       ],
+       205.46,
+       210.46,
+       "thrust_not_required"
+      ],
+      [
+       [
+        41,
+        47.5
+       ],
+       205.46,
+       210.46,
+       "thrust_not_required"
+      ],
+      [
+       [
+        54,
+        47.5
+       ],
+       205.46,
+       210.46,
+       "thrust_not_required"
+      ],
+      [
+       [
+        65,
+        44.5
+       ],
+       205.46,
+       210.46,
+       "thrust_not_required"
+      ],
+      [
+       [
+        75,
+        32.5
+       ],
+       205.46,
+       210.46,
+       "thrust_not_required"
+      ],
+      [
+       [
+        84,
+        32.5
+       ],
+       205.46,
+       210.46,
+       "thrust_not_required"
+      ],
+      [
+       [
+        93,
+        32.5
+       ],
+       205.46,
+       210.46,
+       "thrust_not_required"
+      ],
+      [
+       [
+        124,
+        32.5
+       ],
+       205.46,
+       210.46,
+       "thrust_not_required"
+      ],
+      [
+       [
+        133,
+        32.5
+       ],
+       205.46,
+       210.46,
+       "thrust_not_required"
+      ],
+      [
+       [
+        142,
+        32.5
+       ],
+       205.46,
+       210.46,
+       "thrust_not_required"
+      ],
+      [
+       [
+        151,
+        32.5
+       ],
+       205.46,
+       210.46,
+       "thrust_not_required"
+      ],
+      [
+       [
+        202,
+        29.5
+       ],
+       205.46,
+       210.46,
+       "thrust_not_required"
+      ],
+      [
+       [
+        211,
+        29.5
+       ],
+       205.46,
+       210.46,
+       "thrust_not_required"
+      ],
+      [
+       [
+        220,
+        29.5
+       ],
+       205.46,
+       210.46,
+       "thrust_not_required"
+      ],
+      [
+       [
+        229,
+        29.5
+       ],
+       205.46,
+       210.46,
+       "thrust_not_required"
+      ],
+      [
+       [
+        238,
+        29.5
+       ],
+       205.46,
+       210.46,
+       "thrust_not_required"
+      ]
+     ],
+     "tanks": 174,
+     "t": 7035807,
+     "damaged": 0,
+     "ghosts": 0,
+     "thermal": {
+      "reactors": 4,
+      "generators": 28,
+      "operating": 0,
+      "nuclear": 0,
+      "cold": 4000,
+      "hot": 0,
+      "plasma": 320,
+      "max_c": 0,
+      "statuses": {
+       "full_output": 4
+      }
+     },
+     "truncated": false
+    },
+    "location": "nauvis",
+    "last_location": "nauvis",
+    "weight": 6916800,
+    "state": "paused",
+    "paused": true,
+    "speed": 0,
+    "damaged_tiles": 0,
+    "hub": {
+     "slots": 379,
+     "empty_slots": 361,
+     "contents": [
+      [
+       "fluoroketone-cold-barrel",
+       30,
+       "normal"
+      ],
+      [
+       "barrel",
+       136,
+       "normal"
+      ],
+      [
+       "fusion-power-cell",
+       20,
+       "normal"
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ "state": {
+  "platforms": [
+   {
+    "index": 62,
+    "name": "fbi-solarEdgeA",
+    "t": 7159452,
+    "drive": {
+     "paired": 41,
+     "total": 41,
+     "fuel": 45192.9,
+     "oxidizer": 45392.57,
+     "pairs": [
+      [
+       [
+        -238,
+        29.5
+       ],
+       1000,
+       1000,
+       "thrust_not_required"
+      ],
+      [
+       [
+        -229,
+        29.5
+       ],
+       1000,
+       1000,
+       "thrust_not_required"
+      ],
+      [
+       [
+        -220,
+        29.5
+       ],
+       1000,
+       1000,
+       "thrust_not_required"
+      ],
+      [
+       [
+        -211,
+        29.5
+       ],
+       1000,
+       1000,
+       "thrust_not_required"
+      ],
+      [
+       [
+        -202,
+        29.5
+       ],
+       1000,
+       1000,
+       "thrust_not_required"
+      ],
+      [
+       [
+        -151,
+        32.5
+       ],
+       1000,
+       1000,
+       "thrust_not_required"
+      ],
+      [
+       [
+        -142,
+        32.5
+       ],
+       1000,
+       1000,
+       "thrust_not_required"
+      ],
+      [
+       [
+        -133,
+        32.5
+       ],
+       1000,
+       1000,
+       "thrust_not_required"
+      ],
+      [
+       [
+        -124,
+        32.5
+       ],
+       1000,
+       1000,
+       "thrust_not_required"
+      ],
+      [
+       [
+        -93,
+        32.5
+       ],
+       1000,
+       1000,
+       "thrust_not_required"
+      ],
+      [
+       [
+        -84,
+        32.5
+       ],
+       1000,
+       1000,
+       "thrust_not_required"
+      ],
+      [
+       [
+        -75,
+        32.5
+       ],
+       1000,
+       1000,
+       "thrust_not_required"
+      ],
+      [
+       [
+        -65,
+        44.5
+       ],
+       1000,
+       1000,
+       "thrust_not_required"
+      ],
+      [
+       [
+        -54,
+        47.5
+       ],
+       1000,
+       1000,
+       "thrust_not_required"
+      ],
+      [
+       [
+        -41,
+        47.5
+       ],
+       1000,
+       1000,
+       "thrust_not_required"
+      ],
+      [
+       [
+        -33,
+        49.5
+       ],
+       1000,
+       1000,
+       "thrust_not_required"
+      ],
+      [
+       [
+        -26,
+        47.5
+       ],
+       1000,
+       1000,
+       "thrust_not_required"
+      ],
+      [
+       [
+        -18,
+        50.5
+       ],
+       1000,
+       1000,
+       "thrust_not_required"
+      ],
+      [
+       [
+        -11,
+        47.5
+       ],
+       1000,
+       1000,
+       "thrust_not_required"
+      ],
+      [
+       [
+        -6,
+        53.5
+       ],
+       1000,
+       1000,
+       "thrust_not_required"
+      ],
+      [
+       [
+        0,
+        55.5
+       ],
+       1000,
+       1000,
+       "thrust_not_required"
+      ],
+      [
+       [
+        6,
+        53.5
+       ],
+       1000,
+       1000,
+       "thrust_not_required"
+      ],
+      [
+       [
+        11,
+        47.5
+       ],
+       1000,
+       1000,
+       "thrust_not_required"
+      ],
+      [
+       [
+        18,
+        50.5
+       ],
+       1000,
+       1000,
+       "thrust_not_required"
+      ],
+      [
+       [
+        26,
+        47.5
+       ],
+       1000,
+       1000,
+       "thrust_not_required"
+      ],
+      [
+       [
+        33,
+        49.5
+       ],
+       1000,
+       1000,
+       "thrust_not_required"
+      ],
+      [
+       [
+        41,
+        47.5
+       ],
+       1000,
+       1000,
+       "thrust_not_required"
+      ],
+      [
+       [
+        54,
+        47.5
+       ],
+       1000,
+       1000,
+       "thrust_not_required"
+      ],
+      [
+       [
+        65,
+        44.5
+       ],
+       1000,
+       1000,
+       "thrust_not_required"
+      ],
+      [
+       [
+        75,
+        32.5
+       ],
+       1000,
+       1000,
+       "thrust_not_required"
+      ],
+      [
+       [
+        84,
+        32.5
+       ],
+       1000,
+       1000,
+       "thrust_not_required"
+      ],
+      [
+       [
+        93,
+        32.5
+       ],
+       1000,
+       1000,
+       "thrust_not_required"
+      ],
+      [
+       [
+        124,
+        32.5
+       ],
+       1000,
+       1000,
+       "thrust_not_required"
+      ],
+      [
+       [
+        133,
+        32.5
+       ],
+       1000,
+       1000,
+       "thrust_not_required"
+      ],
+      [
+       [
+        142,
+        32.5
+       ],
+       1000,
+       1000,
+       "thrust_not_required"
+      ],
+      [
+       [
+        151,
+        32.5
+       ],
+       1000,
+       1000,
+       "thrust_not_required"
+      ],
+      [
+       [
+        202,
+        29.5
+       ],
+       1000,
+       1000,
+       "thrust_not_required"
+      ],
+      [
+       [
+        211,
+        29.5
+       ],
+       1000,
+       1000,
+       "thrust_not_required"
+      ],
+      [
+       [
+        220,
+        29.5
+       ],
+       1000,
+       1000,
+       "thrust_not_required"
+      ],
+      [
+       [
+        229,
+        29.5
+       ],
+       1000,
+       1000,
+       "thrust_not_required"
+      ],
+      [
+       [
+        238,
+        29.5
+       ],
+       1000,
+       1000,
+       "thrust_not_required"
+      ]
+     ],
+     "tanks": 174,
+     "t": 7159452,
+     "damaged": 0,
+     "ghosts": 0,
+     "thermal": {
+      "reactors": 4,
+      "generators": 28,
+      "operating": 0,
+      "nuclear": 0,
+      "cold": 4000,
+      "hot": 0,
+      "plasma": 320,
+      "max_c": 0,
+      "statuses": {
+       "full_output": 4
+      }
+     },
+     "truncated": false
+    },
+    "location": "nauvis",
+    "last_location": "nauvis",
+    "weight": 6916800,
+    "state": "paused",
+    "paused": true,
+    "speed": 0,
+    "damaged_tiles": 0,
+    "hub": {
+     "slots": 379,
+     "empty_slots": 361,
+     "contents": [
+      [
+       "fluoroketone-cold-barrel",
+       30,
+       "normal"
+      ],
+      [
+       "barrel",
+       136,
+       "normal"
+      ],
+      [
+       "fusion-power-cell",
+       20,
+       "normal"
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ "leg": 1,
+ "expected_blueprint": "da8f497d269cc120d794bfae63ece7d81b499b2042c9e06a539de1b03553130a"
+}

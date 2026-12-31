@@ -1,0 +1,665 @@
+<title>faibuild 产线台</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{--bg:#f4f3ef;--panel:#fffefb;--fg:#24231f;--mute:#6f6b61;--line:#dcd8cd;--accent:#c46a17;--accent-fg:#fff;
+--ok:#2f7d4a;--bad:#b23a2e;--warn:#a87410;--grid:#e9e6dd;--map:#faf9f5;
+--asm:#5b7896;--fur:#b8743a;--chem:#4f8a5b;--ref:#7a5c99;--belt:#d2a21c;--ug:#a07c14;--spl:#8f6a0c;--ins:#3b3a36;--pole:#8a5a2b;--pipe:#4d79a8;--exist:#c9c3b3}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1b1a17;--panel:#24231f;--fg:#ece9e1;--mute:#a19c90;--line:#3a3832;--accent:#e08a37;--accent-fg:#1b1a17;
+--ok:#5fbf7f;--bad:#e5735f;--warn:#d9a640;--grid:#2c2a25;--map:#201f1b;--asm:#6f90b3;--fur:#d08a4c;--chem:#64a872;--ref:#9a7cbd;--belt:#e0b43a;--ug:#bb9426;--spl:#a8801e;--ins:#d6d2c6;--pole:#b07a45;--pipe:#6a98c9;--exist:#4a463d;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1b1a17;--panel:#24231f;--fg:#ece9e1;--mute:#a19c90;--line:#3a3832;--accent:#e08a37;--accent-fg:#1b1a17;
+--ok:#5fbf7f;--bad:#e5735f;--warn:#d9a640;--grid:#2c2a25;--map:#201f1b;--asm:#6f90b3;--fur:#d08a4c;--chem:#64a872;--ref:#9a7cbd;--belt:#e0b43a;--ug:#bb9426;--spl:#a8801e;--ins:#d6d2c6;--pole:#b07a45;--pipe:#6a98c9;--exist:#4a463d;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.5 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+header{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;padding:12px max(16px,env(safe-area-inset-right,0px)) 10px max(16px,env(safe-area-inset-left,0px));border-bottom:1px solid var(--line)}
+header h1{font-size:18px;margin:0;letter-spacing:.02em}
+header .sub{color:var(--mute);font-size:13px}
+#srv{margin-left:auto;font-size:13px;color:var(--mute)}
+#srv b{color:var(--fg)}
+main{display:grid;grid-template-columns:330px minmax(0,1fr);gap:14px;padding:14px max(16px,env(safe-area-inset-right,0px)) 24px max(16px,env(safe-area-inset-left,0px))}
+@media (max-width:900px){main{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 14px;min-width:0}
+.card h2{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--mute);margin:0 0 8px;font-weight:600}
+label{display:block;font-size:13px;color:var(--mute);margin:8px 0 3px}
+input[type=text],input[type=number],select{width:100%;padding:6px 8px;border:1px solid var(--line);border-radius:5px;background:var(--bg);color:var(--fg);font:inherit}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.chk{display:flex;align-items:center;gap:6px;margin-top:8px;color:var(--fg);font-size:13px}
+.hint{font-size:12px;color:var(--mute);margin-top:2px}
+#sources{margin:10px 0 0;font-size:13px;overflow-wrap:anywhere}
+#sources summary{cursor:pointer;color:var(--fg);font-weight:600}
+#sources a{color:var(--accent);text-underline-offset:3px}
+#sources li{margin:8px 0}
+#sources ul{padding-left:18px}
+button{font:inherit;padding:7px 12px;border-radius:5px;border:1px solid var(--line);background:var(--bg);color:var(--fg);cursor:pointer}
+button.pri{background:var(--accent);border-color:var(--accent);color:var(--accent-fg);font-weight:600}
+button:disabled{opacity:.5;cursor:default}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.side{display:flex;flex-direction:column;gap:14px;min-width:0}
+.stack{display:flex;flex-direction:column;gap:14px;min-width:0}
+#mapwrap{position:relative;height:62vh;min-height:360px;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--map)}
+#map{width:100%;height:100%;display:block;cursor:grab;touch-action:none}
+#tip{position:absolute;pointer-events:none;background:var(--panel);border:1px solid var(--line);border-radius:5px;padding:4px 7px;font-size:12px;display:none;white-space:nowrap}
+#legend{display:flex;flex-wrap:wrap;gap:10px;font-size:12px;color:var(--mute);margin-top:8px}
+#legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px;background:var(--c)}
+.maphead{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px}
+.maphead .t{font-weight:600}
+.maphead .m{color:var(--mute);font-size:13px}
+.maphead button{padding:3px 9px;font-size:12px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{text-align:left;padding:4px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--mute);font-weight:500}
+td.n{text-align:right;font-variant-numeric:tabular-nums}
+.tw{overflow-x:auto}
+ol.why{margin:0;padding-left:20px;font-size:13px}
+ol.why li{margin:3px 0}
+.notes li{color:var(--warn)}
+.ok{color:var(--ok)}.bad{color:var(--bad)}.warn{color:var(--warn)}
+#checks{margin-bottom:8px;font-size:13px;overflow-wrap:anywhere}
+#checks ul{margin:4px 0;padding-left:18px}
+#originInfo{margin:0 0 10px;padding:8px 12px;border-left:3px solid var(--chem);background:var(--bg);font-size:13px;overflow-wrap:anywhere}
+#originInfo:empty{display:none}
+#originInfo>div+div{margin-top:4px}
+#sorting{margin:5px 0}
+#sorting summary{cursor:pointer;color:var(--chem);font-weight:600}
+#sorting th:not(:first-child){text-align:right}
+#sorting td,#sorting th{white-space:nowrap}
+#localSources{font-size:13px;margin-top:5px;overflow-wrap:anywhere}
+#localSources summary{cursor:pointer}
+#localSources a{color:var(--chem)}
+#localSources .hint{margin:4px 0}
+#budget small{display:block;font-size:12px;color:var(--mute)}
+#thermal{padding:8px 10px;margin:0 0 8px;background:var(--bg);border-radius:6px;font-size:13px}
+#thermal label{display:inline-flex;gap:4px;align-items:center;margin:0 0 0 10px;cursor:pointer}
+#thermal .hint{margin:3px 0 0}
+#budget{margin:6px 0 12px}
+#budget th:not(:first-child){text-align:right}
+#budget td{white-space:nowrap}
+#budget .n,#delivery{font-variant-numeric:tabular-nums}
+#delivery{margin-bottom:9px;font-size:13px}
+#delivery strong{font-size:16px}
+pre#log{max-height:220px;overflow:auto;background:var(--bg);border:1px solid var(--line);border-radius:5px;padding:8px;font-size:12px;margin:8px 0 0;white-space:pre-wrap;word-break:break-all}
+#status{font-size:13px;margin-top:8px;min-height:20px}
+#visitResult{margin-top:8px;font-size:13px;white-space:pre-line;overflow-wrap:anywhere}
+#visitResult:empty{display:none}
+.pill{display:inline-block;padding:1px 7px;border-radius:10px;border:1px solid var(--line);font-size:12px;margin:2px 4px 2px 0}
+.mono{font-family:ui-monospace,Consolas,monospace;font-size:12px}
+</style>
+
+<header>
+  <h1>faibuild 产线台</h1>
+  <a href="/projects" style="color:var(--accent);font-weight:700;white-space:nowrap">工程规划 ↗</a>
+  <span class="sub">扮演 AI：提需求 → 规划器出方案 → 在测试服 34210 摆出来看效果</span>
+  <span id="srv">测试服：检查中…</span>
+</header>
+
+<main>
+<div class="side">
+  <div class="card">
+    <h2>需求</h2>
+    <div class="btns"><button id="trial40">农业瓶 40/分</button><button id="trial60">60/分 · 限料</button></div>
+    <label for="lineDemo">跨星球示例</label>
+    <select id="lineDemo">
+      <option value="">选择示例并预览</option>
+      <option value="yellow">新地星 · 黄瓶 15/分</option>
+      <option value="splitter">祝融星 · 超速分流器 3/分</option>
+      <option value="em">雷神星 · 电磁科技包 20/分</option>
+      <option value="water">玄冥星 · 水 600/分</option>
+      <option value="gas">玄冥星 · 石油气 300/分</option>
+      <option value="oil">玄冥星 · 重油 300/分</option>
+      <option value="cryo">玄冥星 · 低温科技包 20/分</option>
+      <option value="platform">太空平台 · 地基 5/分</option>
+    </select>
+    <label for="item">要生产的物品</label>
+    <input id="item" type="text" list="items" placeholder="中文名或内部名称" value="chemical-science-pack" autocomplete="off">
+    <datalist id="items"></datalist>
+    <div class="hint" id="itemzh"></div>
+    <div class="row2">
+      <div><label for="rate">每分钟产量</label><input id="rate" type="text" placeholder="留空 = 最后一步 1 台机器"></div>
+      <div><label for="layout">布局</label><select id="layout">
+        <option value="bus">主总线 bus</option><option value="compact">紧凑 compact</option><option value="rows">常规 rows</option></select></div>
+    </div>
+    <label for="planet">星球</label>
+    <select id="planet">
+      <option value="nauvis">新地星 Nauvis</option><option value="vulcanus">祝融星 Vulcanus</option>
+      <option value="fulgora">雷神星 Fulgora</option><option value="gleba">句芒星 Gleba</option><option value="aquilo">玄冥星 Aquilo</option><option value="space-platform">太空平台 Space platform</option></select>
+    <div class="hint" id="planetabout"></div>
+    <details id="localSources"><summary>查看当地资源和获取方式</summary><div id="localList" class="hint"></div></details>
+    <label for="researched">已研究科技</label>
+    <select id="researched">
+      <option value="min,logistics">刚解锁该物品 + 物流学</option>
+      <option value="min">刚解锁该物品（最少科技）</option>
+      <option value="">全部科技</option>
+      <option value="custom">自定义…</option>
+    </select>
+    <input id="researchedc" type="text" placeholder="min,logistics-2 或 技术名,逗号分隔" hidden>
+    <div class="row2">
+      <div><label for="flow">总线流向</label><select id="flow">
+        <option value="south">向南 ↓</option><option value="north">向北 ↑</option><option value="east">向东 →</option><option value="west">向西 ←</option></select></div>
+      <div><label for="sidesel">机器在总线哪侧</label><select id="sidesel">
+        <option value="east">东</option><option value="west">西</option><option value="north">北</option><option value="south">南</option></select></div>
+    </div>
+    <label class="chk"><input id="existing" type="checkbox"> 接到已有总线上（测试服先铺一条现成总线）</label>
+    <label for="base">调整外部供料</label>
+    <input id="base" type="text" placeholder="例如 铁板,铜板 或 -冰">
+    <div class="hint" id="basehint">填名称指定供料，加减号移除该来源。多个名称用逗号分隔。</div>
+    <label for="supply">原料上限（每分钟）</label>
+    <input id="supply" type="text" placeholder="玉玛果:100,果冻果:50">
+    <button type="button" id="applyScrap" hidden style="margin-top:6px">按上游产量限供预览</button>
+    <label for="reserve">供料余量（%）</label>
+    <input id="reserve" type="number" min="0" max="100" step="1" placeholder="自动 · 句芒星鲜果 15%，小线另计">
+    <div class="hint">余量加在理论净耗上。小规模农业瓶会按冷启动实测增加水果和水的建议量。填 0 可关闭，填数值应用于所有来料。仅列出上限的来料会在测产期间限量补给。</div>
+    <div class="row2">
+      <div><label for="belt">传送带</label><select id="belt">
+        <option value="">自动</option><option value="transport-belt">基础</option><option value="fast-transport-belt">高速</option><option value="express-transport-belt">极速</option><option value="turbo-transport-belt">超高速</option></select></div>
+      <div><label for="tier">组装机上限</label><select id="tier">
+        <option value="">自动</option><option value="1">组装机1</option><option value="2">组装机2</option><option value="3">组装机3</option></select></div>
+    </div>
+    <div class="btns">
+      <button class="pri" id="bplan">规划预览</button>
+      <button id="bbuild">在测试服建造</button>
+    </div>
+    <label class="chk"><input id="tele" type="checkbox" checked> 建好后传送在线玩家到成品区</label>
+  </div>
+
+  <div class="card">
+    <h2>测试服</h2>
+    <div class="row2">
+      <div><label for="secs">测产量（游戏秒）</label><input id="secs" type="number" value="300" min="30" step="30"></div>
+      <div><label for="spd">测量时速度</label><select id="spd"><option value="4">4×</option><option value="1">1×（边看边测）</option><option value="2">2×</option></select></div>
+    </div>
+    <div class="btns">
+      <button id="bmeasure">测产量</button>
+      <button id="btele">传送到产线</button>
+      <button data-speed="1">速度 1×</button>
+      <button data-speed="4">4×</button>
+    </div>
+    <div id="status"></div>
+    <div id="lastBuildNote" class="hint warn" role="status" hidden></div>
+    <div id="visitResult" role="status" aria-live="polite"></div>
+    <pre id="log" hidden></pre>
+  </div>
+</div>
+
+<div class="stack">
+  <div class="card">
+    <div class="maphead"><span class="t" id="mtitle">还没有方案</span><span class="m" id="msub"></span>
+      <span style="margin-left:auto"></span><button id="fit">适应窗口</button></div>
+    <div id="checks" aria-live="polite"></div>
+    <div id="originInfo" aria-live="polite"></div>
+    <details id="tested" hidden style="margin-bottom:9px;font-size:13px">
+      <summary id="testedTitle" style="cursor:pointer;font-weight:600"></summary>
+      <div class="hint" id="testedNotes"></div>
+    </details>
+    <div id="thermal" hidden>
+      <strong id="heatSummary"></strong>
+      <label><input type="checkbox" id="showHeat" checked> 标注供热</label>
+      <div class="hint" id="heatAdvice"></div>
+    </div>
+    <div id="mapwrap"><canvas id="map"></canvas><div id="tip"></div></div>
+    <div id="legend">
+      <span style="--c:var(--asm)">组装机</span><span style="--c:var(--fur)">熔炉</span><span style="--c:var(--chem)">化工厂</span><span style="--c:var(--ref)">炼油厂</span>
+      <span style="--c:var(--belt)">传送带</span><span style="--c:var(--ug)">地下带/分流器</span><span style="--c:var(--ins)">机械臂（线 = 放下的一侧）</span>
+      <span style="--c:var(--pole)">电杆</span><span style="--c:var(--pipe)">管道</span><span style="--c:var(--exist)">已有总线</span>
+      <span style="--c:var(--ok)">● 输入口</span><span style="--c:var(--bad)">● 出口</span>
+    </div>
+  </div>
+  <div class="grid2">
+    <div class="card"><h2>原料供需 · 每分钟</h2><div class="hint" id="inputs"></div><div class="tw" id="budget"></div>
+      <h2>机器配比</h2><div class="tw" id="stages"></div></div>
+    <div class="card"><h2>测试结果 · 最近建造的产线</h2><div id="delivery"></div><div class="tw" id="result"><span class="hint">建造后点“测产量”。</span></div></div>
+  </div>
+  <div class="grid2">
+    <div class="card"><h2>为什么这样设计</h2><ol class="why" id="why"></ol><ul class="why notes" id="notes"></ul><details id="sources"><summary>Wiki 依据与玩家蓝图</summary><ul id="evidence"></ul>
+    <div class="hint">每份 2.x 蓝图对同一配方和设备只计一次。配方数值采用本地游戏原型，链接指向离线图谱记录的官方 Wiki 来源。</div></details></div>
+    <div class="card"><h2>材料与接口</h2><div id="mats"></div><div class="tw" id="ports" style="margin-top:8px"></div></div>
+  </div>
+</div>
+</main>
+
+<script>
+const $=id=>document.getElementById(id);
+let previewOnly=false;
+let ZH={}, plan=null, view={s:14,x:0,y:0}, polling=null;
+const zh=n=>ZH[n]?`${ZH[n]}`:n;
+const fmt=v=>v==null?'':(Math.round(v*10)/10).toString();
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+async function api(p,body){const r=await fetch(p,body?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}:{});return r.json()}
+
+function req(){
+  let r=$('researched').value; if(r==='custom') r=$('researchedc').value.trim();
+  return {planet:$('planet').value,item:$('item').value.trim(),per_min:$('rate').value.trim(),layout:$('layout').value,researched:r,
+    orient:$('flow').value+'-'+$('sidesel').value,existing:$('existing').checked,base:$('base').value.trim(),
+    supply:$('supply').value.trim(),reserve_pct:$('reserve').value||null,belt:$('belt').value,tier:$('tier').value,teleport:$('tele').checked};
+}
+function setStatus(h,cls){$('status').innerHTML=`<span class="${cls||''}">${h}</span>`}
+
+let planId=0, lastRequest='', running=false;
+async function doPlan(){
+  const id=++planId, q=req();
+  setStatus('规划中…');
+  $('bbuild').disabled=true;
+  let r;
+  try{ r=await api('/api/plan',q) }catch(err){r={error:String(err)}}
+  if(id!==planId)return false;
+  if(r.error||!r.validation){
+    plan=null; $('tested').hidden=true; $('thermal').hidden=true; $('applyScrap').hidden=true; render();
+    const why=esc(r.error||'规划服务需要重新启动');
+    $('mtitle').textContent='未生成方案'; $('msub').textContent='';
+    for(const key of ['budget','inputs','stages','mats','ports','why','evidence','notes','originInfo'])$(key).textContent='';
+    $('checks').innerHTML='<span class="bad">'+why+'</span>';
+    setStatus(why,'bad'); return false
+  }
+  plan=r; lastRequest=JSON.stringify(q); fit(); showPlan();
+  const valid=r.validation.ok;
+  $('bbuild').disabled=running||!valid;
+  setStatus(r.source_only?'上游直接获取，无需建造。':valid?(previewOnly?'规划完成，可查看每个接口和备料清单。':'预览完成，还未建造。'):'方案未通过检查，请查看地图上方的说明。',valid||r.source_only?'ok':'bad');
+  return valid
+}
+$('showHeat').onchange=()=>render();
+function showEvidence(record){
+  $('tested').hidden=!record;
+  if(!record)return;
+  const s=record.stability,h=record.thermal;
+  const labels={stable:'分段稳定',variable:'分段有波动',low:'低于目标',high:'高于目标'};
+  const headline=s?'后半程实收 '+s.average+' / '+record.target+' 每分钟 · '+(labels[s.status]||s.status):'已测防冻';
+  $('testedTitle').textContent='同蓝图实测 · '+headline+
+    (record.salvage?' · 随机拆废料实收 '+record.salvage.average+' /分':'');
+  const details=[];
+  if(s){
+    const feeds=record.limits?'全科技，按本页上限供料'+(record.scrap?'，废料按平均拆解量模拟到货':''):'全科技，原料充足';
+    details.push('本地游戏服运行 '+record.elapsed+' 游戏秒。'+feeds+'。后半程各段每分钟实收为 '+s.windows.join('、')+'。');
+    if(record.salvage)details.push('另用游戏回收机随机拆解废料，模拟分拣和搬运，后半程实收 '+record.salvage.average+' 个/分，各段为 '+record.salvage.windows.join('、')+'。');
+    if(record.planet==='space-platform')details.push('平台停在新地星轨道，采集器用补料箱替代。');
+    if(record.planet==='aquilo')details.push('产量来自不冻结的试验地表。');
+  }
+  if(h)details.push('另在玄冥星接入 '+h.towers+' 座外部供热塔，'+h.seconds+' 游戏秒后，冻结实体从 '+h.before+' 个降至 '+h.after+' 个，最低管温 '+h.min_c+'°C。');
+  $('testedNotes').textContent=details.join(' ');
+}
+function showHeatInfo(h){
+  $('thermal').hidden=!h;
+  if(!h)return;
+  $('heatSummary').textContent='防冻热负荷 '+(h.demand_kw/1000).toFixed(3)+' MW · '+h.entities+' 个需供热实体';
+  const advice=h.inlets.length
+    ? '橙色为热管，圆环为外接热源位置 '+h.inlets.map(t=>'('+t.join(', ')+')').join('、')+'。保持末端高于 '+h.threshold_c+'°C。'
+    : h.blocked.length?'蓝色标记为外部热管无法到达的位置。需腾出连续通道后重新布管。':'需自行安排供热。';
+  $('heatAdvice').textContent=advice+' 普通测产地表不模拟冻结。';
+}
+function showOrigin(p){
+  const lines=[], src=p.input_sources||{}, budgets=p.input_budget||{};
+  const value=x=>String(+x.toFixed(4));
+  const list=names=>names.map(zh).join('、');
+  const add=(label,text)=>lines.push('<div><strong>'+esc(label)+'</strong>　'+esc(text)+'</div>');
+  const imports=Object.keys(p.imports||{});
+  const explicit=Object.keys(src).filter(k=>src[k].kind==='specified');
+  const equipment=Object.entries(p.imported_machines||{});
+  const imported=entries=>entries.map(([k,v])=>zh(k)+'（'+(PLANETS[v]?.name||v)+'）').join('、');
+  if(p.water_production?.length){
+    const ice=budgets.ice&&p.water_production.some(x=>x.recipe==='ice-melting');
+    const input=ice?(src.ice?.label||'供料')+' '+value(budgets.ice.net)+' 冰/分 → ':'';
+    add('本线制水',input+p.water_production.map(x=>zh(x.recipe)+' '+value(x.per_min)+' 水/分').join('、'));
+  }else if(src.water&&src.water.kind==='offshore')add('本地取水','临水泵供给 '+value(budgets.water.net)+' 水/分');
+  const scrap=p.scrap_budget;
+  $('applyScrap').hidden=!p.test_limits||!p.validation.ok||!!$('supply').value.trim();
+  if(!$('applyScrap').hidden)$('applyScrap').textContent=scrap?.test_limits?
+    '按'+list(Object.keys(scrap.test_limits))+'限供预览':'按建议量限供预览（'+Object.keys(p.test_limits).length+' 种）';
+  if(scrap){
+    add('上游废料','一次回收平均至少需 '+value(scrap.per_min)+' 废料/分'+(scrap.limit==null?'':'，上限 '+value(scrap.limit))+
+      '。用量取决于'+list(scrap.bottlenecks)+'。按无生产力加成估算，随机产出需要缓冲。测试服直接供给分拣产物。');
+    if(scrap.products){
+      const size=scrap.sorting;
+      const title=size?'上游至少 '+size.recyclers+' 台回收机 · 废料满带至少 '+size.belts+' 条（'+zh(size.belt)+'）':'上游分拣';
+      const body=Object.entries(scrap.products).map(([k,output])=>{
+        const need=src[k]?.kind==='scrap'?budgets[k].net:0;
+        const excess=scrap.surplus?.[k]??Math.max(0,output-need);
+        const name=esc(zh(k))+(scrap.bottlenecks.includes(k)?'（瓶颈）':'');
+        return '<tr><td>'+name+'</td>'+[output,need,excess].map(x=>'<td class="n">'+value(x)+'</td>').join('')+'</tr>';
+      }).join('');
+      const assumption=size?'普通品质无插件，每台每分钟处理 '+value(size.machine_per_min)+' 废料。':'';
+      lines.push('<details id="sorting"><summary>'+esc(title)+' · 查看各产物余量</summary>'+
+        '<div class="hint">'+assumption+'按最低平均废料量估算，不含启动库存。上游回收和分拣不在本线蓝图中。多余产物要另接出口，避免堵塞。</div>'+
+        '<div class="tw"><table><thead><tr><th>首次拆解产物</th><th>平均产出/分</th><th>本线净耗/分</th><th>上游剩余/分</th></tr></thead><tbody>'+body+'</tbody></table></div></details>');
+    }
+    if(p.light_oil_limit)add('重油分配','轻油储量达到 '+p.light_oil_limit+' 时暂停裂解，优先给电解液供重油。轻油低于阈值后恢复裂解。');
+    if(p.item==='electromagnetic-science-pack'&&budgets['heavy-oil']?.limit!=null)
+      add('冷启动','重油同时供给裂解和电解液，管道填充需要时间。建议至少测 3600 游戏秒，观察后半程分段实收。');
+  }
+  if(imports.length)add('需跨星球运入',imported(Object.entries(p.imports))+'。测试服模拟到货，实际建厂需另行运输。');
+  if(equipment.length)add('需运入设备',imported(equipment));
+  if(explicit.length)add('指定外供',list(explicit)+'。请确认已有上游供给。');
+  if(p.extra_inputs?.length)add('缺少来源',list(p.extra_inputs)+'。请核对星球、科技和外部供料。');
+  if(p.byproducts?.length)add('副产物出口',list(p.byproducts)+'。测产时模拟持续运走，实际建厂请保持出口畅通。');
+  $('originInfo').innerHTML=lines.join('');
+  showLastBuild(p.last_build_note);
+}
+function showLastBuild(note){
+  $('lastBuildNote').textContent=note||'';
+  $('lastBuildNote').hidden=!note;
+}
+async function previewSupply(){
+  if(!plan?.test_limits||lastRequest!==JSON.stringify(req())||$('supply').value.trim())return;
+  const before=plan;
+  const limits=Object.entries(plan.test_limits);
+  $('supply').value=limits.map(([k,v])=>(plan.scrap_budget?zh(k):k)+':'+v).join('，');
+  if(plan.item==='electromagnetic-science-pack'&&!$('secs').dataset.manual)$('secs').value=3600;
+  const ready=await doPlan();
+  if(ready&&plan){
+    const changed=before.per_min!==plan.per_min||JSON.stringify(before.stages)!==JSON.stringify(plan.stages);
+    setStatus(changed?'已按建议限量重新规划。产量或工序有变动，请核对新预览。':'已填入每分钟上限并重新预览。可修改数值再试。',changed?'warn':'ok');
+  }
+  return ready
+}
+function showPlan(){
+  const p=plan, n=p.entities.length, v=p.validation;
+  showEvidence(p.tested);
+  showHeatInfo(p.heating);
+  showOrigin(p);
+  const cut=p.requested_per_min>p.per_min&&Object.keys(p.constrained_inputs).length;
+  $('mtitle').textContent=zh(p.item)+(n||p.source_only?' · '+p.per_min+(p.fluid?' 单位/分':' 个/分'):' · 未生成产线');
+  $('msub').textContent=n+' 个建筑'+(p.researched!=null?' · 已研究 '+p.researched+' 项科技':' · 全部科技');
+  const label=p.source_only?'上游直接获取':!v.ok?'检查未通过':v.issues.length?'有待核对项':'布局检查通过';
+  const cls=p.source_only?'ok':!v.ok?'bad':v.issues.length?'warn':'ok';
+  const limits=Object.keys(p.constrained_inputs||{}).map(k=>esc(zh(k))).join('、');
+  $('checks').innerHTML='<strong class="'+cls+'">'+label+'</strong>'+
+    (cut?' · 目标 '+fmt(p.requested_per_min)+'，受 '+limits+' 限制，调整为 '+p.per_min+' 个/分':'')+
+    (p.metered_output?' · 已按计划产量控制出瓶':'')+
+    (v.issues.length?'<ul>'+v.issues.map(i=>'<li class="'+(i.level==='error'?'bad':i.level==='info'?'':'warn')+'">'+esc(i.message)+(i.tile?' ('+i.tile.join(', ')+')':'')+'</li>').join('')+'</ul>':'');
+  const free=p.unlimited_inputs||[], caps=p.metered_inputs||[];
+  $('inputs').textContent=n?(caps.length?'限供 '+caps.length+' 种。'+(free.length?'仍按充足供给 '+free.map(zh).join('、')+'。':'已覆盖全部原料。')+'测产开始后才按上限投料。':
+    '当前原料按充足供给。可按建议量限供预览，再查看分段实收。'):'';
+  if(p.unused_limits?.length)$('inputs').textContent+=' 以下物品无需外供，上限未使用。'+p.unused_limits.map(zh).join('、');
+  const val=x=>x==null?'—':String(+x.toFixed(5));
+  const entries=Object.entries(p.input_budget||{});
+  $('budget').innerHTML=entries.length?'<table><tr><th>原料</th><th>净耗</th><th>余量</th><th>建议</th><th>上限</th></tr>'+
+    entries.map(([k,b])=>'<tr><td>'+esc(zh(k))+'<small>'+esc(p.input_sources?.[k]?.label||'')+'</small></td><td class="n">'+val(b.net)+'</td><td class="n">'+val(b.reserve_pct)+'%</td><td class="n">'+val(b.recommended)+'</td><td class="n '+(k in p.constrained_inputs?'warn':'')+'">'+val(b.limit)+'</td></tr>').join('')+'</table>':'';
+  $('stages').innerHTML='<table><tr><th>配方</th><th>机器</th><th class="n">台数</th><th class="n">合成次数/分</th></tr>'+
+    p.stages.map(s=>`<tr><td>${esc(zh(s.recipe))}${s.machine_per_min?.length>1 ? `<div class="hint">各台计划 ${s.machine_per_min.join(' + ')} 次/分</div>` : ''}</td><td>${esc(zh(s.machine))}</td><td class="n">${s.machines}</td><td class="n">${s.per_min}</td></tr>`).join('')+'</table>';
+  $('evidence').innerHTML=(p.evidence||[]).map(e=>{
+    const count=e.designs?.[e.machine]||0;
+    const source=e.source ? `<a href="${esc(e.source)}" target="_blank" rel="noopener noreferrer">${esc(e.zh||e.recipe)}</a>` : esc(zh(e.recipe));
+    const example=e.example ? `<div class="hint">${e.example.map(label=>esc(String(label).replace(/\[(?:item|entity|fluid|recipe)=([^\]]+)\]/g,(_,id)=>zh(id)+' '))).join(' › ')}</div>` : '';
+    const match=e.producer_match ? ' · Wiki 列出该设备' : '';
+    return `<li>${source} · ${esc(zh(e.machine))}${match} · ${count} 份蓝图${example}</li>`;
+  }).join('');
+  $('why').innerHTML=(p.why||[]).map(w=>`<li>${esc(w)}</li>`).join('');
+  $('notes').innerHTML=(p.notes||[]).map(w=>`<li>${esc(w)}</li>`).join('');
+  const cnt=Object.entries(p.count).sort((a,b)=>b[1]-a[1]);
+  $('mats').innerHTML=cnt.map(([k,v])=>`<span class="pill">${esc(zh(k))} × ${v}</span>`).join('');
+  $('ports').innerHTML='<table><tr><th>接口</th><th>物品与工段</th><th>接驳格</th><th>建议 / 分</th></tr>'+p.ports.map(x=>{
+    const t=x.feed_from||x.belt||x.pipe||x.belt_tile; return `<tr><td>${{input:'输入',output:'出口',connect:'待连接'}[x.kind]||x.kind}</td><td>${esc(zh(x.item))}${x.fluid?'（流体）':''}${x.consumer?'<small>'+esc(zh(x.consumer))+(x.allocation==='estimate'?' · 均分估算':'')+'</small>':''}</td><td class="mono">${t?t.map(Math.floor).join(','):''}</td><td class="n">${val(x.feed_per_min)}</td></tr>`}).join('')+'</table>';
+}
+
+// ---------- map
+const cv=$('map'), ctx=cv.getContext('2d');
+function css(v){return getComputedStyle(document.documentElement).getPropertyValue(v).trim()}
+const DV={north:[0,-1],east:[1,0],south:[0,1],west:[-1,0],0:[0,-1],4:[1,0],8:[0,1],12:[-1,0]};
+function bounds(){let a=1e9,b=1e9,c=-1e9,d=-1e9;
+  for(const e of plan.entities){a=Math.min(a,e.x-e.w/2);b=Math.min(b,e.y-e.h/2);c=Math.max(c,e.x+e.w/2);d=Math.max(d,e.y+e.h/2)}
+  for(const l of plan.existing)for(const t of l.tiles){a=Math.min(a,t[0]);b=Math.min(b,t[1]);c=Math.max(c,t[0]+1);d=Math.max(d,t[1]+1)}
+  return [a,b,c,d]}
+function fit(){if(!plan?.entities.length){render();return}const [a,b,c,d]=bounds(),W=cv.clientWidth,H=cv.clientHeight;
+  view.s=Math.max(3,Math.min(40,Math.min(W/(c-a+4),H/(d-b+4))));view.x=(a+c)/2;view.y=(b+d)/2;render()}
+function W2S(x,y){return [(x-view.x)*view.s+cv.clientWidth/2,(y-view.y)*view.s+cv.clientHeight/2]}
+function S2W(x,y){return [(x-cv.clientWidth/2)/view.s+view.x,(y-cv.clientHeight/2)/view.s+view.y]}
+function arrow(x,y,dv,s,col){ctx.strokeStyle=col;ctx.lineWidth=Math.max(1,s/9);ctx.beginPath();
+  const cx=x+s/2,cy=y+s/2,l=s*0.3;ctx.moveTo(cx-dv[0]*l,cy-dv[1]*l);ctx.lineTo(cx+dv[0]*l,cy+dv[1]*l);
+  ctx.moveTo(cx+dv[0]*l,cy+dv[1]*l);ctx.lineTo(cx+dv[0]*l*0.2-dv[1]*l*0.6,cy+dv[1]*l*0.2+dv[0]*l*0.6);
+  ctx.moveTo(cx+dv[0]*l,cy+dv[1]*l);ctx.lineTo(cx+dv[0]*l*0.2+dv[1]*l*0.6,cy+dv[1]*l*0.2-dv[0]*l*0.6);ctx.stroke()}
+function render(){
+  const dpr=window.devicePixelRatio||1,W=cv.clientWidth,H=cv.clientHeight;
+  cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+  ctx.fillStyle=css('--map');ctx.fillRect(0,0,W,H);
+  if(!plan?.entities.length)return;
+  const s=view.s;
+  if(s>=6){ctx.strokeStyle=css('--grid');ctx.lineWidth=1;const [x0,y0]=S2W(0,0),[x1,y1]=S2W(W,H);ctx.beginPath();
+    for(let x=Math.floor(x0);x<=x1;x++){const [sx]=W2S(x,0);ctx.moveTo(sx+.5,0);ctx.lineTo(sx+.5,H)}
+    for(let y=Math.floor(y0);y<=y1;y++){const [,sy]=W2S(0,y);ctx.moveTo(0,sy+.5);ctx.lineTo(W,sy+.5)}ctx.stroke()}
+  for(const l of plan.existing)for(const t of l.tiles){const [x,y]=W2S(t[0],t[1]);ctx.fillStyle=css('--exist');ctx.fillRect(x+1,y+1,s-2,s-2);
+    if(!l.fluid&&s>=8)arrow(x,y,DV[l.flow],s,css('--mute'))}
+  const C={'assembling-machine':'--asm','furnace':'--fur','transport-belt':'--belt','underground-belt':'--ug','splitter':'--spl','inserter':'--ins',
+    'electric-pole':'--pole','pipe':'--pipe','pipe-to-ground':'--pipe'};
+  const order=e=>({'assembling-machine':0,'furnace':0}[e.kind]??1);
+  for(const e of [...plan.entities].sort((a,b)=>order(a)-order(b))){
+    const [x,y]=W2S(e.x-e.w/2,e.y-e.h/2),w=e.w*s,h=e.h*s;
+    let col=css(C[e.kind]||'--mute');
+    if(e.item==='chemical-plant'||e.item==='biochamber')col=css('--chem'); if(e.item==='oil-refinery'||e.item==='cryogenic-plant')col=css('--ref');
+    if(e.item==='foundry')col=css('--fur'); if(e.existing)col=css('--exist'); if(e.item==='electromagnetic-plant')col=css('--pipe');
+    if(e.kind==='assembling-machine'||e.kind==='furnace'){
+      ctx.fillStyle=col;ctx.globalAlpha=.85;ctx.fillRect(x+1,y+1,w-2,h-2);ctx.globalAlpha=1;
+      if(s>=7){ctx.fillStyle='#fff';ctx.font=`${Math.max(9,Math.min(14,s*0.75))}px system-ui,"Microsoft YaHei",sans-serif`;ctx.textAlign='center';ctx.textBaseline='middle';
+        const t=e.recipe?(ZH[e.recipe]||e.recipe):'';const lines=t.length>6&&!ZH[e.recipe]?t.split('-').slice(0,2):[t];
+        lines.forEach((ln,i)=>ctx.fillText(ln,x+w/2,y+h/2+(i-(lines.length-1)/2)*s*0.8,w-4))}
+    }else if(e.kind==='transport-belt'){ctx.fillStyle=col;ctx.fillRect(x+1,y+1,w-2,h-2);if(s>=6)arrow(x,y,DV[e.dir],s,'#3a2f0a')}
+    else if(e.kind==='underground-belt'){ctx.fillStyle=col;ctx.fillRect(x+1,y+1,w-2,h-2);ctx.fillStyle='#3a2f0a';
+      if(s>=6){ctx.font=`${s*.6}px sans-serif`;ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(e.type==='input'?'入':'出',x+w/2,y+h/2)}}
+    else if(e.kind==='splitter'){ctx.fillStyle=col;ctx.fillRect(x+1,y+1,w-2,h-2);if(s>=6)arrow(x,y,DV[e.dir],Math.min(w,h),'#fff')}
+    else if(e.kind==='inserter'){ctx.fillStyle=col;const m=s*0.3;ctx.fillRect(x+m,y+m,w-2*m,h-2*m);
+      const dv=DV[e.dir];ctx.strokeStyle=col;ctx.lineWidth=Math.max(1,s/7);ctx.beginPath();ctx.moveTo(x+w/2,y+h/2);
+      const L=e.item==='long-handed-inserter'?1.5:0.9;ctx.lineTo(x+w/2-dv[0]*s*L,y+h/2-dv[1]*s*L);ctx.stroke()}
+    else if(e.kind==='electric-pole'){ctx.fillStyle=col;ctx.beginPath();ctx.arc(x+w/2,y+h/2,s*0.25,0,7);ctx.fill()}
+    else if(e.item==='heat-pipe'){ctx.fillStyle=$('showHeat').checked?'#e1771b':css('--mute');ctx.fillRect(x+.4,y+.4,Math.max(1,w-.8),Math.max(1,h-.8))}
+    else if(e.kind==='pipe'||e.kind==='pipe-to-ground'){ctx.fillStyle=col;const m=s*0.25;ctx.fillRect(x+m,y+m,w-2*m,h-2*m);
+      if(e.kind==='pipe-to-ground'){ctx.strokeStyle=col;ctx.lineWidth=2;ctx.strokeRect(x+2,y+2,w-4,h-4)}}
+    else{ctx.fillStyle=col;ctx.fillRect(x+2,y+2,w-4,h-4)}
+    if(e.replaces){ctx.strokeStyle=css('--accent');ctx.lineWidth=2;ctx.strokeRect(x+1,y+1,w-2,h-2)}
+  }
+  for(const p of plan.ports){const t=p.feed_from||p.belt||p.pipe;if(!t)continue;const [x,y]=W2S(Math.floor(t[0])+.5,Math.floor(t[1])+.5);
+    ctx.fillStyle=css(p.kind==='output'?'--bad':'--ok');ctx.beginPath();ctx.arc(x,y,Math.max(3,s*0.32),0,7);ctx.fill()}
+  if(plan.heating&&$('showHeat').checked){
+    for(const t of plan.heating.blocked){
+      const [x,y]=W2S(t[0]+.5,t[1]+.5);
+      ctx.fillStyle='#159cdc';ctx.beginPath();ctx.arc(x,y,Math.max(1.5,s*.31),0,7);ctx.fill();
+    }
+    for(const t of plan.heating.inlets){
+      const [x,y]=W2S(t[0]+.5,t[1]+.5);
+      ctx.strokeStyle='#ef6b12';ctx.lineWidth=3;ctx.beginPath();ctx.arc(x,y,Math.max(6,s*.82),0,7);ctx.stroke();
+    }
+  }
+  for(const i of plan.validation.issues){
+    if(i.code==='heating'&&!$('showHeat').checked)continue;
+    if(!i.tile)continue;
+    const [x,y]=W2S(i.tile[0]+.5,i.tile[1]+.5);
+    ctx.strokeStyle=css(i.level==='error'?'--bad':'--warn');ctx.lineWidth=3;
+    ctx.beginPath();ctx.arc(x,y,Math.max(6,s*.74),0,7);ctx.stroke()
+  }
+}
+let drag=null;
+cv.addEventListener('pointerdown',e=>{drag=[e.clientX,e.clientY,view.x,view.y];cv.setPointerCapture(e.pointerId);cv.style.cursor='grabbing'});
+cv.addEventListener('pointerup',()=>{drag=null;cv.style.cursor='grab'});
+cv.addEventListener('pointermove',e=>{
+  if(drag){view.x=drag[2]-(e.clientX-drag[0])/view.s;view.y=drag[3]-(e.clientY-drag[1])/view.s;render();return}
+  if(!plan)return;const r=cv.getBoundingClientRect(),[wx,wy]=S2W(e.clientX-r.left,e.clientY-r.top);
+  const hit=plan.entities.filter(t=>Math.abs(wx-t.x)<=t.w/2&&Math.abs(wy-t.y)<=t.h/2);
+  const port=plan.ports.find(p=>{const t=p.feed_from||p.belt||p.pipe;return t&&Math.floor(t[0])===Math.floor(wx)&&Math.floor(t[1])===Math.floor(wy)});
+  const tip=$('tip');
+  if(!hit.length&&!port){tip.style.display='none';return}
+  tip.innerHTML=hit.map(t=>`${esc(zh(t.item))}${t.recipe?' · '+esc(zh(t.recipe)):''} · ${t.dir}`).join('<br>')+(port?`<br><b>${port.kind==='output'?'出口':'输入'}</b> ${esc(zh(port.item))}${port.feed_per_min!=null?' · '+port.feed_per_min+' / 分 → '+esc(zh(port.consumer)):''}`:'')
+    +`<br><span class="mono">${Math.floor(wx)}, ${Math.floor(wy)}</span>`;
+  tip.style.display='block';tip.style.left=Math.min(e.clientX-r.left+12,r.width-tip.offsetWidth-4)+'px';tip.style.top=(e.clientY-r.top+12)+'px'});
+cv.addEventListener('pointerleave',()=>$('tip').style.display='none');
+cv.addEventListener('wheel',e=>{e.preventDefault();const r=cv.getBoundingClientRect(),[wx,wy]=S2W(e.clientX-r.left,e.clientY-r.top);
+  const k=e.deltaY<0?1.15:1/1.15;view.s=Math.max(2,Math.min(60,view.s*k));const [nx,ny]=S2W(e.clientX-r.left,e.clientY-r.top);
+  view.x+=wx-nx;view.y+=wy-ny;render()},{passive:false});
+window.addEventListener('resize',render);
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',render);
+$('fit').onclick=fit;
+
+// ---------- jobs
+function busy(b){
+  running=b;
+  $('bbuild').disabled=b||plan?.validation?.ok===false&&lastRequest===JSON.stringify(req());
+  $('bmeasure').disabled=b
+}
+const planetNames={nauvis:'新地星',vulcanus:'祝融星',fulgora:'雷神星',gleba:'句芒星',aquilo:'玄冥星','space-platform':'太空平台'};
+function locationText(p){
+  const label=planetNames[p.surface.replace(/^fb-/,'')];
+  return (label?label+' ':'')+p.surface+' ('+fmt(p.x)+', '+fmt(p.y)+')'
+}
+function showVisit(r){
+  const el=$('visitResult');
+  el.className=r?.error||r?.status==='failed'?'bad':r?.status==='ok'?'ok':'hint';
+  if(!r){el.textContent='';return}
+  if(r.error){el.textContent=r.error;return}
+  if(r.status==='off'){el.textContent='未勾选自动传送。可点“传送到产线”前往。';return}
+  if(r.status==='empty'){el.textContent='没有在线玩家。进服后点“传送到产线”即可。';return}
+  const labels={already:'已在成品区',moved:'已到达',view:'已打开远程视图',failed:'未能传送'};
+  el.textContent=(r.players||[]).map(p=>p.name+' '+labels[p.status]+' · '+locationText(p)+
+    (p.reason?'。'+p.reason:'')).join('\n')||'没有收到传送确认，请点“传送到产线”重试。'
+}
+async function poll(){
+  const j=await api('/api/job');
+  $('log').hidden=!j.log;$('log').textContent=j.log;$('log').scrollTop=1e9;
+  $('btele').disabled=j.running&&j.kind==='建造';
+  if(j.running){setStatus(`${j.kind}中… ${j.elapsed}s`);busy(true);polling=setTimeout(poll,1000);return}
+  busy(false);polling=null;
+  if(j.error){setStatus(`${j.kind}失败：${esc(j.error)}`,'bad');return}
+  if(j.kind==='建造'&&j.result){
+    const r=j.result;
+    showLastBuild(r.last_build_note);
+    $('delivery').textContent=zh(r.item)+' · '+r.per_min+' 个/分';
+    const metered=r.metered_inputs||[];
+    const hint=metered.length?'点击“测产量”后，才会按上限供应'+metered.map(zh).join('、')+'。':'';
+    $('result').textContent=[r.last_build_note,hint].filter(Boolean).join(' ')||'新产线已建好，等待测产。';
+    showVisit(r.teleport);
+    const feeds=r.input_sources?Object.keys(r.input_sources):r.feeds;
+    setStatus(`${planetNames[r.planet]||''}已建好 ${r.built} 个建筑，产线中心 ${r.centre.join(', ')}。原料 ${feeds.map(k=>esc(zh(k))).join('、')}。计数成品 ${esc(zh(r.item))}。${esc(hint)}`,'ok')}
+  if(j.kind==='测产量'&&j.result){showResult(j.result);setStatus('测量完成。','ok')}
+  srv();
+}
+function showResult(r){
+  showLastBuild(r.last_build_note);
+  const x=r.res,v=x.second_half_per_min_vs_needed||{};
+  const st=x.stability;
+  const words={stable:'稳定',variable:'波动较大',low:'低于目标',high:'高于目标',insufficient:'采样不足',inventory_decreased:'库存减少，无法判断'};
+  const receipts=Object.entries(x.deliveries||{}).map(([name,q])=>esc(zh(name))+' '+q.per_min+' / '+q.limit);
+  $('delivery').innerHTML='<b>'+esc(zh(r.target||''))+'</b> · '+
+    (st?'<strong class="'+(st.status==='stable'?'ok':'warn')+'">'+words[st.status]+'</strong> · 后半程实收 '+st.average+' / 目标 '+st.target+' 个/分'+
+      '<div class="hint">本次净收 '+x.received_this_run+' 个。'+(st.windows.length?'各段实收（个/分） '+st.windows.join(' · '):'延长测试可分段判断稳定性。')+'</div>':'当前无独立收货计数')+
+    (receipts.length?'<div class="hint">本次平均补料 / 上限（每分钟） '+receipts.join('、')+'</div>':'');
+  const stations=Object.entries(x.deliveries||{}).flatMap(([item,feed])=>(feed.stations||[]).map((p,i)=>[item,i+1,p]));
+  if(stations.length){
+    const box=document.createElement('details'), title=document.createElement('summary'), tab=document.createElement('table');
+    title.textContent='各入口实际投放 / 上限 · 每分钟（含未消耗库存）';
+    const row=(values,head=false)=>{const tr=tab.insertRow();for(let v of values){let cell=document.createElement(head?'th':'td');cell.textContent=v;tr.append(cell)}};
+    row(['物料','送往','投放','上限'],true);
+    for(const [item,i,p] of stations)row([zh(item),p.consumer?zh(p.consumer):'入口 '+i,fmt(p.per_min),fmt(p.limit)]);
+    box.append(title,tab);$('delivery').append(box)
+  }
+  const rows=Object.entries(v).map(([k,[m,n]])=>{const ok=m>=n*0.95;return `<tr><td>${esc(zh(k))}</td><td class="n ${ok?'ok':'bad'}">${m}</td><td class="n">${n}</td><td class="n">${x.finished[k]??''}</td></tr>`}).join('');
+  const got=Object.entries(x.collected_at_outputs||{}).map(([k,c])=>`${esc(zh(k))} ${c}`).join('、')||'无';
+  $('result').innerHTML=`<table><tr><th>配方</th><th class="n">后半段 次/分</th><th class="n">计划</th><th class="n">完成次数</th></tr>${rows}</table>
+  <div class="hint" style="margin-top:6px">游戏时间 ${x.game_seconds} 秒 · 出口箱子收到：${got} · 断电的机器/机械臂：<span class="${x.unpowered?'bad':'ok'}">${x.unpowered}</span><br>
+  后半段按实际合成次数统计，同一配方的多台机器合并计算。</div>`;
+  const packs=x.second_half_batches_per_min?.['agricultural-science-pack'];
+  if(packs>0){
+    const fruit=v['yumako-processing']?.[0];
+    const note=document.createElement('div');
+    note.className='hint';
+    note.textContent=`后半段含生产力产出 ${packs} 瓶/分`+
+      (fruit!=null ? `，每瓶约加工 ${(fruit/packs).toFixed(2)} 个玉玛果。` : '。');
+    $('result').appendChild(note);
+  }
+}
+async function srv(){const r=await api('/api/players');
+  const online=r.locations?.map(p=>p.name+' · '+locationText(p)+(p.view!==p.surface?' · 正在查看 '+p.view:'')).join('、');
+  $('srv').innerHTML=r.error?`<span class="bad">测试服连不上</span>`:`测试服 34210 · 在线 <b>${esc(online||r.players.join('、')||'无人')}</b> · 速度 ${r.speed}×`}
+
+document.querySelector('.side .card').addEventListener('input',()=>{
+  ++planId;
+  if(lastRequest!==JSON.stringify(req())){
+    $('applyScrap').hidden=true;
+    $('tested').hidden=true;
+  }
+  if(!running){$('bbuild').disabled=previewOnly;setStatus(previewOnly?'参数有变动，请重新预览。':'参数有变动，建造前会重新检查。')}
+});
+const examples={
+  yellow:['nauvis','utility-science-pack',15], splitter:['vulcanus','turbo-splitter',3],
+  em:['fulgora','electromagnetic-science-pack',20], water:['aquilo','water',600],
+  gas:['aquilo','petroleum-gas',300], oil:['aquilo','heavy-oil',300], cryo:['aquilo','cryogenic-science-pack',20],
+  platform:['space-platform','space-platform-foundation',5]
+};
+function trial(rate,key){
+  const [planet,item,perMin]=examples[key]||['gleba','agricultural-science-pack',rate];
+  const values={planet,item,rate:rate??perMin,layout:'rows',researched:'',
+    base:'',supply:planet==='gleba'&&rate===60?'玉玛果:100,果冻果:50,水:1600':'',reserve:'',belt:'',tier:'',
+    flow:'south',sidesel:'east',secs:planet==='gleba'?1440:2100};
+  for(const [k,v] of Object.entries(values))$(k).value=v;
+  $('existing').checked=false;
+  $('item').oninput();$('layout').onchange();$('researched').onchange();planetInfo();
+  return doPlan()
+}
+$('trial40').onclick=()=>trial(40);
+$('trial60').onclick=()=>trial(60);
+$('lineDemo').onchange=ev=>{const key=ev.target.value;ev.target.value='';if(key)trial(null,key)};
+$('bplan').onclick=doPlan;
+$('applyScrap').onclick=previewSupply;
+$('bbuild').onclick=async()=>{
+  if(!plan||lastRequest!==JSON.stringify(req())){if(!await doPlan())return}
+  if(!plan?.validation.ok||lastRequest!==JSON.stringify(req()))return;
+  busy(true); $('btele').disabled=true; showVisit(null);
+  const r=await api('/api/build',req()).catch(e=>({error:String(e)}));
+  if(r.error)$('btele').disabled=false;
+  if(r.error){busy(false);setStatus(esc(r.error),'bad');return}poll()};
+$('bmeasure').onclick=async()=>{const r=await api('/api/measure',{secs:$('secs').value,speed:$('spd').value});
+  if(r.error){busy(false);setStatus(esc(r.error),'bad');return}poll()};
+$('btele').onclick=async()=>{
+  $('btele').disabled=true;
+  $('visitResult').className='hint';$('visitResult').textContent='正在核对传送落点…';
+  try{showVisit(await api('/api/teleport',{}))}
+  catch(e){showVisit({error:'未能确认传送结果。'+e})}
+  finally{$('btele').disabled=false;srv()}
+};
+document.querySelectorAll('[data-speed]').forEach(b=>b.onclick=async()=>{await api('/api/speed',{speed:b.dataset.speed});srv()});
+let PLANETS={};
+function planetInfo(){const p=PLANETS[$('planet').value];if(!p)return;
+  $('tele').parentElement.lastChild.textContent=$('planet').value==='space-platform'?' 建好后为在线玩家打开平台远程视图':' 建好后传送在线玩家到成品区';
+  $('planetabout').textContent=p.about;
+  const native=Object.keys(p.native||{}), scrap=Object.entries(p.scrap||{});
+  const groups={};
+  const methods={drill:'采矿',pumpjack:'抽采',offshore:'临水泵',harvest:'采收',collector:'星岩采集'};
+  for(const k of native)(groups[p.native[k]]??=[]).push(zh(k));
+  const rows=Object.entries(groups).map(([k,v])=>'<div><b>'+esc(methods[k]||k)+'</b>　'+esc(v.join('、'))+'</div>');
+  if(scrap.length)rows.push('<div><b>废料一次回收</b>　每 100 废料平均产出 '+scrap.map(([k,r])=>esc(zh(k))+' × '+Math.round(r*100)).join('、')+'。</div>');
+  if(p.game_version)rows.push('<div>游戏原型数据 '+esc(p.game_version)+'</div>');
+  if(p.source)rows.push('<a href="'+esc(p.source)+'" target="_blank" rel="noopener noreferrer">查看星球 Wiki</a>');
+  $('localList').innerHTML=rows.join('');
+  $('localSources').hidden=!native.length;
+  $('basehint').textContent=(native.length?'本地采集有'+native.map(zh).join('、')+'。':'')+
+    (scrap.length?'另接收 12 种废料一次回收产物。可在下方限制废料总量。':'')+'填名称指定供料，前缀 - 移除来源。';
+  $('supply').placeholder=scrap.length?'废料:3000,重油:400':$('planet').value==='gleba'?'玉玛果:100,果冻果:50':'原料名:每分钟上限';
+}
+$('planet').onchange=()=>{
+  planetInfo();
+  if(!$('secs').dataset.manual)$('secs').value=$('planet').value==='gleba'?'1380':'300';
+  if(plan)doPlan()
+};
+$('secs').oninput=()=>{$('secs').dataset.manual='1'};
+$('researched').onchange=()=>{$('researchedc').hidden=$('researched').value!=='custom'};
+$('item').oninput=()=>{$('itemzh').textContent=ZH[$('item').value]||''};
+$('layout').onchange=()=>{const bus=$('layout').value==='bus';$('existing').disabled=!bus;if(!bus)$('existing').checked=false};
+
+(async()=>{const m=await api('/api/meta');
+  ZH=m.labels||{};
+  for(const it of m.items){if(it.zh)ZH[it.name]=it.zh}
+  PLANETS=m.planets||{};planetInfo();
+  $('items').innerHTML=m.items.map(i=>`<option value="${esc(i.name)}">${esc(i.zh)}</option>`).join('');
+  $('itemzh').textContent=ZH[$('item').value]||'';
+  previewOnly=!!m.preview_only;
+  if(previewOnly){
+    document.querySelector('header .sub').textContent='指定产量和原料，核对工序、逐口供料和布局。';
+    $('srv').textContent='本地规划 · 不连接游戏';
+    for(let el of [$('bbuild'),$('tele').closest('label'),$('bmeasure').closest('.btns'),$('secs').closest('.row2'),$('result').closest('.card')]){
+     el.hidden=true;el.style.display='none'
+    }
+    $('status').closest('.card').querySelector('h2').textContent='规划状态'
+  }else{srv();setInterval(srv,10000);poll()}
+  const params=new URLSearchParams(location.search), demo=params.get('trial'), rate=Number(params.get('rate'));
+  if(demo==='40'||demo==='60')trial(+demo);
+  else if(Object.hasOwn(examples,demo)){
+    const ready=await trial(rate>0&&rate<=1000?rate:null,demo);
+    if(ready&&(params.get('feed')==='budget'||(params.get('feed')==='scrap'&&plan.scrap_budget)))await previewSupply();
+  }
+  else doPlan()
+})();
+</script>

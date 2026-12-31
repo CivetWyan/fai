@@ -1,0 +1,929 @@
+[
+ {
+  "kind": "dock",
+  "target": {
+   "kind": "freight",
+   "start": "nauvis",
+   "end": "gleba",
+   "per_min": {
+    "automation-science-pack": 50
+   },
+   "period_min": 20,
+   "cruise_km_s": 60,
+   "load_seconds": 240,
+   "unload_seconds": 90
+  },
+  "platform": 58,
+  "state": {
+   "world": {
+    "t": 6510479,
+    "platforms": [
+     {
+      "index": 58,
+      "name": "fbi-cargoRun",
+      "state": "on_the_path",
+      "paused": false,
+      "weight": 516800,
+      "connection": "nauvis-gleba",
+      "damaged_tiles": 0,
+      "last_location": "nauvis",
+      "speed": 1.36,
+      "distance": 0.620915,
+      "deletion": 0,
+      "surface": "platform-11",
+      "surface_index": 20,
+      "hub": {
+       "health": 5000,
+       "unit": 574431,
+       "pos": [
+        0,
+        0
+       ],
+       "contents": [
+        [
+         "iron-ore",
+         16
+        ],
+        [
+         "ice",
+         11
+        ],
+        [
+         "carbon",
+         22
+        ],
+        [
+         "calcite",
+         90
+        ],
+        [
+         "automation-science-pack",
+         1000
+        ],
+        [
+         "metallic-asteroid-chunk",
+         4
+        ],
+        [
+         "carbonic-asteroid-chunk",
+         3
+        ]
+       ],
+       "slots": 139,
+       "empty_slots": 122,
+       "requests_truncated": false,
+       "requests": [
+        {
+         "index": 1,
+         "active": true,
+         "manual": true,
+         "filters": [
+          {
+           "slot": 1,
+           "name": "automation-science-pack",
+           "min": 1000,
+           "min_delivery": 1000,
+           "import_from": "nauvis"
+          }
+         ]
+        }
+       ],
+       "requests_enabled": true
+      },
+      "drive": {
+       "paired": 6,
+       "total": 6,
+       "fuel": 5999.46,
+       "oxidizer": 590.32,
+       "pairs": [
+        [
+         [
+          -8,
+          57.5
+         ],
+         999.9,
+         98.38,
+         "working"
+        ],
+        [
+         [
+          -4,
+          59.5
+         ],
+         999.9,
+         98.38,
+         "working"
+        ],
+        [
+         [
+          0,
+          61.5
+         ],
+         999.9,
+         98.38,
+         "working"
+        ],
+        [
+         [
+          4,
+          63.5
+         ],
+         999.9,
+         98.38,
+         "working"
+        ],
+        [
+         [
+          8,
+          65.5
+         ],
+         999.9,
+         98.38,
+         "working"
+        ],
+        [
+         [
+          12,
+          67.5
+         ],
+         999.9,
+         98.38,
+         "working"
+        ]
+       ],
+       "tanks": 2,
+       "t": 6510479,
+       "damaged": 0,
+       "ghosts": 0,
+       "truncated": false
+      },
+      "thrusters": 6
+     }
+    ]
+   }
+  },
+  "pad_view": {
+   "t": 6510479,
+   "surface": "gleba",
+   "entities": [
+    {
+     "unit": 576102,
+     "pos": [
+      4404,
+      4404
+     ],
+     "name": "cargo-landing-pad",
+     "type": "cargo-landing-pad",
+     "requests_truncated": false,
+     "request_sections": [
+      {
+       "index": 1,
+       "active": true,
+       "manual": true,
+       "filters": [
+        {
+         "slot": 1,
+         "name": "automation-science-pack",
+         "min": 1000
+        }
+       ]
+      }
+     ],
+     "requests_enabled": true,
+     "items": {},
+     "slots": 80,
+     "empty_slots": 80
+    }
+   ],
+   "entities_total": 1
+  },
+  "source_view": {
+   "t": 6510479,
+   "surface": "nauvis",
+   "entities": [
+    {
+     "unit": 576055,
+     "pos": [
+      3127.5,
+      4409.5
+     ],
+     "name": "rocket-silo",
+     "type": "rocket-silo",
+     "parts": 50,
+     "silo_status": "rocket_ready",
+     "use_transitional_requests": true
+    }
+   ],
+   "entities_total": 1
+  },
+  "leg": 1,
+  "previous": {
+   "world": {
+    "t": 6501339,
+    "platforms": [
+     {
+      "index": 58,
+      "name": "fbi-cargoRun",
+      "state": "on_the_path",
+      "paused": false,
+      "weight": 516800,
+      "connection": "nauvis-gleba",
+      "damaged_tiles": 0,
+      "last_location": "nauvis",
+      "speed": 0.28,
+      "distance": 0.391691,
+      "deletion": 0,
+      "surface": "platform-11",
+      "surface_index": 20,
+      "hub": {
+       "health": 5000,
+       "unit": 574431,
+       "pos": [
+        0,
+        0
+       ],
+       "contents": [
+        [
+         "iron-ore",
+         48
+        ],
+        [
+         "carbon",
+         22
+        ],
+        [
+         "calcite",
+         4
+        ],
+        [
+         "automation-science-pack",
+         1000
+        ],
+        [
+         "metallic-asteroid-chunk",
+         9
+        ],
+        [
+         "carbonic-asteroid-chunk",
+         3
+        ]
+       ],
+       "slots": 139,
+       "empty_slots": 119,
+       "requests_truncated": false,
+       "requests": [
+        {
+         "index": 1,
+         "active": true,
+         "manual": true,
+         "filters": [
+          {
+           "slot": 1,
+           "name": "automation-science-pack",
+           "min": 1000,
+           "min_delivery": 1000,
+           "import_from": "nauvis"
+          }
+         ]
+        }
+       ],
+       "requests_enabled": true
+      },
+      "drive": {
+       "paired": 0,
+       "total": 6,
+       "fuel": 6000,
+       "oxidizer": 0.03,
+       "pairs": [
+        [
+         [
+          -8,
+          57.5
+         ],
+         1000,
+         0,
+         "no_input_fluid"
+        ],
+        [
+         [
+          -4,
+          59.5
+         ],
+         1000,
+         0,
+         "no_input_fluid"
+        ],
+        [
+         [
+          0,
+          61.5
+         ],
+         1000,
+         0,
+         "no_input_fluid"
+        ],
+        [
+         [
+          4,
+          63.5
+         ],
+         1000,
+         0,
+         "no_input_fluid"
+        ],
+        [
+         [
+          8,
+          65.5
+         ],
+         1000,
+         0,
+         "no_input_fluid"
+        ],
+        [
+         [
+          12,
+          67.5
+         ],
+         1000,
+         0,
+         "no_input_fluid"
+        ]
+       ],
+       "tanks": 2,
+       "t": 6501339,
+       "damaged": 0,
+       "ghosts": 0,
+       "truncated": false
+      },
+      "thrusters": 6
+     }
+    ]
+   }
+  }
+ },
+ {
+  "kind": "dock",
+  "target": {
+   "kind": "freight",
+   "start": "nauvis",
+   "end": "gleba",
+   "per_min": {
+    "automation-science-pack": 50
+   },
+   "period_min": 20,
+   "cruise_km_s": 60,
+   "load_seconds": 240,
+   "unload_seconds": 90
+  },
+  "platform": 58,
+  "state": {
+   "world": {
+    "t": 6548519,
+    "platforms": [
+     {
+      "index": 58,
+      "name": "fbi-cargoRun",
+      "state": "paused",
+      "paused": true,
+      "weight": 516800,
+      "damaged_tiles": 0,
+      "location": "nauvis",
+      "last_location": "nauvis",
+      "speed": 0.9,
+      "deletion": 0,
+      "surface": "platform-11",
+      "surface_index": 20,
+      "hub": {
+       "health": 5000,
+       "unit": 574431,
+       "pos": [
+        0,
+        0
+       ],
+       "contents": [
+        [
+         "ice",
+         48
+        ],
+        [
+         "carbon",
+         34
+        ],
+        [
+         "calcite",
+         2656
+        ],
+        [
+         "metallic-asteroid-chunk",
+         5
+        ],
+        [
+         "carbonic-asteroid-chunk",
+         6
+        ]
+       ],
+       "slots": 139,
+       "empty_slots": 72,
+       "requests_truncated": false,
+       "requests": [
+        {
+         "index": 1,
+         "active": false,
+         "manual": true,
+         "filters": [
+          {
+           "slot": 1,
+           "name": "automation-science-pack",
+           "min": 1000,
+           "min_delivery": 1000,
+           "import_from": "nauvis"
+          }
+         ]
+        }
+       ],
+       "requests_enabled": true
+      },
+      "drive": {
+       "paired": 6,
+       "total": 6,
+       "fuel": 6000,
+       "oxidizer": 1112.34,
+       "pairs": [
+        [
+         [
+          -8,
+          57.5
+         ],
+         1000,
+         185.38,
+         "thrust_not_required"
+        ],
+        [
+         [
+          -4,
+          59.5
+         ],
+         1000,
+         185.38,
+         "thrust_not_required"
+        ],
+        [
+         [
+          0,
+          61.5
+         ],
+         1000,
+         185.38,
+         "thrust_not_required"
+        ],
+        [
+         [
+          4,
+          63.5
+         ],
+         1000,
+         185.38,
+         "thrust_not_required"
+        ],
+        [
+         [
+          8,
+          65.5
+         ],
+         1000,
+         185.38,
+         "thrust_not_required"
+        ],
+        [
+         [
+          12,
+          67.5
+         ],
+         1000,
+         185.38,
+         "thrust_not_required"
+        ]
+       ],
+       "tanks": 2,
+       "t": 6548519,
+       "damaged": 0,
+       "ghosts": 0,
+       "truncated": false
+      },
+      "thrusters": 6
+     }
+    ]
+   }
+  },
+  "pad_view": {
+   "t": 6548519,
+   "surface": "gleba",
+   "entities": [
+    {
+     "unit": 576102,
+     "pos": [
+      4404,
+      4404
+     ],
+     "name": "cargo-landing-pad",
+     "type": "cargo-landing-pad",
+     "requests_truncated": false,
+     "request_sections": [
+      {
+       "index": 1,
+       "active": true,
+       "manual": true,
+       "filters": [
+        {
+         "slot": 1,
+         "name": "automation-science-pack",
+         "min": 1000
+        }
+       ]
+      }
+     ],
+     "requests_enabled": true,
+     "items": {},
+     "slots": 80,
+     "empty_slots": 80
+    }
+   ],
+   "entities_total": 1
+  },
+  "source_view": {
+   "t": 6548519,
+   "surface": "nauvis",
+   "entities": [
+    {
+     "unit": 576055,
+     "pos": [
+      3127.5,
+      4409.5
+     ],
+     "name": "rocket-silo",
+     "type": "rocket-silo",
+     "parts": 50,
+     "silo_status": "rocket_ready",
+     "use_transitional_requests": true,
+     "request_platform": 58
+    }
+   ],
+   "entities_total": 1
+  },
+  "leg": 1
+ },
+ {
+  "kind": "dock",
+  "target": {
+   "kind": "freight",
+   "start": "nauvis",
+   "end": "gleba",
+   "per_min": {
+    "automation-science-pack": 50
+   },
+   "period_min": 20,
+   "cruise_km_s": 60,
+   "load_seconds": 240,
+   "unload_seconds": 90
+  },
+  "platform": 58,
+  "state": {
+   "world": {
+    "t": 6573504,
+    "platforms": [
+     {
+      "index": 58,
+      "name": "fbi-cargoRun",
+      "state": "paused",
+      "paused": true,
+      "weight": 516800,
+      "damaged_tiles": 0,
+      "location": "nauvis",
+      "last_location": "nauvis",
+      "speed": 0,
+      "deletion": 0,
+      "surface": "platform-11",
+      "surface_index": 20,
+      "hub": {
+       "health": 5000,
+       "unit": 574431,
+       "pos": [
+        0,
+        0
+       ],
+       "contents": [
+        [
+         "iron-ore",
+         28
+        ],
+        [
+         "ice",
+         47
+        ],
+        [
+         "carbon",
+         36
+        ],
+        [
+         "calcite",
+         4184
+        ],
+        [
+         "metallic-asteroid-chunk",
+         9
+        ],
+        [
+         "carbonic-asteroid-chunk",
+         8
+        ]
+       ],
+       "slots": 139,
+       "empty_slots": 35,
+       "requests_truncated": false,
+       "requests": [
+        {
+         "index": 1,
+         "active": true,
+         "manual": true,
+         "filters": [
+          {
+           "slot": 1,
+           "name": "automation-science-pack",
+           "min": 1000,
+           "min_delivery": 1000,
+           "import_from": "nauvis"
+          }
+         ]
+        }
+       ],
+       "requests_enabled": true
+      },
+      "drive": {
+       "paired": 6,
+       "total": 6,
+       "fuel": 6000,
+       "oxidizer": 5267.97,
+       "pairs": [
+        [
+         [
+          -8,
+          57.5
+         ],
+         1000,
+         877.99,
+         "thrust_not_required"
+        ],
+        [
+         [
+          -4,
+          59.5
+         ],
+         1000,
+         877.99,
+         "thrust_not_required"
+        ],
+        [
+         [
+          0,
+          61.5
+         ],
+         1000,
+         877.99,
+         "thrust_not_required"
+        ],
+        [
+         [
+          4,
+          63.5
+         ],
+         1000,
+         877.99,
+         "thrust_not_required"
+        ],
+        [
+         [
+          8,
+          65.5
+         ],
+         1000,
+         877.99,
+         "thrust_not_required"
+        ],
+        [
+         [
+          12,
+          67.5
+         ],
+         1000,
+         877.99,
+         "thrust_not_required"
+        ]
+       ],
+       "tanks": 2,
+       "t": 6573504,
+       "damaged": 0,
+       "ghosts": 0,
+       "truncated": false
+      },
+      "thrusters": 6
+     }
+    ]
+   }
+  },
+  "pad_view": {
+   "t": 6573504,
+   "surface": "gleba",
+   "entities": [
+    {
+     "unit": 576102,
+     "pos": [
+      4404,
+      4404
+     ],
+     "name": "cargo-landing-pad",
+     "type": "cargo-landing-pad",
+     "requests_truncated": false,
+     "request_sections": [
+      {
+       "index": 1,
+       "active": true,
+       "manual": true,
+       "filters": [
+        {
+         "slot": 1,
+         "name": "automation-science-pack",
+         "min": 1000
+        }
+       ]
+      }
+     ],
+     "requests_enabled": true,
+     "items": {},
+     "slots": 80,
+     "empty_slots": 80
+    }
+   ],
+   "entities_total": 1
+  },
+  "source_view": {
+   "t": 6573504,
+   "surface": "nauvis",
+   "entities": [
+    {
+     "unit": 576055,
+     "pos": [
+      3127.5,
+      4409.5
+     ],
+     "name": "rocket-silo",
+     "type": "rocket-silo",
+     "parts": 0,
+     "silo_status": "rocket_rising",
+     "use_transitional_requests": true
+    }
+   ],
+   "entities_total": 1
+  },
+  "leg": 2,
+  "previous": {
+   "world": {
+    "t": 6548519,
+    "platforms": [
+     {
+      "index": 58,
+      "name": "fbi-cargoRun",
+      "state": "paused",
+      "paused": true,
+      "weight": 516800,
+      "damaged_tiles": 0,
+      "location": "nauvis",
+      "last_location": "nauvis",
+      "speed": 0.9,
+      "deletion": 0,
+      "surface": "platform-11",
+      "surface_index": 20,
+      "hub": {
+       "health": 5000,
+       "unit": 574431,
+       "pos": [
+        0,
+        0
+       ],
+       "contents": [
+        [
+         "ice",
+         48
+        ],
+        [
+         "carbon",
+         34
+        ],
+        [
+         "calcite",
+         2656
+        ],
+        [
+         "metallic-asteroid-chunk",
+         5
+        ],
+        [
+         "carbonic-asteroid-chunk",
+         6
+        ]
+       ],
+       "slots": 139,
+       "empty_slots": 72,
+       "requests_truncated": false,
+       "requests": [
+        {
+         "index": 1,
+         "active": true,
+         "manual": true,
+         "filters": [
+          {
+           "slot": 1,
+           "name": "automation-science-pack",
+           "min": 1000,
+           "min_delivery": 1000,
+           "import_from": "nauvis"
+          }
+         ]
+        }
+       ],
+       "requests_enabled": true
+      },
+      "drive": {
+       "paired": 6,
+       "total": 6,
+       "fuel": 6000,
+       "oxidizer": 1112.34,
+       "pairs": [
+        [
+         [
+          -8,
+          57.5
+         ],
+         1000,
+         185.38,
+         "thrust_not_required"
+        ],
+        [
+         [
+          -4,
+          59.5
+         ],
+         1000,
+         185.38,
+         "thrust_not_required"
+        ],
+        [
+         [
+          0,
+          61.5
+         ],
+         1000,
+         185.38,
+         "thrust_not_required"
+        ],
+        [
+         [
+          4,
+          63.5
+         ],
+         1000,
+         185.38,
+         "thrust_not_required"
+        ],
+        [
+         [
+          8,
+          65.5
+         ],
+         1000,
+         185.38,
+         "thrust_not_required"
+        ],
+        [
+         [
+          12,
+          67.5
+         ],
+         1000,
+         185.38,
+         "thrust_not_required"
+        ]
+       ],
+       "tanks": 2,
+       "t": 6548519,
+       "damaged": 0,
+       "ghosts": 0,
+       "truncated": false
+      },
+      "thrusters": 6
+     }
+    ]
+   }
+  }
+ }
+]

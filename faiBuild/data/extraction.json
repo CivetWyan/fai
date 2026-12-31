@@ -1,0 +1,237 @@
+{
+ "machines": {
+  "big-mining-drill": {
+   "categories": {
+    "basic-solid": true,
+    "hard-solid": true
+   },
+   "drain": 0.5,
+   "fluid_ports": [
+    {
+     "dir": 12,
+     "kind": "none",
+     "offset": [
+      -2,
+      -1
+     ]
+    },
+    {
+     "dir": 4,
+     "kind": "none",
+     "offset": [
+      2,
+      -1
+     ]
+    },
+    {
+     "dir": 8,
+     "kind": "none",
+     "offset": [
+      1,
+      2
+     ]
+    },
+    {
+     "dir": 8,
+     "kind": "none",
+     "offset": [
+      -1,
+      2
+     ]
+    }
+   ],
+   "height": 5,
+   "radius": 6,
+   "speed": 2.5,
+   "width": 5
+  },
+  "electric-mining-drill": {
+   "categories": {
+    "basic-solid": true
+   },
+   "drain": 1,
+   "fluid_ports": [
+    {
+     "dir": 12,
+     "kind": "none",
+     "offset": [
+      -1,
+      0
+     ]
+    },
+    {
+     "dir": 4,
+     "kind": "none",
+     "offset": [
+      1,
+      0
+     ]
+    },
+    {
+     "dir": 8,
+     "kind": "none",
+     "offset": [
+      0,
+      1
+     ]
+    }
+   ],
+   "height": 3,
+   "radius": 2,
+   "speed": 0.5,
+   "width": 3
+  },
+  "offshore-pump": {
+   "fluid_ports": [
+    {
+     "dir": 8,
+     "kind": "output",
+     "offset": [
+      0,
+      0
+     ]
+    }
+   ],
+   "height": 1,
+   "pump_per_s": 1200,
+   "width": 1
+  },
+  "pumpjack": {
+   "categories": {
+    "basic-fluid": true
+   },
+   "drain": 1,
+   "fluid_ports": [
+    {
+     "dir": 0,
+     "kind": "output",
+     "offset": [
+      1,
+      -1
+     ]
+    }
+   ],
+   "height": 3,
+   "radius": 0,
+   "speed": 1,
+   "width": 3
+  }
+ },
+ "resources": {
+  "calcite": {
+   "amount": 1,
+   "category": "basic-solid",
+   "infinite": false,
+   "min": 0,
+   "normal": 1,
+   "product": "calcite",
+   "time": 1
+  },
+  "coal": {
+   "amount": 1,
+   "category": "basic-solid",
+   "infinite": false,
+   "min": 0,
+   "normal": 1,
+   "product": "coal",
+   "time": 1
+  },
+  "copper-ore": {
+   "amount": 1,
+   "category": "basic-solid",
+   "infinite": false,
+   "min": 0,
+   "normal": 1,
+   "product": "copper-ore",
+   "time": 1
+  },
+  "crude-oil": {
+   "amount": 10,
+   "category": "basic-fluid",
+   "depletion": 10,
+   "infinite": true,
+   "min": 60000,
+   "normal": 300000,
+   "product": "crude-oil",
+   "time": 1
+  },
+  "fluorine-vent": {
+   "amount": 1,
+   "category": "basic-fluid",
+   "depletion": 10,
+   "infinite": true,
+   "min": 20000,
+   "normal": 100000,
+   "product": "fluorine",
+   "time": 1
+  },
+  "iron-ore": {
+   "amount": 1,
+   "category": "basic-solid",
+   "infinite": false,
+   "min": 0,
+   "normal": 1,
+   "product": "iron-ore",
+   "time": 1
+  },
+  "lithium-brine": {
+   "amount": 1,
+   "category": "basic-fluid",
+   "infinite": false,
+   "min": 0,
+   "normal": 50000,
+   "product": "lithium-brine",
+   "time": 1
+  },
+  "scrap": {
+   "amount": 1,
+   "category": "basic-solid",
+   "infinite": false,
+   "min": 0,
+   "normal": 1,
+   "product": "scrap",
+   "time": 0.5
+  },
+  "stone": {
+   "amount": 1,
+   "category": "basic-solid",
+   "infinite": false,
+   "min": 0,
+   "normal": 1,
+   "product": "stone",
+   "time": 1
+  },
+  "sulfuric-acid-geyser": {
+   "amount": 10,
+   "category": "basic-fluid",
+   "depletion": 10,
+   "infinite": true,
+   "min": 60000,
+   "normal": 300000,
+   "product": "sulfuric-acid",
+   "time": 1
+  },
+  "tungsten-ore": {
+   "amount": 1,
+   "category": "hard-solid",
+   "infinite": false,
+   "min": 0,
+   "normal": 1,
+   "product": "tungsten-ore",
+   "time": 5
+  },
+  "uranium-ore": {
+   "amount": 1,
+   "category": "basic-solid",
+   "fluid": "sulfuric-acid",
+   "infinite": false,
+   "min": 0,
+   "normal": 1,
+   "per_cycle": 1.0,
+   "product": "uranium-ore",
+   "raw_fluid_amount": 10,
+   "time": 2
+  }
+ },
+ "version": "2.1.26"
+}

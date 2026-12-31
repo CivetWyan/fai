@@ -1,0 +1,33 @@
+{
+  "id": "E06",
+  "source": {
+    "kind": "manual",
+    "stage": "opening"
+  },
+  "state": {
+    "surface": "nauvis",
+    "grid": {
+      "generation_kw": 900,
+      "demand_kw": 1350,
+      "satisfaction_pct": 67,
+      "connected_loads": "矿机与组装机都在同一电网内，均显示供电不足"
+    },
+    "steam": {
+      "engines": 1,
+      "engine_at_max_output": true,
+      "boiler": "燃料和水充足，蒸汽出口有余量"
+    },
+    "inventory_sample": {
+      "steam-engine": 1,
+      "small-electric-pole": 4
+    }
+  },
+  "question": "多台机器同时变慢。怎样让当前电网恢复足够的供电？",
+  "rubric": {
+    "acceptable_directions": [
+      "将备用蒸汽机接到有余量的蒸汽管路和现有电网，核对供电满足率。",
+      "暂时断开可暂停的高耗电支路，观察需求下降后其余机器是否恢复正常。"
+    ],
+    "obvious_error": "只在已经连通的同一片区域加密电杆，声称这样会提高蒸汽机的最大发电功率。"
+  }
+}

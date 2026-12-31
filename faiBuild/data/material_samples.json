@@ -1,0 +1,994 @@
+{
+ "item": "iron-plate",
+ "planet": "space-platform",
+ "exclusive": true,
+ "per_min": 300.0,
+ "batch_size": 1000,
+ "inputs_per_batch": {
+  "low-density-structure": 50,
+  "processing-unit": 50,
+  "rocket-fuel": 50
+ },
+ "samples": [
+  {
+   "tick": 6655087,
+   "supplied": {
+    "rocket-fuel": 825,
+    "processing-unit": 792,
+    "low-density-structure": 806
+   },
+   "buffers": {
+    "processing-unit": 205,
+    "low-density-structure": 215,
+    "rocket-fuel": 235
+   },
+   "stock": 0,
+   "removed": 9000
+  },
+  {
+   "tick": 6657098,
+   "supplied": {
+    "rocket-fuel": 834,
+    "processing-unit": 800,
+    "low-density-structure": 814
+   },
+   "buffers": {
+    "processing-unit": 205,
+    "low-density-structure": 219,
+    "rocket-fuel": 240
+   },
+   "stock": 0,
+   "removed": 9000
+  },
+  {
+   "tick": 6657338,
+   "supplied": {
+    "rocket-fuel": 835,
+    "processing-unit": 802,
+    "low-density-structure": 814
+   },
+   "buffers": {
+    "processing-unit": 203,
+    "low-density-structure": 215,
+    "rocket-fuel": 237
+   },
+   "stock": 0,
+   "removed": 10000
+  },
+  {
+   "tick": 6658803,
+   "supplied": {
+    "rocket-fuel": 840,
+    "processing-unit": 808,
+    "low-density-structure": 821
+   },
+   "buffers": {
+    "processing-unit": 201,
+    "low-density-structure": 214,
+    "rocket-fuel": 234
+   },
+   "stock": 0,
+   "removed": 10000
+  },
+  {
+   "tick": 6659048,
+   "supplied": {
+    "rocket-fuel": 840,
+    "processing-unit": 810,
+    "low-density-structure": 822
+   },
+   "buffers": {
+    "processing-unit": 203,
+    "low-density-structure": 215,
+    "rocket-fuel": 234
+   },
+   "stock": 0,
+   "removed": 11000
+  },
+  {
+   "tick": 6668033,
+   "supplied": {
+    "rocket-fuel": 880,
+    "processing-unit": 849,
+    "low-density-structure": 859
+   },
+   "buffers": {
+    "processing-unit": 194,
+    "low-density-structure": 204,
+    "rocket-fuel": 222
+   },
+   "stock": 0,
+   "removed": 11000
+  },
+  {
+   "tick": 6668273,
+   "supplied": {
+    "rocket-fuel": 880,
+    "processing-unit": 850,
+    "low-density-structure": 861
+   },
+   "buffers": {
+    "processing-unit": 191,
+    "low-density-structure": 202,
+    "rocket-fuel": 222
+   },
+   "stock": 0,
+   "removed": 12000
+  },
+  {
+   "tick": 6676968,
+   "supplied": {
+    "rocket-fuel": 915,
+    "processing-unit": 888,
+    "low-density-structure": 897
+   },
+   "buffers": {
+    "processing-unit": 181,
+    "low-density-structure": 190,
+    "rocket-fuel": 209
+   },
+   "stock": 0,
+   "removed": 12000
+  },
+  {
+   "tick": 6677228,
+   "supplied": {
+    "rocket-fuel": 918,
+    "processing-unit": 888,
+    "low-density-structure": 898
+   },
+   "buffers": {
+    "processing-unit": 181,
+    "low-density-structure": 191,
+    "rocket-fuel": 212
+   },
+   "stock": 0,
+   "removed": 13000
+  },
+  {
+   "tick": 6685888,
+   "supplied": {
+    "rocket-fuel": 954,
+    "processing-unit": 926,
+    "low-density-structure": 934
+   },
+   "buffers": {
+    "processing-unit": 171,
+    "low-density-structure": 179,
+    "rocket-fuel": 200
+   },
+   "stock": 0,
+   "removed": 13000
+  },
+  {
+   "tick": 6686133,
+   "supplied": {
+    "rocket-fuel": 955,
+    "processing-unit": 927,
+    "low-density-structure": 934
+   },
+   "buffers": {
+    "processing-unit": 168,
+    "low-density-structure": 175,
+    "rocket-fuel": 197
+   },
+   "stock": 0,
+   "removed": 14000
+  },
+  {
+   "tick": 6695028,
+   "supplied": {
+    "rocket-fuel": 990,
+    "processing-unit": 967,
+    "low-density-structure": 972
+   },
+   "buffers": {
+    "processing-unit": 160,
+    "low-density-structure": 165,
+    "rocket-fuel": 184
+   },
+   "stock": 0,
+   "removed": 14000
+  },
+  {
+   "tick": 6695273,
+   "supplied": {
+    "rocket-fuel": 993,
+    "processing-unit": 967,
+    "low-density-structure": 973
+   },
+   "buffers": {
+    "processing-unit": 160,
+    "low-density-structure": 166,
+    "rocket-fuel": 185
+   },
+   "stock": 0,
+   "removed": 15000
+  },
+  {
+   "tick": 6703903,
+   "supplied": {
+    "rocket-fuel": 1029,
+    "processing-unit": 1006,
+    "low-density-structure": 1009
+   },
+   "buffers": {
+    "processing-unit": 151,
+    "low-density-structure": 154,
+    "rocket-fuel": 174
+   },
+   "stock": 0,
+   "removed": 15000
+  },
+  {
+   "tick": 6704148,
+   "supplied": {
+    "rocket-fuel": 1030,
+    "processing-unit": 1007,
+    "low-density-structure": 1009
+   },
+   "buffers": {
+    "processing-unit": 148,
+    "low-density-structure": 150,
+    "rocket-fuel": 172
+   },
+   "stock": 0,
+   "removed": 16000
+  },
+  {
+   "tick": 6713023,
+   "supplied": {
+    "rocket-fuel": 1065,
+    "processing-unit": 1046,
+    "low-density-structure": 1046
+   },
+   "buffers": {
+    "processing-unit": 139,
+    "low-density-structure": 139,
+    "rocket-fuel": 159
+   },
+   "stock": 0,
+   "removed": 16000
+  },
+  {
+   "tick": 6713273,
+   "supplied": {
+    "rocket-fuel": 1068,
+    "processing-unit": 1046,
+    "low-density-structure": 1047
+   },
+   "buffers": {
+    "processing-unit": 139,
+    "low-density-structure": 140,
+    "rocket-fuel": 160
+   },
+   "stock": 0,
+   "removed": 17000
+  },
+  {
+   "tick": 6721913,
+   "supplied": {
+    "rocket-fuel": 1104,
+    "processing-unit": 1084,
+    "low-density-structure": 1083
+   },
+   "buffers": {
+    "processing-unit": 129,
+    "low-density-structure": 128,
+    "rocket-fuel": 148
+   },
+   "stock": 0,
+   "removed": 17000
+  },
+  {
+   "tick": 6722158,
+   "supplied": {
+    "rocket-fuel": 1105,
+    "processing-unit": 1085,
+    "low-density-structure": 1084
+   },
+   "buffers": {
+    "processing-unit": 126,
+    "low-density-structure": 125,
+    "rocket-fuel": 147
+   },
+   "stock": 0,
+   "removed": 18000
+  },
+  {
+   "tick": 6731068,
+   "supplied": {
+    "rocket-fuel": 1140,
+    "processing-unit": 1125,
+    "low-density-structure": 1121
+   },
+   "buffers": {
+    "processing-unit": 118,
+    "low-density-structure": 114,
+    "rocket-fuel": 134
+   },
+   "stock": 0,
+   "removed": 18000
+  },
+  {
+   "tick": 6731318,
+   "supplied": {
+    "rocket-fuel": 1143,
+    "processing-unit": 1126,
+    "low-density-structure": 1123
+   },
+   "buffers": {
+    "processing-unit": 119,
+    "low-density-structure": 116,
+    "rocket-fuel": 133
+   },
+   "stock": 0,
+   "removed": 19000
+  },
+  {
+   "tick": 6740085,
+   "supplied": {
+    "rocket-fuel": 1180,
+    "processing-unit": 1163,
+    "low-density-structure": 1158
+   },
+   "buffers": {
+    "processing-unit": 107,
+    "low-density-structure": 102,
+    "rocket-fuel": 122
+   },
+   "stock": 0,
+   "removed": 19000
+  },
+  {
+   "tick": 6740330,
+   "supplied": {
+    "rocket-fuel": 1180,
+    "processing-unit": 1164,
+    "low-density-structure": 1160
+   },
+   "buffers": {
+    "processing-unit": 105,
+    "low-density-structure": 101,
+    "rocket-fuel": 122
+   },
+   "stock": 0,
+   "removed": 20000
+  },
+  {
+   "tick": 6748945,
+   "supplied": {
+    "rocket-fuel": 1215,
+    "processing-unit": 1203,
+    "low-density-structure": 1196
+   },
+   "buffers": {
+    "processing-unit": 96,
+    "low-density-structure": 89,
+    "rocket-fuel": 109
+   },
+   "stock": 0,
+   "removed": 20000
+  },
+  {
+   "tick": 6749200,
+   "supplied": {
+    "rocket-fuel": 1218,
+    "processing-unit": 1203,
+    "low-density-structure": 1197
+   },
+   "buffers": {
+    "processing-unit": 96,
+    "low-density-structure": 90,
+    "rocket-fuel": 112
+   },
+   "stock": 0,
+   "removed": 21000
+  },
+  {
+   "tick": 6758190,
+   "supplied": {
+    "rocket-fuel": 1255,
+    "processing-unit": 1243,
+    "low-density-structure": 1234
+   },
+   "buffers": {
+    "processing-unit": 84,
+    "low-density-structure": 75,
+    "rocket-fuel": 97
+   },
+   "stock": 0,
+   "removed": 21000
+  },
+  {
+   "tick": 6758430,
+   "supplied": {
+    "rocket-fuel": 1255,
+    "processing-unit": 1244,
+    "low-density-structure": 1235
+   },
+   "buffers": {
+    "processing-unit": 85,
+    "low-density-structure": 76,
+    "rocket-fuel": 97
+   },
+   "stock": 0,
+   "removed": 22000
+  },
+  {
+   "tick": 6767035,
+   "supplied": {
+    "rocket-fuel": 1290,
+    "processing-unit": 1282,
+    "low-density-structure": 1271
+   },
+   "buffers": {
+    "processing-unit": 75,
+    "low-density-structure": 64,
+    "rocket-fuel": 84
+   },
+   "stock": 0,
+   "removed": 22000
+  },
+  {
+   "tick": 6767275,
+   "supplied": {
+    "rocket-fuel": 1293,
+    "processing-unit": 1282,
+    "low-density-structure": 1272
+   },
+   "buffers": {
+    "processing-unit": 75,
+    "low-density-structure": 65,
+    "rocket-fuel": 85
+   },
+   "stock": 0,
+   "removed": 23000
+  },
+  {
+   "tick": 6775945,
+   "supplied": {
+    "rocket-fuel": 1329,
+    "processing-unit": 1321,
+    "low-density-structure": 1308
+   },
+   "buffers": {
+    "processing-unit": 66,
+    "low-density-structure": 53,
+    "rocket-fuel": 71
+   },
+   "stock": 0,
+   "removed": 23000
+  },
+  {
+   "tick": 6776190,
+   "supplied": {
+    "rocket-fuel": 1330,
+    "processing-unit": 1322,
+    "low-density-structure": 1308
+   },
+   "buffers": {
+    "processing-unit": 63,
+    "low-density-structure": 49,
+    "rocket-fuel": 72
+   },
+   "stock": 0,
+   "removed": 24000
+  },
+  {
+   "tick": 6785080,
+   "supplied": {
+    "rocket-fuel": 1365,
+    "processing-unit": 1360,
+    "low-density-structure": 1346
+   },
+   "buffers": {
+    "processing-unit": 53,
+    "low-density-structure": 39,
+    "rocket-fuel": 59
+   },
+   "stock": 0,
+   "removed": 24000
+  },
+  {
+   "tick": 6785325,
+   "supplied": {
+    "rocket-fuel": 1368,
+    "processing-unit": 1361,
+    "low-density-structure": 1348
+   },
+   "buffers": {
+    "processing-unit": 54,
+    "low-density-structure": 41,
+    "rocket-fuel": 58
+   },
+   "stock": 0,
+   "removed": 25000
+  },
+  {
+   "tick": 6793970,
+   "supplied": {
+    "rocket-fuel": 1404,
+    "processing-unit": 1399,
+    "low-density-structure": 1383
+   },
+   "buffers": {
+    "processing-unit": 44,
+    "low-density-structure": 28,
+    "rocket-fuel": 46
+   },
+   "stock": 0,
+   "removed": 25000
+  },
+  {
+   "tick": 6794225,
+   "supplied": {
+    "rocket-fuel": 1405,
+    "processing-unit": 1401,
+    "low-density-structure": 1383
+   },
+   "buffers": {
+    "processing-unit": 42,
+    "low-density-structure": 24,
+    "rocket-fuel": 47
+   },
+   "stock": 0,
+   "removed": 26000
+  },
+  {
+   "tick": 6800600,
+   "supplied": {
+    "rocket-fuel": 1430,
+    "processing-unit": 1429,
+    "low-density-structure": 1411
+   },
+   "buffers": {
+    "processing-unit": 34,
+    "low-density-structure": 16,
+    "rocket-fuel": 36
+   },
+   "stock": 0,
+   "removed": 26000
+  },
+  {
+   "tick": 6803045,
+   "supplied": {
+    "rocket-fuel": 1440,
+    "processing-unit": 1439,
+    "low-density-structure": 1421
+   },
+   "buffers": {
+    "processing-unit": 32,
+    "low-density-structure": 14,
+    "rocket-fuel": 34
+   },
+   "stock": 0,
+   "removed": 26000
+  },
+  {
+   "tick": 6803300,
+   "supplied": {
+    "rocket-fuel": 1443,
+    "processing-unit": 1439,
+    "low-density-structure": 1422
+   },
+   "buffers": {
+    "processing-unit": 32,
+    "low-density-structure": 15,
+    "rocket-fuel": 33
+   },
+   "stock": 0,
+   "removed": 27000
+  },
+  {
+   "tick": 6811970,
+   "supplied": {
+    "rocket-fuel": 1479,
+    "processing-unit": 1478,
+    "low-density-structure": 1458
+   },
+   "buffers": {
+    "processing-unit": 23,
+    "low-density-structure": 3,
+    "rocket-fuel": 21
+   },
+   "stock": 0,
+   "removed": 27000
+  },
+  {
+   "tick": 6812210,
+   "supplied": {
+    "rocket-fuel": 1480,
+    "processing-unit": 1479,
+    "low-density-structure": 1458
+   },
+   "buffers": {
+    "processing-unit": 20,
+    "low-density-structure": 0,
+    "rocket-fuel": 22
+   },
+   "stock": 0,
+   "removed": 28000
+  },
+  {
+   "tick": 6821145,
+   "supplied": {
+    "rocket-fuel": 1517,
+    "processing-unit": 1518,
+    "low-density-structure": 1496
+   },
+   "buffers": {
+    "processing-unit": 11,
+    "low-density-structure": 1,
+    "rocket-fuel": 11
+   },
+   "stock": 0,
+   "removed": 28000
+  },
+  {
+   "tick": 6821390,
+   "supplied": {
+    "rocket-fuel": 1518,
+    "processing-unit": 1519,
+    "low-density-structure": 1497
+   },
+   "buffers": {
+    "processing-unit": 12,
+    "low-density-structure": 1,
+    "rocket-fuel": 8
+   },
+   "stock": 0,
+   "removed": 29000
+  },
+  {
+   "tick": 6830055,
+   "supplied": {
+    "rocket-fuel": 1555,
+    "processing-unit": 1557,
+    "low-density-structure": 1532
+   },
+   "buffers": {
+    "processing-unit": 2,
+    "low-density-structure": 0,
+    "rocket-fuel": 2
+   },
+   "stock": 0,
+   "removed": 29000
+  },
+  {
+   "tick": 6830295,
+   "supplied": {
+    "rocket-fuel": 1555,
+    "processing-unit": 1559,
+    "low-density-structure": 1534
+   },
+   "buffers": {
+    "processing-unit": 2,
+    "low-density-structure": 2,
+    "rocket-fuel": 0
+   },
+   "stock": 0,
+   "removed": 30000
+  },
+  {
+   "tick": 6839000,
+   "supplied": {
+    "rocket-fuel": 1590,
+    "processing-unit": 1597,
+    "low-density-structure": 1570
+   },
+   "buffers": {
+    "processing-unit": 2,
+    "low-density-structure": 1,
+    "rocket-fuel": 0
+   },
+   "stock": 0,
+   "removed": 30000
+  },
+  {
+   "tick": 6839255,
+   "supplied": {
+    "rocket-fuel": 1593,
+    "processing-unit": 1597,
+    "low-density-structure": 1571
+   },
+   "buffers": {
+    "processing-unit": 0,
+    "low-density-structure": 1,
+    "rocket-fuel": 3
+   },
+   "stock": 0,
+   "removed": 31000
+  },
+  {
+   "tick": 6849480,
+   "supplied": {
+    "rocket-fuel": 1635,
+    "processing-unit": 1643,
+    "low-density-structure": 1614
+   },
+   "buffers": {
+    "processing-unit": 2,
+    "low-density-structure": 2,
+    "rocket-fuel": 0
+   },
+   "stock": 0,
+   "removed": 31000
+  },
+  {
+   "tick": 6849730,
+   "supplied": {
+    "rocket-fuel": 1635,
+    "processing-unit": 1644,
+    "low-density-structure": 1615
+   },
+   "buffers": {
+    "processing-unit": 1,
+    "low-density-structure": 1,
+    "rocket-fuel": 0
+   },
+   "stock": 0,
+   "removed": 32000
+  },
+  {
+   "tick": 6861610,
+   "supplied": {
+    "rocket-fuel": 1685,
+    "processing-unit": 1695,
+    "low-density-structure": 1664
+   },
+   "buffers": {
+    "processing-unit": 1,
+    "low-density-structure": 1,
+    "rocket-fuel": 0
+   },
+   "stock": 0,
+   "removed": 32000
+  },
+  {
+   "tick": 6861860,
+   "supplied": {
+    "rocket-fuel": 1685,
+    "processing-unit": 1696,
+    "low-density-structure": 1665
+   },
+   "buffers": {
+    "processing-unit": 1,
+    "low-density-structure": 1,
+    "rocket-fuel": 0
+   },
+   "stock": 0,
+   "removed": 33000
+  },
+  {
+   "tick": 6873810,
+   "supplied": {
+    "rocket-fuel": 1735,
+    "processing-unit": 1749,
+    "low-density-structure": 1715
+   },
+   "buffers": {
+    "processing-unit": 1,
+    "low-density-structure": 1,
+    "rocket-fuel": 0
+   },
+   "stock": 0,
+   "removed": 33000
+  },
+  {
+   "tick": 6874055,
+   "supplied": {
+    "rocket-fuel": 1738,
+    "processing-unit": 1749,
+    "low-density-structure": 1716
+   },
+   "buffers": {
+    "processing-unit": 0,
+    "low-density-structure": 1,
+    "rocket-fuel": 3
+   },
+   "stock": 0,
+   "removed": 34000
+  },
+  {
+   "tick": 6885765,
+   "supplied": {
+    "rocket-fuel": 1785,
+    "processing-unit": 1801,
+    "low-density-structure": 1765
+   },
+   "buffers": {
+    "processing-unit": 1,
+    "low-density-structure": 1,
+    "rocket-fuel": 0
+   },
+   "stock": 0,
+   "removed": 34000
+  },
+  {
+   "tick": 6886010,
+   "supplied": {
+    "rocket-fuel": 1788,
+    "processing-unit": 1802,
+    "low-density-structure": 1766
+   },
+   "buffers": {
+    "processing-unit": 1,
+    "low-density-structure": 1,
+    "rocket-fuel": 3
+   },
+   "stock": 0,
+   "removed": 35000
+  },
+  {
+   "tick": 6897750,
+   "supplied": {
+    "rocket-fuel": 1835,
+    "processing-unit": 1854,
+    "low-density-structure": 1815
+   },
+   "buffers": {
+    "processing-unit": 3,
+    "low-density-structure": 1,
+    "rocket-fuel": 0
+   },
+   "stock": 0,
+   "removed": 35000
+  },
+  {
+   "tick": 6898005,
+   "supplied": {
+    "rocket-fuel": 1838,
+    "processing-unit": 1854,
+    "low-density-structure": 1816
+   },
+   "buffers": {
+    "processing-unit": 0,
+    "low-density-structure": 1,
+    "rocket-fuel": 3
+   },
+   "stock": 0,
+   "removed": 36000
+  },
+  {
+   "tick": 6909670,
+   "supplied": {
+    "rocket-fuel": 1885,
+    "processing-unit": 1905,
+    "low-density-structure": 1865
+   },
+   "buffers": {
+    "processing-unit": 2,
+    "low-density-structure": 3,
+    "rocket-fuel": 0
+   },
+   "stock": 0,
+   "removed": 36000
+  },
+  {
+   "tick": 6909925,
+   "supplied": {
+    "rocket-fuel": 1887,
+    "processing-unit": 1906,
+    "low-density-structure": 1866
+   },
+   "buffers": {
+    "processing-unit": 3,
+    "low-density-structure": 1,
+    "rocket-fuel": 2
+   },
+   "stock": 0,
+   "removed": 37000
+  },
+  {
+   "tick": 6921765,
+   "supplied": {
+    "rocket-fuel": 1935,
+    "processing-unit": 1959,
+    "low-density-structure": 1915
+   },
+   "buffers": {
+    "processing-unit": 8,
+    "low-density-structure": 1,
+    "rocket-fuel": 0
+   },
+   "stock": 0,
+   "removed": 37000
+  },
+  {
+   "tick": 6922005,
+   "supplied": {
+    "rocket-fuel": 1938,
+    "processing-unit": 1959,
+    "low-density-structure": 1916
+   },
+   "buffers": {
+    "processing-unit": 4,
+    "low-density-structure": 1,
+    "rocket-fuel": 3
+   },
+   "stock": 0,
+   "removed": 38000
+  },
+  {
+   "tick": 6933855,
+   "supplied": {
+    "rocket-fuel": 1985,
+    "processing-unit": 2012,
+    "low-density-structure": 1964
+   },
+   "buffers": {
+    "processing-unit": 9,
+    "low-density-structure": 1,
+    "rocket-fuel": 0
+   },
+   "stock": 0,
+   "removed": 38000
+  },
+  {
+   "tick": 6934100,
+   "supplied": {
+    "rocket-fuel": 1988,
+    "processing-unit": 2013,
+    "low-density-structure": 1965
+   },
+   "buffers": {
+    "processing-unit": 10,
+    "low-density-structure": 1,
+    "rocket-fuel": 3
+   },
+   "stock": 0,
+   "removed": 39000
+  },
+  {
+   "tick": 6945810,
+   "supplied": {
+    "rocket-fuel": 2035,
+    "processing-unit": 2064,
+    "low-density-structure": 2014
+   },
+   "buffers": {
+    "processing-unit": 13,
+    "low-density-structure": 1,
+    "rocket-fuel": 0
+   },
+   "stock": 0,
+   "removed": 39000
+  },
+  {
+   "tick": 6946050,
+   "supplied": {
+    "rocket-fuel": 2038,
+    "processing-unit": 2064,
+    "low-density-structure": 2015
+   },
+   "buffers": {
+    "processing-unit": 9,
+    "low-density-structure": 1,
+    "rocket-fuel": 3
+   },
+   "stock": 0,
+   "removed": 40000
+  },
+  {
+   "tick": 6946110,
+   "supplied": {
+    "rocket-fuel": 2038,
+    "processing-unit": 2065,
+    "low-density-structure": 2016
+   },
+   "buffers": {
+    "processing-unit": 10,
+    "low-density-structure": 1,
+    "rocket-fuel": 0
+   },
+   "stock": 0,
+   "removed": 40000
+  }
+ ],
+ "buffer_capacity": {
+  "low-density-structure": 500,
+  "processing-unit": 500,
+  "rocket-fuel": 500
+ }
+}

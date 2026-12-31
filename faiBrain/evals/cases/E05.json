@@ -1,0 +1,36 @@
+{
+  "id": "E05",
+  "source": {
+    "kind": "manual",
+    "stage": "opening"
+  },
+  "state": {
+    "surface": "nauvis",
+    "grid": {
+      "available_capacity_kw": 900,
+      "demand_kw": 320,
+      "other_machines": "正常运行"
+    },
+    "drill": {
+      "type": "electric-mining-drill",
+      "resource": "铁矿",
+      "status": "未接入电网",
+      "inside_pole_coverage": false
+    },
+    "visible": {
+      "nearby_ore": "同一矿片有可用矿格位于已有电杆的供电范围内",
+      "output": "出料方向空闲"
+    },
+    "inventory_sample": {
+      "small-electric-pole": 3
+    }
+  },
+  "question": "新采矿机没有开动。你会改动哪里，怎样确认它开始采矿？",
+  "rubric": {
+    "acceptable_directions": [
+      "从带电电杆向矿机延伸电网，确认电线相连且供电范围覆盖矿机，再检查采矿进度。",
+      "把矿机移到已有供电范围内的可用矿格，确保出料通畅并观察矿石输出。"
+    ],
+    "obvious_error": "只在发电站再加一台蒸汽机，不改变任何电线或设备位置，就认定断网矿机已经通电。"
+  }
+}

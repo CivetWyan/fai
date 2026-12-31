@@ -1,0 +1,10 @@
+{
+  "task": "准备 300 个齿轮",
+  "checks": [
+    {
+      "kind": "has_item",
+      "name": "iron-gear-wheel",
+      "count": 300
+    }
+  ]
+}

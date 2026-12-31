@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>faiThink · 总线施工预览</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#10191e;color:#e5edef;font:14px/1.55 "Microsoft YaHei UI","PingFang SC",sans-serif}
+header,nav,.row,.legend,footer{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header{padding:18px 24px 12px;justify-content:space-between}h1{font-size:21px;letter-spacing:1px;margin:0;font-weight:600}
+small,.minor{color:#99b3bc;font-size:12px}strong{font-weight:600}.mark{font:bold 16px Consolas,monospace;color:#8be3d5;letter-spacing:1px}
+nav{padding:0 24px 12px;border-bottom:1px solid #33434c;gap:6px}
+button{font:inherit;font-size:13px;padding:6px 13px;border:1px solid #3a4b54;background:#1b272f;color:inherit;border-radius:5px;cursor:pointer}
+button:hover{background:#314752}button[aria-pressed=true]{background:#a4e8da;color:#142426;border-color:#a4e8da}
+#main{display:grid;grid-template-columns:minmax(0,1fr) 264px}
+#field{position:relative;height:calc(100vh - 151px);min-height:540px;overflow:hidden}
+canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}
+aside{border-left:1px solid #32424b;padding:17px 18px;background:#152127}
+h2{font-size:15px;margin:0 0 10px;font-weight:600}
+section{padding-bottom:16px;margin-bottom:16px;border-bottom:1px solid #32424b}
+section:last-child{margin:0;padding:0;border:0}
+.row{justify-content:space-between;gap:6px;margin:6px 0;font-size:13px}.row b{font:600 14px Consolas,monospace}
+.legend{gap:8px;flex-wrap:nowrap;font-size:13px}.line{display:inline-block;width:18px;height:4px;border-radius:2px}
+#inspect{color:#b1c7d0;min-height:42px;font-size:13px;overflow-wrap:anywhere}
+#zoom{position:absolute;bottom:15px;right:16px;display:flex;gap:5px;align-items:center}#zoom button{width:34px;font-size:18px;padding:3px}
+footer{font-size:12px;color:#aac0c9;padding:10px 24px;border-top:1px solid #32424b;justify-content:space-between}
+.badge{font-size:12px;color:#f4cb85;background:#302a22;border:1px solid #5a4832;border-radius:5px;padding:4px 10px}
+@media(max-width:850px){#main{display:block}header,nav,footer{padding-left:14px;padding-right:14px}aside{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px;border-top:1px solid #32424b}#field{min-height:370px;height:65vh}section{border:0;margin:0;padding:0}h1{font-size:18px}button{padding:6px 9px}}
+</style>
+<header><div class="row" style="justify-content:start;gap:15px"><span class="mark">faiThink</span><h1>矿区、冶炼与科研总线</h1></div><span class="badge">施工前预览 · 产量待实测</span></header>
+<nav aria-label="定位区域">
+<button data-focus="all" aria-pressed="true">全厂</button><button data-focus="raw">矿石总线</button>
+<button data-focus="smelt">分区冶炼</button><button data-focus="bus">板材总线</button>
+<button data-focus="red">红瓶</button><button data-focus="green">绿瓶</button>
+<button data-focus="labs">实验室</button><button data-focus="power">燃煤发电</button>
+<span style="flex:1"></span><button id="labels" aria-pressed="true">区名</button><button id="grid" aria-pressed="false">电网</button>
+</nav>
+<div id="main"><div id="field"><canvas aria-label="实际布置坐标图，传送带按物料区分，箭头表示方向"></canvas>
+<div id="zoom"><small id="scale"></small><button aria-label="缩小" id="minus">−</button><button aria-label="放大" id="plus">+</button></div></div>
+<aside>
+<section><h2>原料与冶炼</h2><div id="raw"></div></section>
+<section><h2>板材与科研</h2><div id="products"></div></section>
+<section><h2>连接检查</h2><div id="checks"></div><small>虚线为地下带跨接，点线为可扩建空间。箭头指向物料去向。</small></section>
+<section><h2>设备详情</h2><div id="inspect" aria-live="polite">拖动平移，滚轮缩放。点选设备查看配方、流向和坐标。</div></section>
+</aside></div>
+<footer><span id="origin"></span><span>faiBuild · extraction / bus_attach / district_links</span></footer>
+<script type="application/json" id="plan"><!--BUS_DATA--></script>
+<script>
+const D=JSON.parse(document.getElementById('plan').textContent),E=D.entities;
+const $=q=>document.querySelector(q),cv=$('canvas'),g=cv.getContext('2d'),red="automation-science-pack",green="logistic-science-pack";
+const colors={"iron-ore":"#a1b5ca","copper-ore":"#cd8654",coal:"#c4b48a",stone:"#bda37c","copper-plate":"#ff9854","iron-plate":"#79c5ff",[red]:"#ff6473",[green]:"#6ae5a0",packs:"#d5a4ff","electronic-circuit":"#a8d752","iron-gear-wheel":"#adb3ff","copper-cable":"#ffc28a",inserter:"#f1c95d","transport-belt":"#ffe37c"};
+const n={"iron-ore":"铁矿石","copper-ore":"铜矿石",coal:"煤","copper-plate":"铜板","iron-plate":"铁板",[red]:"红瓶",[green]:"绿瓶",packs:"红绿瓶","electronic-circuit":"绿电路","iron-gear-wheel":"齿轮","copper-cable":"铜线",inserter:"机械臂","transport-belt":"传送带","electric-mining-drill":"电力采矿机","stone-furnace":"石炉","small-electric-pole":"小型电线杆","assembling-machine-1":"组装机 1","fast-inserter":"快速机械臂","long-handed-inserter":"加长机械臂","burner-inserter":"热能机械臂",lab:"研究中心","steam-engine":"蒸汽机",boiler:"锅炉",pipe:"水管","offshore-pump":"海上泵",splitter:"分流器","underground-belt":"地下传送带"};
+const label=k=>n[k]||k,ink=k=>colors[k]||"#93a6aa",count=(type,sub)=>E.filter(e=>e[0]===type&&(!sub||e[9]===sub)).length;
+function row(where,item,name,value){
+ const a=document.createElement('div');a.className='row';const b=document.createElement('div');b.className='legend';
+ if(item){let m=document.createElement('i');m.className='line';m.style.background=ink(item);b.append(m)}
+ b.append(name);const v=document.createElement('b');v.textContent=value;a.append(b,v);$(where).append(a)
+}
+for(const [k,s] of [["iron-ore","铁矿"],["copper-ore","铜矿"],["coal","煤矿"]])row("#raw",k,s,count("electric-mining-drill",k)+" 台电钻");
+row("#raw",null,"锅炉 / 蒸汽机",count('boiler')+" / "+count("steam-engine"));
+for(const k of ["iron-plate","copper-plate"])row("#products",k,label(k),count("stone-furnace",k)+" 座炉");
+for(const k of [red,green])row("#products",k,label(k),E.filter(e=>e[7]===k).length+" 台组装机");
+row("#products","packs","自动供瓶",count("lab")+" 座实验室");
+row("#checks",null,"跨区带路",D.edges.length+" 条");row("#checks",null,"分流器 / 地下带",count('splitter')+" 个 / "+D.underground.length+" 对");
+row("#checks",null,"主线箱子",E.filter(e=>e[0].endsWith("-chest")).length+" 个");
+row("#checks",null,"主干预留",D.extension+" 格");
+$('#origin').textContent="新地星 · 地形快照 t"+D.tick+(D.forecast.length?" · 按解锁物流与电采后的科技规划":" · 按现场科技规划");
+let W,H,S=1,X=0,Y=0,focus="all",names=true,power=false,sel=-1;
+const all=E.map((e,i)=>i),isBelt=e=>['transport-belt','underground-belt','splitter'].includes(e[0]);
+const groups={all,raw:all.filter(i=>E[i][9]==="trunk"&&E[i][8]==="smelting"||E[i][8].startsWith("mine-")&&E[i][9]!=="iron-ore"),
+ smelt:all.filter(i=>E[i][8]==="smelting"),bus:all.filter(i=>E[i][8]==="production"&&(E[i][9]==="trunk"||E[i][0]==="splitter")),
+ red:all.filter(i=>E[i][9]===red),green:all.filter(i=>E[i][9]===green),labs:all.filter(i=>E[i][8]==="laboratory"),power:all.filter(i=>E[i][8]==="power")};
+function bounds(indices){
+ let x=1e8,y=x,a=-x,b=-x;
+ for(let i of indices){const [,u,v,w,h]=E[i];x=Math.min(x,u-w/2);a=Math.max(a,u+w/2);y=Math.min(y,v-h/2);b=Math.max(b,v+h/2)}
+ return {x,y,a,b,cx:(a+x)/2,cy:(b+y)/2}
+}
+const coords=(x,y)=>[(x-X)*S+W/2,(y-Y)*S+H/2];
+function fit(key){focus=key;let z=bounds(groups[key]);X=z.cx;Y=z.cy;const pad=key==="all"?5:4;
+ S=Math.max(1,Math.min((W-40)/(z.a-z.x+pad*2),(H-46)/(z.b-z.y+pad*2),35));
+ document.querySelectorAll("[data-focus]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.focus===key)));draw()}
+function box(x,y,w,h,c){g.fillStyle=c;g.fillRect(x,y,w,h)}
+function line(x,y,u,v,c,w){g.beginPath();g.moveTo(x,y);g.lineTo(u,v);g.lineWidth=w;g.strokeStyle=c;g.stroke()}
+function dot(x,y,r,c){g.beginPath();g.arc(x,y,r,0,Math.PI*2);g.fillStyle=c;g.fill()}
+function arrow(x,y,d,s,c){g.save();g.translate(x,y);g.rotate(Math.PI*d/2);g.beginPath();g.moveTo(-s*.7,s*.45);g.lineTo(0,-s*.45);g.lineTo(s*.7,s*.45);g.strokeStyle=c;g.lineWidth=Math.max(.9,s*.28);g.stroke();g.restore()}
+function mat(e){if(e[10].length===2&&e[10].includes(red))return "packs";return e[10][0]||e[7]||e[9]}
+function drawPart(i){
+ const e=E[i],[k,x,y,m,h,d,t,recipe,block,section]=e,[a,b]=coords(x,y),c=ink(mat(e));
+ if(a<-S*3||a>W+S*3||b<-S*3||b>H+S*3)return;
+ const w=m*S,l=h*S,x0=a-w/2,y0=b-l/2,el="#13222c";
+ if(isBelt(e)){
+  const horiz=d%2,thin=k==="transport-belt"?Math.max(.45,Math.min(S*.13,2)):0;
+  box(x0+(horiz?0:thin),y0+(horiz?thin:0),w-(horiz?0:thin*2),l-(horiz?thin*2:0),c);
+  if(e[10].length===2)box(x0,y0,horiz?w:w/2,horiz?l/2:l,ink(e[10][1]));
+  if(k==="splitter"){box(x0+.2,y0+.2,w-.4,l-.4,"#f2cf65");box(x0+.9,y0+.9,w-1.8,l-1.8,el);
+   for(let s of [-.5,.5])arrow(a+s*S*(1-horiz),b+s*S*horiz,d,S*.42,"#ffde82")}
+  else if(k==="underground-belt"){box(x0+.8,y0+.8,w-1.6,l-1.6,el);arrow(a,b,d,.53*S,c)}
+  else if(S>8||(S>4&&(Math.floor(horiz?x:y)%4===0)))arrow(a,b,d,Math.max(2,S*.38),el);
+ }else if(k.endsWith("inserter")){
+  dot(a,b,.36*S,"#ebba51");let u=Math.sin(d*Math.PI/2)*S*.47,v=-Math.cos(d*Math.PI/2)*S*.47;
+  line(a-u,b-v,a+u,b+v,el,Math.max(.8,S*.13));if(S>9)arrow(a,b,(d+2)%4,.37*S,el)
+ }else if(k==="small-electric-pole"){
+  dot(a,b,Math.max(.75,S*.18),power?"#efd47d":"#81939a")
+ }else if(k==="lab"){
+  dot(a,b,1.36*S,"#77689e");dot(a,b,1.04*S,"#282c45");dot(a-.16*S,b-.12*S,.74*S,"#baa6ea");dot(a-.38*S,b-.35*S,.22*S,"#eee6ff")
+ }else if(k==="pipe"){dot(a,b,S*.45,"#5aaebd")}
+ else{
+  const color=k.includes("steam")||k==="boiler"||k==="offshore-pump"?"#81becb":c;
+  box(x0+.5,y0+.5,w-1,l-1,color);box(x0+1.4,y0+1.4,w-2.8,l-2.8,"#26353d");
+  if(k==="electric-mining-drill"){line(a-.8*S,b-.8*S,a+.8*S,b+.8*S,color,S*.25);line(a-.8*S,b+.8*S,a+.8*S,b-.8*S,color,S*.25);dot(a,b,S*.49,color);arrow(a,b,d,S*.57,el)}
+  else if(k==="stone-furnace"){box(a-S*.54,b-S*.42,S*1.08,S*.84,"#dc7947");dot(a,b-.21*S,S*.31,"#ffc35b")}
+  else if(recipe){dot(a,b,S*.84,color);dot(a,b,S*.35,"#16242d");for(let j=0;j<4;j++)box(a+S*Math.cos(j*1.57)-S*.12,b+S*Math.sin(j*1.57)-S*.12,S*.24,S*.24,color)}
+  else {dot(a,b,S*.8,color);dot(a,b,S*.56,"#35515c")}
+ }
+ if(i===sel){g.strokeStyle="#fff3b2";g.lineWidth=2;g.strokeRect(x0-1,y0-1,w+2,l+2)}
+}
+function drawLabels(){
+ const occupied=[];g.font="500 13px Microsoft YaHei UI,sans-serif";
+ function mark(text,indices,col,offset){
+  if(!indices.length)return;const z=bounds(indices),[x,y]=coords(z.cx,z.cy);
+  if(x<0||x>W||y<0||y>H)return;
+  const width=g.measureText(text).width+18,height=23,px=Math.max(4,Math.min(W-width-4,x-width/2));
+  for(const py of [coords(z.cx,z.y)[1]-28,coords(z.cx,z.b)[1]+5,y-11,y-42,y+20]){
+   if(py<4||py+height>H-4||occupied.some(([u,v,w,h])=>px<u+w+3&&u<px+width+3&&py<v+h+3&&v<py+height+3))continue;
+   occupied.push([px,py,width,height]);box(px,py,width,height,"#0b1419ee");box(px,py,3,height,col);
+   g.fillStyle="#edf5f8";g.textBaseline='middle';g.fillText(text,px+10,py+height/2);break
+  }
+ }
+ for(const [k,name] of [["iron-plate","铁板冶炼"],["copper-plate","铜板冶炼"],[red,"红瓶组装"],[green,"绿瓶组装"]])
+  mark(name,all.filter(i=>E[i][7]===k||E[i][9]===k&&E[i][0]==="stone-furnace"),ink(k));
+ for(const [k,name] of [["iron-ore","铁矿区"],["copper-ore","铜矿区"],["coal","煤矿区"]])
+  mark(name,all.filter(i=>E[i][8]==="mine-"+k),ink(k));
+ mark("科研区",groups.labs,"#d6adf2");mark("蒸汽电站",groups.power,"#92cddb");
+ mark("铁铜板总线",all.filter(i=>E[i][9]==="trunk"&&E[i][8]==="production"),"#85dccc");
+ mark("矿石与煤",all.filter(i=>E[i][9]==="trunk"&&E[i][8]==="smelting"),"#c7b38b");
+ if(S>9)for(const k of ["electronic-circuit","iron-gear-wheel","inserter","transport-belt","copper-cable"])
+  for(const area of [red,green])mark(label(k),all.filter(i=>E[i][7]===k&&E[i][9]===area),ink(k))
+}
+function draw(){
+ box(0,0,W,H,"#10191f");g.lineCap='round';const [ox,oy]=D.origin;
+ for(let y=0;y<D.grid.length;y++)for(let x=0;x<D.grid[y].length;x++){
+  let t=D.grid[y][x];if(t==='.')continue;const [a,b]=coords(ox+x,oy+y);
+  box(a,b,S+.25,S+.25,t==='w'?'#1b3746':'#233038')
+ }
+ for(const [ore,cells] of D.ore){for(const [x,y]of cells){const [a,b]=coords(x,y);box(a,b,S-.25,S-.25,ink(ore)+"44")}}
+ let step=S<6?8:S<13?4:1;
+ const [cx,cy]=coords(0,0);
+ for(let x=cx%(S*step);x<W;x+=S*step)line(x,0,x,H,"#889aa812",1);
+ for(let y=cy%(S*step);y<H;y+=S*step)line(0,y,W,y,"#889aa812",1);
+ for(const {item,start,end}of D.lanes){
+  let [a,b]=coords(...start),[u,v]=coords(...end);
+  line(a,b,u,v,ink(item)+"44",S*1.8);
+  if(item.endsWith('plate')){let x=u+Math.sign(u-a)*S*D.extension,y=v+Math.sign(v-b)*S*D.extension;
+   g.setLineDash([S*.45,S*.65]);line(u,v,x,y,ink(item)+"ad",Math.max(1.4,S*.37));g.setLineDash([])}
+ }
+ for(const [i,j]of D.underground){const r=E[i],s=E[j];g.setLineDash([3,3]);line(...coords(r[1],r[2]),...coords(s[1],s[2]),ink(mat(r)),Math.max(1,.19*S));g.setLineDash([])}
+ all.forEach(drawPart);
+ if(power){const poles=E.filter(e=>e[0]==="small-electric-pole");
+  poles.forEach((p,i)=>{for(let j=0;j<i;j++){const q=poles[j];if(Math.hypot(q[1]-p[1],q[2]-p[2])<=7.5)line(...coords(p[1],p[2]),...coords(q[1],q[2]),"#e6b94d99",1.15)}})}
+ if(names)drawLabels();$('#scale').textContent=Math.round(S*10)/10+" px / 格"
+}
+function resize(){
+ const r=cv.getBoundingClientRect(),dpr=Math.min(2,devicePixelRatio||1);W=r.width;H=r.height;
+ cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);g.setTransform(dpr,0,0,dpr,0,0);fit(focus)
+}
+function zoom(m,a=W/2,b=H/2){const to=Math.min(58,Math.max(1,S*m));X+=(a-W/2)*(1/S-1/to);Y+=(b-H/2)*(1/S-1/to);S=to;draw()}
+let drag=null;
+cv.onpointerdown=e=>{drag={id:e.pointerId,x:e.offsetX,y:e.offsetY,X,Y};cv.setPointerCapture(e.pointerId)};
+cv.onpointermove=e=>{if(!drag)return;X=drag.X-(e.offsetX-drag.x)/S;Y=drag.Y-(e.offsetY-drag.y)/S;draw()};
+cv.onpointercancel=()=>drag=null;
+cv.onpointerup=e=>{
+ if(drag&&Math.hypot(e.offsetX-drag.x,e.offsetY-drag.y)<4){
+  const x=X+(e.offsetX-W/2)/S,y=Y+(e.offsetY-H/2)/S;
+  sel=E.findIndex(r=>Math.abs(x-r[1])<=r[3]/2&&Math.abs(y-r[2])<=r[4]/2);
+  if(sel>=0){const r=E[sel];let bits=[label(r[0]),'（'+r[1]+'，'+r[2]+'）'];
+   if(isBelt(r)||r[0].includes("drill"))bits.push(["向北","向东","向南","向西"][r[5]]);
+   if(r[6])bits.push(r[6]==='input'?'入口':'出口');
+   if(r[7])bits.push(label(r[7]));else if(r[10].length)bits.push(r[10].map(label).join("、"));
+   $('#inspect').textContent=bits.join("  ")}
+  else $('#inspect').textContent="地块（"+Math.floor(x)+"，"+Math.floor(y)+"）";draw()
+ }
+ drag=null
+};
+cv.addEventListener("wheel",e=>{e.preventDefault();zoom(Math.exp(-e.deltaY*.0015),e.offsetX,e.offsetY)},{passive:false});
+document.querySelectorAll('[data-focus]').forEach(b=>b.onclick=()=>fit(b.dataset.focus));
+$('#labels').onclick=e=>{names=!names;e.target.setAttribute('aria-pressed',String(names));draw()};
+$('#grid').onclick=e=>{power=!power;e.target.setAttribute('aria-pressed',String(power));draw()};
+$('#minus').onclick=()=>zoom(.76);$('#plus').onclick=()=>zoom(1.32);
+const selected=location.hash.slice(1);if(Object.hasOwn(groups,selected))focus=selected;
+new ResizeObserver(resize).observe(cv);resize();
+</script></html>

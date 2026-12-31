@@ -1,0 +1,12 @@
+{
+  "task": "每分钟稳定产出 60 个齿轮，从铁矿开始，10 分钟不靠手工",
+  "checks": [
+    {
+      "kind": "hands_off",
+      "name": "assembling-machine-1",
+      "item": "iron-gear-wheel",
+      "per_min": 60,
+      "minutes": 10
+    }
+  ]
+}

@@ -1,0 +1,594 @@
+[
+ {
+  "kind": "commission",
+  "target": {
+   "kind": "flight",
+   "mission": "aquilo",
+   "template": "b385c9a0"
+  },
+  "leg": 1,
+  "platform": 50,
+  "expected_blueprint": "1a29149b7189a12bf0892ea73f6cccb153ec2a7e38c200f04a0453efd1147e08",
+  "state": {
+   "world": {
+    "platforms": [
+     {
+      "index": 50,
+      "name": "fbi-bFreight",
+      "t": 6111095,
+      "drive": {
+       "paired": 0,
+       "total": 10,
+       "fuel": 31777.78,
+       "oxidizer": 31777.78,
+       "pairs": [
+        [
+         [
+          -60,
+          0.5
+         ],
+         0,
+         509.25,
+         "no_input_fluid"
+        ],
+        [
+         [
+          -56,
+          2.5
+         ],
+         0,
+         509.25,
+         "no_input_fluid"
+        ],
+        [
+         [
+          -52,
+          4.5
+         ],
+         0,
+         509.25,
+         "no_input_fluid"
+        ],
+        [
+         [
+          -48,
+          6.5
+         ],
+         0,
+         509.25,
+         "no_input_fluid"
+        ],
+        [
+         [
+          -44,
+          8.5
+         ],
+         0,
+         509.25,
+         "no_input_fluid"
+        ],
+        [
+         [
+          60,
+          0.5
+         ],
+         509.25,
+         0,
+         "no_input_fluid"
+        ],
+        [
+         [
+          44,
+          8.5
+         ],
+         509.25,
+         0,
+         "no_input_fluid"
+        ],
+        [
+         [
+          48,
+          6.5
+         ],
+         509.25,
+         0,
+         "no_input_fluid"
+        ],
+        [
+         [
+          52,
+          4.5
+         ],
+         509.25,
+         0,
+         "no_input_fluid"
+        ],
+        [
+         [
+          56,
+          2.5
+         ],
+         509.25,
+         0,
+         "no_input_fluid"
+        ]
+       ],
+       "tanks": 54,
+       "t": 6111095,
+       "damaged": 0,
+       "ghosts": 0,
+       "truncated": false
+      },
+      "location": "nauvis",
+      "last_location": "nauvis",
+      "weight": 1436000,
+      "state": "waiting_for_departure",
+      "paused": false,
+      "speed": 0,
+      "damaged_tiles": 0,
+      "hub": {
+       "slots": 3259,
+       "empty_slots": 3252,
+       "contents": [
+        [
+         "ice",
+         250,
+         "normal"
+        ],
+        [
+         "uranium-fuel-cell",
+         42,
+         "normal"
+        ],
+        [
+         "depleted-uranium-fuel-cell",
+         8,
+         "normal"
+        ]
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "previous": {
+   "world": {
+    "platforms": [
+     {
+      "index": 50,
+      "name": "fbi-bFreight",
+      "t": 6108260,
+      "drive": {
+       "paired": 0,
+       "total": 10,
+       "fuel": 30388.89,
+       "oxidizer": 30277.78,
+       "pairs": [
+        [
+         [
+          -60,
+          0.5
+         ],
+         0,
+         509.25,
+         "no_input_fluid"
+        ],
+        [
+         [
+          -56,
+          2.5
+         ],
+         0,
+         509.25,
+         "no_input_fluid"
+        ],
+        [
+         [
+          -52,
+          4.5
+         ],
+         0,
+         509.25,
+         "no_input_fluid"
+        ],
+        [
+         [
+          -48,
+          6.5
+         ],
+         0,
+         509.25,
+         "no_input_fluid"
+        ],
+        [
+         [
+          -44,
+          8.5
+         ],
+         0,
+         509.25,
+         "no_input_fluid"
+        ],
+        [
+         [
+          60,
+          0.5
+         ],
+         462.96,
+         0,
+         "no_input_fluid"
+        ],
+        [
+         [
+          44,
+          8.5
+         ],
+         462.96,
+         0,
+         "no_input_fluid"
+        ],
+        [
+         [
+          48,
+          6.5
+         ],
+         462.96,
+         0,
+         "no_input_fluid"
+        ],
+        [
+         [
+          52,
+          4.5
+         ],
+         462.96,
+         0,
+         "no_input_fluid"
+        ],
+        [
+         [
+          56,
+          2.5
+         ],
+         462.96,
+         0,
+         "no_input_fluid"
+        ]
+       ],
+       "tanks": 54,
+       "t": 6108260,
+       "damaged": 0,
+       "ghosts": 0,
+       "truncated": false
+      },
+      "location": "nauvis",
+      "last_location": "nauvis",
+      "weight": 1436000,
+      "state": "waiting_for_departure",
+      "paused": false,
+      "speed": 0,
+      "damaged_tiles": 0,
+      "hub": {
+       "slots": 3259,
+       "empty_slots": 3252,
+       "contents": [
+        [
+         "ice",
+         250,
+         "normal"
+        ],
+        [
+         "uranium-fuel-cell",
+         42,
+         "normal"
+        ],
+        [
+         "depleted-uranium-fuel-cell",
+         8,
+         "normal"
+        ]
+       ]
+      }
+     }
+    ]
+   }
+  }
+ },
+ {
+  "kind": "commission",
+  "target": {
+   "kind": "flight",
+   "mission": "aquilo",
+   "template": "22b5c646"
+  },
+  "leg": 1,
+  "platform": 51,
+  "expected_blueprint": "e51ef34d004c0e6c2e64b4e71f4557103d08a85989a40cfb6ec7fcba7b60acc9",
+  "state": {
+   "world": {
+    "platforms": [
+     {
+      "index": 51,
+      "name": "fbi-bSunny",
+      "t": 6111100,
+      "drive": {
+       "paired": 10,
+       "total": 10,
+       "fuel": 34996,
+       "oxidizer": 27475.3,
+       "pairs": [
+        [
+         [
+          -43,
+          29.5
+         ],
+         999.88,
+         247.52,
+         "working"
+        ],
+        [
+         [
+          -36,
+          29.5
+         ],
+         999.88,
+         247.52,
+         "working"
+        ],
+        [
+         [
+          -29,
+          29.5
+         ],
+         999.88,
+         247.52,
+         "working"
+        ],
+        [
+         [
+          -22,
+          29.5
+         ],
+         999.88,
+         247.52,
+         "working"
+        ],
+        [
+         [
+          -15,
+          29.5
+         ],
+         999.88,
+         247.52,
+         "working"
+        ],
+        [
+         [
+          15,
+          29.5
+         ],
+         999.88,
+         247.52,
+         "working"
+        ],
+        [
+         [
+          22,
+          29.5
+         ],
+         999.88,
+         247.52,
+         "working"
+        ],
+        [
+         [
+          29,
+          29.5
+         ],
+         999.88,
+         247.52,
+         "working"
+        ],
+        [
+         [
+          36,
+          29.5
+         ],
+         999.88,
+         247.52,
+         "working"
+        ],
+        [
+         [
+          43,
+          29.5
+         ],
+         999.88,
+         247.52,
+         "working"
+        ]
+       ],
+       "tanks": 10,
+       "t": 6111100,
+       "damaged": 0,
+       "ghosts": 0,
+       "truncated": false
+      },
+      "last_location": "nauvis",
+      "weight": 1388000,
+      "state": "on_the_path",
+      "paused": false,
+      "speed": 2.05,
+      "distance": 0.58,
+      "damaged_tiles": 0,
+      "connection": "nauvis-fulgora",
+      "hub": {
+       "slots": 59,
+       "empty_slots": 52,
+       "contents": [
+        [
+         "ice",
+         250,
+         "normal"
+        ],
+        [
+         "uranium-fuel-cell",
+         42,
+         "normal"
+        ],
+        [
+         "depleted-uranium-fuel-cell",
+         8,
+         "normal"
+        ]
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "previous": {
+   "world": {
+    "platforms": [
+     {
+      "index": 51,
+      "name": "fbi-bSunny",
+      "t": 6108265,
+      "drive": {
+       "paired": 10,
+       "total": 10,
+       "fuel": 34994.91,
+       "oxidizer": 27979.68,
+       "pairs": [
+        [
+         [
+          -43,
+          29.5
+         ],
+         999.85,
+         298.55,
+         "working"
+        ],
+        [
+         [
+          -36,
+          29.5
+         ],
+         999.85,
+         298.55,
+         "working"
+        ],
+        [
+         [
+          -29,
+          29.5
+         ],
+         999.85,
+         298.55,
+         "working"
+        ],
+        [
+         [
+          -22,
+          29.5
+         ],
+         999.85,
+         298.55,
+         "working"
+        ],
+        [
+         [
+          -15,
+          29.5
+         ],
+         999.85,
+         298.55,
+         "working"
+        ],
+        [
+         [
+          15,
+          29.5
+         ],
+         999.85,
+         298.55,
+         "working"
+        ],
+        [
+         [
+          22,
+          29.5
+         ],
+         999.85,
+         298.55,
+         "working"
+        ],
+        [
+         [
+          29,
+          29.5
+         ],
+         999.85,
+         298.55,
+         "working"
+        ],
+        [
+         [
+          36,
+          29.5
+         ],
+         999.85,
+         298.55,
+         "working"
+        ],
+        [
+         [
+          43,
+          29.5
+         ],
+         999.85,
+         298.55,
+         "working"
+        ]
+       ],
+       "tanks": 10,
+       "t": 6108265,
+       "damaged": 0,
+       "ghosts": 0,
+       "truncated": false
+      },
+      "last_location": "nauvis",
+      "weight": 1388000,
+      "state": "on_the_path",
+      "paused": false,
+      "speed": 2.01,
+      "distance": 0.23,
+      "damaged_tiles": 0,
+      "connection": "nauvis-fulgora",
+      "hub": {
+       "slots": 59,
+       "empty_slots": 52,
+       "contents": [
+        [
+         "ice",
+         250,
+         "normal"
+        ],
+        [
+         "uranium-fuel-cell",
+         42,
+         "normal"
+        ],
+        [
+         "depleted-uranium-fuel-cell",
+         8,
+         "normal"
+        ]
+       ]
+      }
+     }
+    ]
+   }
+  }
+ }
+]

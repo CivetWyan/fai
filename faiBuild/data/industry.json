@@ -1,0 +1,8113 @@
+{
+ "constants": {
+  "acceleration": "(thrust / (1 + weight / 10000000) - ((90 * speed * speed) * ((weight / 200) ^ 0.80) + 10000) * sign(speed)) / weight / 60",
+  "hub_slots": 59,
+  "lift_grams": 1000000,
+  "rocket_parts": 50,
+  "rocket_slots": 20,
+  "starter": [
+   {
+    "amount": 10,
+    "name": "space-platform-foundation",
+    "quality_max": "normal",
+    "quality_min": "normal",
+    "type": "item"
+   }
+  ],
+  "tile_weight": 200
+ },
+ "energy": {
+  "accumulator": {
+   "output_kw": 300
+  },
+  "agricultural-tower": {
+   "active_kw": 100,
+   "heat_kw": 100
+  },
+  "arithmetic-combinator": {
+   "active_kw": 1,
+   "heat_kw": 50
+  },
+  "artillery-turret": {
+   "heat_kw": 200
+  },
+  "assembling-machine-1": {
+   "active_kw": 75,
+   "drain_kw": 2.5,
+   "heat_kw": 100
+  },
+  "assembling-machine-2": {
+   "active_kw": 150,
+   "drain_kw": 5.0,
+   "heat_kw": 100
+  },
+  "assembling-machine-3": {
+   "active_kw": 375,
+   "drain_kw": 12.5,
+   "heat_kw": 100
+  },
+  "asteroid-collector": {
+   "active_kw": 72
+  },
+  "beacon": {
+   "active_kw": 480,
+   "drain_kw": 480,
+   "heat_kw": 400
+  },
+  "big-mining-drill": {
+   "active_kw": 300,
+   "heat_kw": 200
+  },
+  "biochamber": {
+   "heat_kw": 100
+  },
+  "biolab": {
+   "active_kw": 300
+  },
+  "bulk-inserter": {
+   "active_kw": 168,
+   "drain_kw": 1,
+   "heat_kw": 50
+  },
+  "burner-generator": {
+   "active_kw": 1000,
+   "output_kw": 1000
+  },
+  "burner-mining-drill": {
+   "heat_kw": 50
+  },
+  "centrifuge": {
+   "active_kw": 350.0,
+   "drain_kw": 11.666667,
+   "heat_kw": 100
+  },
+  "chemical-plant": {
+   "active_kw": 210,
+   "drain_kw": 7,
+   "heat_kw": 100
+  },
+  "crusher": {
+   "active_kw": 540,
+   "drain_kw": 18
+  },
+  "cryogenic-plant": {
+   "active_kw": 1500,
+   "drain_kw": 50,
+   "heat_kw": 100
+  },
+  "decider-combinator": {
+   "active_kw": 1,
+   "heat_kw": 50
+  },
+  "electric-energy-interface": {
+   "active_kw": 1.0786158809173894e+307,
+   "output_kw": 500000000.0
+  },
+  "electric-furnace": {
+   "active_kw": 180,
+   "drain_kw": 6,
+   "heat_kw": 100
+  },
+  "electric-mining-drill": {
+   "active_kw": 90,
+   "heat_kw": 100
+  },
+  "electromagnetic-plant": {
+   "active_kw": 2000,
+   "drain_kw": 66.666667,
+   "heat_kw": 100
+  },
+  "express-splitter": {
+   "heat_kw": 40.0
+  },
+  "express-transport-belt": {
+   "heat_kw": 10.0
+  },
+  "express-underground-belt": {
+   "heat_kw": 150
+  },
+  "fast-inserter": {
+   "active_kw": 58.8,
+   "drain_kw": 0.5,
+   "heat_kw": 30
+  },
+  "fast-splitter": {
+   "heat_kw": 40.0
+  },
+  "fast-transport-belt": {
+   "heat_kw": 10.0
+  },
+  "fast-underground-belt": {
+   "heat_kw": 100
+  },
+  "foundry": {
+   "active_kw": 2500.0,
+   "drain_kw": 83.333333,
+   "heat_kw": 300
+  },
+  "fusion-generator": {
+   "output_kw": 50000
+  },
+  "fusion-reactor": {
+   "active_kw": 10000.0
+  },
+  "gun-turret": {
+   "heat_kw": 50
+  },
+  "hidden-electric-energy-interface": {
+   "output_kw": 500000000.0
+  },
+  "inserter": {
+   "active_kw": 14.7,
+   "drain_kw": 0.4,
+   "heat_kw": 30
+  },
+  "lab": {
+   "active_kw": 60,
+   "heat_kw": 100
+  },
+  "laser-turret": {
+   "active_kw": 1200,
+   "drain_kw": 24,
+   "heat_kw": 50
+  },
+  "lightning-collector": {
+   "drain_kw": 150000
+  },
+  "lightning-rod": {
+   "drain_kw": 150000
+  },
+  "long-handed-inserter": {
+   "active_kw": 21,
+   "drain_kw": 0.4,
+   "heat_kw": 50
+  },
+  "oil-refinery": {
+   "active_kw": 420,
+   "drain_kw": 14,
+   "heat_kw": 200
+  },
+  "one-way-valve": {
+   "heat_kw": 20.0
+  },
+  "overflow-valve": {
+   "heat_kw": 20.0
+  },
+  "pipe": {
+   "heat_kw": 1
+  },
+  "pipe-to-ground": {
+   "heat_kw": 150
+  },
+  "power-switch": {
+   "heat_kw": 20.0
+  },
+  "programmable-speaker": {
+   "active_kw": 2,
+   "heat_kw": 30
+  },
+  "pump": {
+   "active_kw": 29.0,
+   "drain_kw": 1,
+   "heat_kw": 30
+  },
+  "pumpjack": {
+   "active_kw": 90,
+   "heat_kw": 50
+  },
+  "radar": {
+   "active_kw": 300,
+   "heat_kw": 300
+  },
+  "railgun-turret": {
+   "active_kw": 10000.0,
+   "heat_kw": 50
+  },
+  "recycler": {
+   "active_kw": 180,
+   "drain_kw": 6,
+   "heat_kw": 100
+  },
+  "roboport": {
+   "active_kw": 2050,
+   "drain_kw": 50,
+   "heat_kw": 300
+  },
+  "rocket-silo": {
+   "active_kw": 3990,
+   "drain_kw": 8.333333,
+   "heat_kw": 300
+  },
+  "rocket-turret": {
+   "heat_kw": 50
+  },
+  "selector-combinator": {
+   "active_kw": 1,
+   "heat_kw": 100
+  },
+  "small-lamp": {
+   "active_kw": 5.0
+  },
+  "solar-panel": {
+   "output_kw": 60
+  },
+  "splitter": {
+   "heat_kw": 40.0
+  },
+  "stack-inserter": {
+   "active_kw": 336,
+   "drain_kw": 1,
+   "heat_kw": 50
+  },
+  "steam-engine": {
+   "heat_kw": 50,
+   "output_kw": 900
+  },
+  "steam-turbine": {
+   "heat_kw": 50,
+   "output_kw": 5820
+  },
+  "storage-tank": {
+   "heat_kw": 100
+  },
+  "tesla-turret": {
+   "active_kw": 6000,
+   "drain_kw": 1000
+  },
+  "top-up-valve": {
+   "heat_kw": 20.0
+  },
+  "transport-belt": {
+   "heat_kw": 10.0
+  },
+  "turbo-splitter": {
+   "heat_kw": 40.0
+  },
+  "turbo-transport-belt": {
+   "heat_kw": 10.0
+  },
+  "turbo-underground-belt": {
+   "heat_kw": 200
+  },
+  "underground-belt": {
+   "heat_kw": 50
+  }
+ },
+ "equipment": {
+  "accumulator": {
+   "buffer_capacity": "5MJ",
+   "input_flow_limit": "300kW",
+   "output_flow_limit": "300kW"
+  },
+  "asteroid-collector": {
+   "inventory_size": 39,
+   "surface_conditions": [
+    {
+     "max": 0,
+     "min": 0,
+     "property": "pressure"
+    }
+   ]
+  },
+  "biolab": {
+   "energy_usage": "300kW",
+   "researching_speed": 2,
+   "science_pack_drain_rate_percent": 50,
+   "surface_conditions": [
+    {
+     "max": 1000,
+     "min": 1000,
+     "property": "pressure"
+    }
+   ]
+  },
+  "boiler": {
+   "effectivity": 1,
+   "energy_consumption": "1.8MW",
+   "fluid_box": [
+    {
+     "direction": 12,
+     "flow": "input-output",
+     "xy": [
+      -1,
+      0.5
+     ]
+    },
+    {
+     "direction": 4,
+     "flow": "input-output",
+     "xy": [
+      1,
+      0.5
+     ]
+    }
+   ],
+   "output_fluid_box": [
+    {
+     "direction": 0,
+     "flow": "output",
+     "xy": [
+      0,
+      -0.5
+     ]
+    }
+   ],
+   "surface_conditions": [
+    {
+     "min": 10,
+     "property": "pressure"
+    }
+   ],
+   "target_temperature": 165
+  },
+  "cargo-bay": {
+   "inventory_size_bonus": 20
+  },
+  "cargo-wagon": {
+   "inventory_size": 40,
+   "surface_conditions": [
+    {
+     "min": 1,
+     "property": "gravity"
+    }
+   ],
+   "weight": 1000
+  },
+  "dummy-rail-ramp": {
+   "support_range": 9
+  },
+  "dummy-rail-support": {},
+  "fulgoran-ruin-attractor": {
+   "efficiency": 0,
+   "range_elongation": 20
+  },
+  "fusion-generator": {
+   "input_fluid_box": [
+    {
+     "direction": 8,
+     "flow": "input",
+     "xy": [
+      -1,
+      2
+     ]
+    },
+    {
+     "direction": 8,
+     "flow": "input",
+     "xy": [
+      1,
+      2
+     ]
+    },
+    {
+     "direction": 0,
+     "flow": "output",
+     "xy": [
+      0,
+      -2
+     ]
+    },
+    {
+     "direction": 12,
+     "flow": "output",
+     "xy": [
+      -1,
+      0
+     ]
+    },
+    {
+     "direction": 4,
+     "flow": "output",
+     "xy": [
+      1,
+      0
+     ]
+    },
+    {
+     "direction": 12,
+     "flow": "output",
+     "xy": [
+      -1,
+      -1
+     ]
+    },
+    {
+     "direction": 4,
+     "flow": "output",
+     "xy": [
+      1,
+      -1
+     ]
+    }
+   ],
+   "max_fluid_usage": 0.03333333333333333,
+   "output_flow_limit": "50MW",
+   "output_fluid_box": [
+    {
+     "direction": 0,
+     "flow": "output",
+     "xy": [
+      -1,
+      -2
+     ]
+    },
+    {
+     "direction": 0,
+     "flow": "output",
+     "xy": [
+      1,
+      -2
+     ]
+    }
+   ]
+  },
+  "fusion-reactor": {
+   "input_fluid_box": [
+    {
+     "direction": 12,
+     "flow": "input-output",
+     "xy": [
+      -2.5,
+      -1.5
+     ]
+    },
+    {
+     "direction": 12,
+     "flow": "input-output",
+     "xy": [
+      -2.5,
+      1.5
+     ]
+    },
+    {
+     "direction": 4,
+     "flow": "input-output",
+     "xy": [
+      2.5,
+      -1.5
+     ]
+    },
+    {
+     "direction": 4,
+     "flow": "input-output",
+     "xy": [
+      2.5,
+      1.5
+     ]
+    }
+   ],
+   "max_fluid_usage": 0.06666666666666667,
+   "output_fluid_box": [
+    {
+     "direction": 8,
+     "flow": "input-output",
+     "xy": [
+      -1.5,
+      2.5
+     ]
+    },
+    {
+     "direction": 8,
+     "flow": "input-output",
+     "xy": [
+      1.5,
+      2.5
+     ]
+    },
+    {
+     "direction": 0,
+     "flow": "input-output",
+     "xy": [
+      -1.5,
+      -2.5
+     ]
+    },
+    {
+     "direction": 0,
+     "flow": "input-output",
+     "xy": [
+      1.5,
+      -2.5
+     ]
+    }
+   ],
+   "power_input": "10MW"
+  },
+  "heat-exchanger": {
+   "energy_consumption": "10MW",
+   "fluid_box": [
+    {
+     "direction": 12,
+     "flow": "input-output",
+     "xy": [
+      -1,
+      0.5
+     ]
+    },
+    {
+     "direction": 4,
+     "flow": "input-output",
+     "xy": [
+      1,
+      0.5
+     ]
+    }
+   ],
+   "output_fluid_box": [
+    {
+     "direction": 0,
+     "flow": "output",
+     "xy": [
+      0,
+      -0.5
+     ]
+    }
+   ],
+   "target_temperature": 500
+  },
+  "heating-tower": {
+   "consumption": "40MW",
+   "effectivity": 2.5,
+   "neighbour_bonus": 0,
+   "surface_conditions": [
+    {
+     "min": 10,
+     "property": "pressure"
+    }
+   ]
+  },
+  "lab": {
+   "energy_usage": "60kW",
+   "heating_energy": "100kW",
+   "researching_speed": 1
+  },
+  "landing-pad-unloading-bay": {
+   "surface_conditions": [
+    {
+     "min": 1,
+     "property": "gravity"
+    }
+   ]
+  },
+  "lightning": {
+   "energy": "1000MJ"
+  },
+  "lightning-collector": {
+   "buffer_capacity": "1000MJ",
+   "drain": "2.5MJ",
+   "efficiency": 0.4,
+   "output_flow_limit": "1000MJ",
+   "range_elongation": 25
+  },
+  "lightning-rod": {
+   "buffer_capacity": "500MJ",
+   "drain": "2.5MJ",
+   "efficiency": 0.2,
+   "output_flow_limit": "500MJ",
+   "range_elongation": 15
+  },
+  "nuclear-reactor": {
+   "consumption": "40MW",
+   "effectivity": 1,
+   "neighbour_bonus": 1
+  },
+  "offshore-pump": {
+   "energy_usage": "60kW",
+   "fluid_box": [
+    {
+     "direction": 8,
+     "flow": "output",
+     "xy": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  "rail-ramp": {
+   "support_range": 9,
+   "surface_conditions": [
+    {
+     "min": 1,
+     "property": "gravity"
+    }
+   ]
+  },
+  "rail-support": {
+   "support_range": 11,
+   "surface_conditions": [
+    {
+     "min": 1,
+     "property": "gravity"
+    }
+   ]
+  },
+  "rocket-silo": {
+   "crafting_speed": 1,
+   "energy_usage": "250kW",
+   "heating_energy": "300kW",
+   "rocket_parts_required": 50,
+   "surface_conditions": [
+    {
+     "min": 1,
+     "property": "pressure"
+    }
+   ]
+  },
+  "solar-panel": {
+   "production": "60kW"
+  },
+  "space-platform-hub": {
+   "inventory_size": 59,
+   "surface_conditions": [
+    {
+     "max": 0,
+     "min": 0,
+     "property": "pressure"
+    }
+   ],
+   "weight": 40000
+  },
+  "steam-engine": {
+   "fluid_box": [
+    {
+     "direction": 8,
+     "flow": "input-output",
+     "xy": [
+      0,
+      2
+     ]
+    },
+    {
+     "direction": 0,
+     "flow": "input-output",
+     "xy": [
+      0,
+      -2
+     ]
+    }
+   ],
+   "fluid_usage_per_tick": 0.5,
+   "heating_energy": "50kW",
+   "maximum_temperature": 165
+  },
+  "steam-turbine": {
+   "fluid_box": [
+    {
+     "direction": 8,
+     "flow": "input-output",
+     "xy": [
+      0,
+      2
+     ]
+    },
+    {
+     "direction": 0,
+     "flow": "input-output",
+     "xy": [
+      0,
+      -2
+     ]
+    }
+   ],
+   "fluid_usage_per_tick": 1,
+   "heating_energy": "50kW",
+   "maximum_temperature": 500
+  },
+  "thruster": {
+   "fuel_fluid_box": [
+    {
+     "direction": 12,
+     "flow": "input-output",
+     "xy": [
+      -1.5,
+      -2
+     ]
+    },
+    {
+     "direction": 4,
+     "flow": "input-output",
+     "xy": [
+      1.5,
+      0
+     ]
+    }
+   ],
+   "max_performance": {
+    "effectivity": 0.51,
+    "fluid_usage": 2,
+    "fluid_volume": 0.8
+   },
+   "min_performance": {
+    "effectivity": 1,
+    "fluid_usage": 0.1,
+    "fluid_volume": 0.1
+   },
+   "oxidizer_fluid_box": [
+    {
+     "direction": 4,
+     "flow": "input-output",
+     "xy": [
+      1.5,
+      -2
+     ]
+    },
+    {
+     "direction": 12,
+     "flow": "input-output",
+     "xy": [
+      -1.5,
+      0
+     ]
+    }
+   ],
+   "surface_conditions": [
+    {
+     "max": 0,
+     "min": 0,
+     "property": "pressure"
+    }
+   ]
+  }
+ },
+ "game": "2.1.26",
+ "items": {
+  "accumulator": {
+   "builds": "accumulator",
+   "grams": 20000,
+   "stack": 50
+  },
+  "active-provider-chest": {
+   "builds": "active-provider-chest",
+   "grams": 20000,
+   "stack": 50
+  },
+  "advanced-circuit": {
+   "grams": 1000,
+   "stack": 200
+  },
+  "agricultural-science-pack": {
+   "grams": 1000,
+   "stack": 200
+  },
+  "agricultural-tower": {
+   "builds": "agricultural-tower",
+   "grams": 50000,
+   "stack": 20
+  },
+  "arithmetic-combinator": {
+   "builds": "arithmetic-combinator",
+   "grams": 20000,
+   "stack": 50
+  },
+  "artificial-jellynut-soil": {
+   "grams": 14750,
+   "stack": 100
+  },
+  "artificial-yumako-soil": {
+   "grams": 14750,
+   "stack": 100
+  },
+  "artillery-shell": {
+   "grams": 100000,
+   "stack": 1
+  },
+  "artillery-targeting-remote": {
+   "grams": 0,
+   "stack": 1
+  },
+  "artillery-turret": {
+   "builds": "artillery-turret",
+   "grams": 200000,
+   "stack": 10
+  },
+  "artillery-wagon": {
+   "builds": "artillery-wagon",
+   "grams": 531666,
+   "stack": 5
+  },
+  "artillery-wagon-cannon": {
+   "grams": 100,
+   "stack": 1
+  },
+  "assembling-machine-1": {
+   "builds": "assembling-machine-1",
+   "grams": 20000,
+   "stack": 50
+  },
+  "assembling-machine-2": {
+   "builds": "assembling-machine-2",
+   "grams": 20000,
+   "stack": 50
+  },
+  "assembling-machine-3": {
+   "builds": "assembling-machine-3",
+   "grams": 40000,
+   "stack": 50
+  },
+  "asteroid-collector": {
+   "builds": "asteroid-collector",
+   "grams": 100000,
+   "stack": 10
+  },
+  "atomic-bomb": {
+   "grams": 1500000,
+   "stack": 10
+  },
+  "automation-science-pack": {
+   "grams": 1000,
+   "stack": 200
+  },
+  "barrel": {
+   "grams": 5000,
+   "stack": 10
+  },
+  "battery": {
+   "grams": 2500,
+   "stack": 200
+  },
+  "battery-equipment": {
+   "grams": 50000,
+   "stack": 20
+  },
+  "battery-mk2-equipment": {
+   "grams": 100000,
+   "stack": 20
+  },
+  "battery-mk3-equipment": {
+   "grams": 200000,
+   "stack": 20
+  },
+  "beacon": {
+   "builds": "beacon",
+   "grams": 50000,
+   "stack": 20
+  },
+  "belt-immunity-equipment": {
+   "grams": 50000,
+   "stack": 20
+  },
+  "big-electric-pole": {
+   "builds": "big-electric-pole",
+   "grams": 20000,
+   "stack": 50
+  },
+  "big-mining-drill": {
+   "builds": "big-mining-drill",
+   "grams": 50000,
+   "stack": 20
+  },
+  "biochamber": {
+   "builds": "biochamber",
+   "grams": 50000,
+   "stack": 20
+  },
+  "bioflux": {
+   "fuel_mj": 6,
+   "grams": 1000,
+   "stack": 100
+  },
+  "biolab": {
+   "builds": "biolab",
+   "grams": 1000000,
+   "stack": 5
+  },
+  "biter-egg": {
+   "fuel_mj": 6,
+   "grams": 2000,
+   "stack": 100
+  },
+  "blueprint": {
+   "grams": 100,
+   "stack": 1
+  },
+  "blueprint-book": {
+   "grams": 100,
+   "stack": 1
+  },
+  "boiler": {
+   "builds": "boiler",
+   "grams": 20000,
+   "stack": 50
+  },
+  "bottomless-chest": {
+   "builds": "bottomless-chest",
+   "grams": 100,
+   "stack": 10
+  },
+  "buffer-chest": {
+   "builds": "buffer-chest",
+   "grams": 20000,
+   "stack": 50
+  },
+  "bulk-inserter": {
+   "builds": "bulk-inserter",
+   "grams": 20000,
+   "stack": 50
+  },
+  "burner-generator": {
+   "builds": "burner-generator",
+   "grams": 100,
+   "stack": 10
+  },
+  "burner-inserter": {
+   "builds": "burner-inserter",
+   "grams": 20000,
+   "stack": 50
+  },
+  "burner-mining-drill": {
+   "builds": "burner-mining-drill",
+   "grams": 20000,
+   "stack": 50
+  },
+  "calcite": {
+   "grams": 2000,
+   "stack": 50
+  },
+  "cannon-shell": {
+   "grams": 20000,
+   "stack": 100
+  },
+  "captive-biter-spawner": {
+   "builds": "captive-biter-spawner",
+   "grams": 1000000,
+   "stack": 1
+  },
+  "capture-robot-rocket": {
+   "grams": 100000,
+   "stack": 10
+  },
+  "car": {
+   "builds": "car",
+   "grams": 1000000,
+   "stack": 1
+  },
+  "carbon": {
+   "fuel_mj": 2,
+   "grams": 1000,
+   "stack": 50
+  },
+  "carbon-fiber": {
+   "grams": 2000,
+   "stack": 100
+  },
+  "carbonic-asteroid-chunk": {
+   "grams": 100000,
+   "stack": 1
+  },
+  "cargo-bay": {
+   "builds": "cargo-bay",
+   "grams": 100000,
+   "stack": 10
+  },
+  "cargo-landing-pad": {
+   "builds": "cargo-landing-pad",
+   "grams": 1000000,
+   "stack": 1
+  },
+  "cargo-wagon": {
+   "builds": "cargo-wagon",
+   "grams": 200000,
+   "stack": 5
+  },
+  "centrifuge": {
+   "builds": "centrifuge",
+   "grams": 662500,
+   "stack": 10
+  },
+  "chemical-plant": {
+   "builds": "chemical-plant",
+   "grams": 100000,
+   "stack": 10
+  },
+  "chemical-science-pack": {
+   "grams": 1000,
+   "stack": 200
+  },
+  "cliff-explosives": {
+   "grams": 50000,
+   "stack": 20
+  },
+  "cluster-grenade": {
+   "grams": 40000,
+   "stack": 100
+  },
+  "coal": {
+   "fuel_mj": 4,
+   "grams": 2000,
+   "stack": 50
+  },
+  "coin": {
+   "grams": 100,
+   "stack": 100000
+  },
+  "combat-shotgun": {
+   "grams": 200000,
+   "stack": 5
+  },
+  "concrete": {
+   "grams": 10000,
+   "stack": 100
+  },
+  "constant-combinator": {
+   "builds": "constant-combinator",
+   "grams": 20000,
+   "stack": 50
+  },
+  "construction-robot": {
+   "builds": "construction-robot",
+   "grams": 20000,
+   "stack": 50
+  },
+  "copper-bacteria": {
+   "grams": 1000,
+   "stack": 50
+  },
+  "copper-cable": {
+   "grams": 250,
+   "stack": 200
+  },
+  "copper-ore": {
+   "grams": 2000,
+   "stack": 50
+  },
+  "copper-plate": {
+   "grams": 1000,
+   "stack": 100
+  },
+  "copper-wire": {
+   "grams": 0,
+   "stack": 1
+  },
+  "copy-paste-tool": {
+   "grams": 0,
+   "stack": 1
+  },
+  "crude-oil-barrel": {
+   "grams": 10000,
+   "stack": 10
+  },
+  "crusher": {
+   "builds": "crusher",
+   "grams": 100000,
+   "stack": 10
+  },
+  "cryogenic-plant": {
+   "builds": "cryogenic-plant",
+   "grams": 200000,
+   "stack": 20
+  },
+  "cryogenic-science-pack": {
+   "grams": 1000,
+   "stack": 200
+  },
+  "cut-paste-tool": {
+   "grams": 0,
+   "stack": 1
+  },
+  "decider-combinator": {
+   "builds": "decider-combinator",
+   "grams": 20000,
+   "stack": 50
+  },
+  "deconstruction-planner": {
+   "grams": 100,
+   "stack": 1
+  },
+  "defender-capsule": {
+   "grams": 10000,
+   "stack": 100
+  },
+  "depleted-uranium-fuel-cell": {
+   "grams": 100000,
+   "stack": 50
+  },
+  "destroyer-capsule": {
+   "grams": 40000,
+   "stack": 100
+  },
+  "discharge-defense-equipment": {
+   "grams": 233333,
+   "stack": 20
+  },
+  "discharge-defense-remote": {
+   "grams": 0,
+   "stack": 1
+  },
+  "display-panel": {
+   "builds": "display-panel",
+   "grams": 100000,
+   "stack": 10
+  },
+  "distractor-capsule": {
+   "grams": 20000,
+   "stack": 100
+  },
+  "efficiency-module": {
+   "grams": 20000,
+   "stack": 50
+  },
+  "efficiency-module-2": {
+   "grams": 20000,
+   "stack": 50
+  },
+  "efficiency-module-3": {
+   "grams": 20000,
+   "stack": 50
+  },
+  "electric-energy-interface": {
+   "builds": "electric-energy-interface",
+   "grams": 100,
+   "stack": 50
+  },
+  "electric-energy-interface-equipment": {
+   "grams": 250000,
+   "stack": 1
+  },
+  "electric-engine-unit": {
+   "grams": 2500,
+   "stack": 50
+  },
+  "electric-furnace": {
+   "builds": "electric-furnace",
+   "grams": 20000,
+   "stack": 50
+  },
+  "electric-mining-drill": {
+   "builds": "electric-mining-drill",
+   "grams": 20000,
+   "stack": 50
+  },
+  "electromagnetic-plant": {
+   "builds": "electromagnetic-plant",
+   "grams": 200000,
+   "stack": 20
+  },
+  "electromagnetic-science-pack": {
+   "grams": 1000,
+   "stack": 200
+  },
+  "electronic-circuit": {
+   "grams": 500,
+   "stack": 200
+  },
+  "empty-module-slot": {
+   "grams": 100,
+   "stack": 1
+  },
+  "energy-shield-equipment": {
+   "grams": 50000,
+   "stack": 20
+  },
+  "energy-shield-mk2-equipment": {
+   "grams": 100000,
+   "stack": 20
+  },
+  "engine-unit": {
+   "grams": 2500,
+   "stack": 50
+  },
+  "exoskeleton-equipment": {
+   "grams": 79166,
+   "stack": 20
+  },
+  "explosive-cannon-shell": {
+   "grams": 20000,
+   "stack": 100
+  },
+  "explosive-rocket": {
+   "grams": 40000,
+   "stack": 100
+  },
+  "explosive-uranium-cannon-shell": {
+   "grams": 40000,
+   "stack": 100
+  },
+  "explosives": {
+   "grams": 2000,
+   "stack": 50
+  },
+  "express-loader": {
+   "builds": "express-loader",
+   "grams": 100,
+   "stack": 50
+  },
+  "express-splitter": {
+   "builds": "express-splitter",
+   "grams": 20000,
+   "stack": 50
+  },
+  "express-transport-belt": {
+   "builds": "express-transport-belt",
+   "grams": 10000,
+   "stack": 100
+  },
+  "express-underground-belt": {
+   "builds": "express-underground-belt",
+   "grams": 20000,
+   "stack": 50
+  },
+  "fast-inserter": {
+   "builds": "fast-inserter",
+   "grams": 20000,
+   "stack": 50
+  },
+  "fast-loader": {
+   "builds": "fast-loader",
+   "grams": 100,
+   "stack": 50
+  },
+  "fast-splitter": {
+   "builds": "fast-splitter",
+   "grams": 20000,
+   "stack": 50
+  },
+  "fast-transport-belt": {
+   "builds": "fast-transport-belt",
+   "grams": 10000,
+   "stack": 100
+  },
+  "fast-underground-belt": {
+   "builds": "fast-underground-belt",
+   "grams": 20000,
+   "stack": 50
+  },
+  "firearm-magazine": {
+   "grams": 10000,
+   "stack": 100
+  },
+  "fission-reactor-equipment": {
+   "grams": 250000,
+   "stack": 20
+  },
+  "flamethrower": {
+   "grams": 200000,
+   "stack": 5
+  },
+  "flamethrower-ammo": {
+   "grams": 10000,
+   "stack": 100
+  },
+  "flamethrower-turret": {
+   "builds": "flamethrower-turret",
+   "grams": 50000,
+   "stack": 50
+  },
+  "fluid-wagon": {
+   "builds": "fluid-wagon",
+   "grams": 200000,
+   "stack": 5
+  },
+  "fluoroketone-cold-barrel": {
+   "grams": 10000,
+   "stack": 10
+  },
+  "fluoroketone-hot-barrel": {
+   "grams": 10000,
+   "stack": 10
+  },
+  "flying-robot-frame": {
+   "grams": 6666.666656494141,
+   "stack": 50
+  },
+  "foundation": {
+   "grams": 20000,
+   "stack": 50
+  },
+  "foundry": {
+   "builds": "foundry",
+   "grams": 200000,
+   "stack": 20
+  },
+  "fusion-generator": {
+   "builds": "fusion-generator",
+   "grams": 200000,
+   "stack": 5
+  },
+  "fusion-power-cell": {
+   "fuel_mj": 40000,
+   "grams": 20000,
+   "stack": 50
+  },
+  "fusion-reactor": {
+   "builds": "fusion-reactor",
+   "grams": 1000000,
+   "stack": 1
+  },
+  "fusion-reactor-equipment": {
+   "grams": 1000000,
+   "stack": 20
+  },
+  "gate": {
+   "builds": "gate",
+   "grams": 20000,
+   "stack": 50
+  },
+  "green-wire": {
+   "grams": 0,
+   "stack": 1
+  },
+  "grenade": {
+   "grams": 10000,
+   "stack": 100
+  },
+  "gun-turret": {
+   "builds": "gun-turret",
+   "grams": 20000,
+   "stack": 50
+  },
+  "hazard-concrete": {
+   "grams": 10000,
+   "stack": 100
+  },
+  "heat-exchanger": {
+   "builds": "heat-exchanger",
+   "grams": 40000,
+   "stack": 50
+  },
+  "heat-interface": {
+   "builds": "heat-interface",
+   "grams": 100,
+   "stack": 20
+  },
+  "heat-pipe": {
+   "builds": "heat-pipe",
+   "grams": 20000,
+   "stack": 50
+  },
+  "heating-tower": {
+   "builds": "heating-tower",
+   "grams": 100000,
+   "stack": 20
+  },
+  "heavy-armor": {
+   "grams": 1000000,
+   "stack": 1
+  },
+  "heavy-oil-barrel": {
+   "grams": 10000,
+   "stack": 10
+  },
+  "holmium-ore": {
+   "grams": 2000,
+   "stack": 50
+  },
+  "holmium-plate": {
+   "grams": 1000,
+   "stack": 100
+  },
+  "ice": {
+   "grams": 1000,
+   "stack": 50
+  },
+  "ice-platform": {
+   "grams": 10000,
+   "stack": 100
+  },
+  "infinity-cargo-wagon": {
+   "builds": "infinity-cargo-wagon",
+   "grams": 100,
+   "stack": 5
+  },
+  "infinity-chest": {
+   "builds": "infinity-chest",
+   "grams": 100,
+   "stack": 10
+  },
+  "infinity-pipe": {
+   "builds": "infinity-pipe",
+   "grams": 100,
+   "stack": 10
+  },
+  "inserter": {
+   "builds": "inserter",
+   "grams": 20000,
+   "stack": 50
+  },
+  "iron-bacteria": {
+   "grams": 1000,
+   "stack": 50
+  },
+  "iron-chest": {
+   "builds": "iron-chest",
+   "grams": 20000,
+   "stack": 50
+  },
+  "iron-gear-wheel": {
+   "grams": 1000,
+   "stack": 100
+  },
+  "iron-ore": {
+   "grams": 2000,
+   "stack": 50
+  },
+  "iron-plate": {
+   "grams": 1000,
+   "stack": 100
+  },
+  "iron-stick": {
+   "grams": 500,
+   "stack": 100
+  },
+  "item-unknown": {
+   "grams": 100,
+   "stack": 1
+  },
+  "jelly": {
+   "fuel_mj": 1,
+   "grams": 500,
+   "stack": 100
+  },
+  "jellynut": {
+   "fuel_mj": 10,
+   "grams": 1000,
+   "stack": 50
+  },
+  "jellynut-seed": {
+   "builds": "jellystem",
+   "fuel_mj": 4,
+   "grams": 10000,
+   "stack": 10
+  },
+  "lab": {
+   "builds": "lab",
+   "grams": 100000,
+   "stack": 10
+  },
+  "land-mine": {
+   "builds": "land-mine",
+   "grams": 10000,
+   "stack": 100
+  },
+  "landfill": {
+   "grams": 50000,
+   "stack": 100
+  },
+  "landing-pad-unloading-bay": {
+   "builds": "landing-pad-unloading-bay",
+   "grams": 200000,
+   "stack": 10
+  },
+  "lane-splitter": {
+   "builds": "lane-splitter",
+   "grams": 10000,
+   "stack": 50
+  },
+  "laser-turret": {
+   "builds": "laser-turret",
+   "grams": 40000,
+   "stack": 50
+  },
+  "light-armor": {
+   "grams": 1000000,
+   "stack": 1
+  },
+  "light-oil-barrel": {
+   "grams": 10000,
+   "stack": 10
+  },
+  "lightning-collector": {
+   "builds": "lightning-collector",
+   "grams": 50000,
+   "stack": 20
+  },
+  "lightning-rod": {
+   "builds": "lightning-rod",
+   "grams": 20000,
+   "stack": 50
+  },
+  "linked-belt": {
+   "builds": "linked-belt",
+   "grams": 100,
+   "stack": 10
+  },
+  "linked-chest": {
+   "builds": "linked-chest",
+   "grams": 100,
+   "stack": 10
+  },
+  "lithium": {
+   "grams": 4000,
+   "stack": 50
+  },
+  "lithium-plate": {
+   "grams": 2000,
+   "stack": 100
+  },
+  "loader": {
+   "builds": "loader",
+   "grams": 100,
+   "stack": 50
+  },
+  "locomotive": {
+   "builds": "locomotive",
+   "grams": 200000,
+   "stack": 5
+  },
+  "logistic-robot": {
+   "builds": "logistic-robot",
+   "grams": 20000,
+   "stack": 50
+  },
+  "logistic-science-pack": {
+   "grams": 1000,
+   "stack": 200
+  },
+  "long-handed-inserter": {
+   "builds": "long-handed-inserter",
+   "grams": 20000,
+   "stack": 50
+  },
+  "low-density-structure": {
+   "grams": 5000,
+   "stack": 50
+  },
+  "lubricant-barrel": {
+   "grams": 10000,
+   "stack": 10
+  },
+  "mech-armor": {
+   "grams": 1000000,
+   "stack": 1
+  },
+  "medium-electric-pole": {
+   "builds": "medium-electric-pole",
+   "grams": 20000,
+   "stack": 50
+  },
+  "metallic-asteroid-chunk": {
+   "grams": 100000,
+   "stack": 1
+  },
+  "metallurgic-science-pack": {
+   "grams": 1000,
+   "stack": 200
+  },
+  "military-science-pack": {
+   "grams": 1000,
+   "stack": 200
+  },
+  "modular-armor": {
+   "grams": 1000000,
+   "stack": 1
+  },
+  "night-vision-equipment": {
+   "grams": 50000,
+   "stack": 20
+  },
+  "no-item": {
+   "grams": 100,
+   "stack": 1
+  },
+  "nuclear-fuel": {
+   "fuel_mj": 1210,
+   "grams": 100000,
+   "stack": 1
+  },
+  "nuclear-reactor": {
+   "builds": "nuclear-reactor",
+   "grams": 1000000,
+   "stack": 10
+  },
+  "nutrients": {
+   "fuel_mj": 2,
+   "grams": 500,
+   "stack": 100
+  },
+  "offshore-pump": {
+   "builds": "offshore-pump",
+   "grams": 50000,
+   "stack": 20
+  },
+  "oil-refinery": {
+   "builds": "oil-refinery",
+   "grams": 100000,
+   "stack": 10
+  },
+  "one-way-valve": {
+   "builds": "one-way-valve",
+   "grams": 100,
+   "stack": 10
+  },
+  "overflow-valve": {
+   "builds": "overflow-valve",
+   "grams": 100,
+   "stack": 10
+  },
+  "overgrowth-jellynut-soil": {
+   "grams": 67250,
+   "stack": 100
+  },
+  "overgrowth-yumako-soil": {
+   "grams": 67250,
+   "stack": 100
+  },
+  "oxide-asteroid-chunk": {
+   "grams": 100000,
+   "stack": 1
+  },
+  "parameter-0": {
+   "grams": 100,
+   "stack": 1
+  },
+  "parameter-1": {
+   "grams": 100,
+   "stack": 1
+  },
+  "parameter-2": {
+   "grams": 100,
+   "stack": 1
+  },
+  "parameter-3": {
+   "grams": 100,
+   "stack": 1
+  },
+  "parameter-4": {
+   "grams": 100,
+   "stack": 1
+  },
+  "parameter-5": {
+   "grams": 100,
+   "stack": 1
+  },
+  "parameter-6": {
+   "grams": 100,
+   "stack": 1
+  },
+  "parameter-7": {
+   "grams": 100,
+   "stack": 1
+  },
+  "parameter-8": {
+   "grams": 100,
+   "stack": 1
+  },
+  "parameter-9": {
+   "grams": 100,
+   "stack": 1
+  },
+  "passive-provider-chest": {
+   "builds": "passive-provider-chest",
+   "grams": 20000,
+   "stack": 50
+  },
+  "pentapod-egg": {
+   "fuel_mj": 5,
+   "grams": 5000,
+   "stack": 20
+  },
+  "personal-laser-defense-equipment": {
+   "grams": 200000,
+   "stack": 20
+  },
+  "personal-roboport-equipment": {
+   "grams": 106250,
+   "stack": 20
+  },
+  "personal-roboport-mk2-equipment": {
+   "grams": 373958,
+   "stack": 20
+  },
+  "petroleum-gas-barrel": {
+   "grams": 10000,
+   "stack": 10
+  },
+  "piercing-rounds-magazine": {
+   "grams": 20000,
+   "stack": 100
+  },
+  "piercing-shotgun-shell": {
+   "grams": 20000,
+   "stack": 100
+  },
+  "pipe": {
+   "builds": "pipe",
+   "grams": 5000,
+   "stack": 100
+  },
+  "pipe-to-ground": {
+   "builds": "pipe-to-ground",
+   "grams": 20000,
+   "stack": 50
+  },
+  "pistol": {
+   "grams": 100,
+   "stack": 5
+  },
+  "plastic-bar": {
+   "grams": 500,
+   "stack": 100
+  },
+  "poison-capsule": {
+   "grams": 10000,
+   "stack": 100
+  },
+  "power-armor": {
+   "grams": 1000000,
+   "stack": 1
+  },
+  "power-armor-mk2": {
+   "grams": 1000000,
+   "stack": 1
+  },
+  "power-switch": {
+   "builds": "power-switch",
+   "grams": 100000,
+   "stack": 10
+  },
+  "processing-unit": {
+   "grams": 3333.3333282470703,
+   "stack": 100
+  },
+  "production-science-pack": {
+   "grams": 1000,
+   "stack": 200
+  },
+  "productivity-module": {
+   "grams": 20000,
+   "stack": 50
+  },
+  "productivity-module-2": {
+   "grams": 20000,
+   "stack": 50
+  },
+  "productivity-module-3": {
+   "grams": 20000,
+   "stack": 50
+  },
+  "programmable-speaker": {
+   "builds": "programmable-speaker",
+   "grams": 100000,
+   "stack": 10
+  },
+  "promethium-asteroid-chunk": {
+   "grams": 100000,
+   "stack": 1
+  },
+  "promethium-science-pack": {
+   "grams": 1000,
+   "stack": 200
+  },
+  "proxy-container": {
+   "builds": "proxy-container",
+   "grams": 100,
+   "stack": 10
+  },
+  "pump": {
+   "builds": "pump",
+   "grams": 20000,
+   "stack": 50
+  },
+  "pumpjack": {
+   "builds": "pumpjack",
+   "grams": 50000,
+   "stack": 20
+  },
+  "quality-module": {
+   "grams": 20000,
+   "stack": 50
+  },
+  "quality-module-2": {
+   "grams": 20000,
+   "stack": 50
+  },
+  "quality-module-3": {
+   "grams": 20000,
+   "stack": 50
+  },
+  "quantum-processor": {
+   "grams": 5000,
+   "stack": 100
+  },
+  "radar": {
+   "builds": "radar",
+   "grams": 20000,
+   "stack": 50
+  },
+  "rail": {
+   "builds": "straight-rail",
+   "grams": 10000,
+   "stack": 100
+  },
+  "rail-chain-signal": {
+   "builds": "rail-chain-signal",
+   "grams": 20000,
+   "stack": 50
+  },
+  "rail-ramp": {
+   "builds": "rail-ramp",
+   "grams": 500000,
+   "stack": 10
+  },
+  "rail-signal": {
+   "builds": "rail-signal",
+   "grams": 20000,
+   "stack": 50
+  },
+  "rail-support": {
+   "builds": "rail-support",
+   "grams": 200000,
+   "stack": 20
+  },
+  "railgun": {
+   "grams": 1000000,
+   "stack": 1
+  },
+  "railgun-ammo": {
+   "grams": 200000,
+   "stack": 10
+  },
+  "railgun-turret": {
+   "builds": "railgun-turret",
+   "grams": 1000000,
+   "stack": 10
+  },
+  "raw-fish": {
+   "grams": 3333.3333282470703,
+   "stack": 100
+  },
+  "recycler": {
+   "builds": "recycler",
+   "grams": 100000,
+   "stack": 20
+  },
+  "red-wire": {
+   "grams": 0,
+   "stack": 1
+  },
+  "refined-concrete": {
+   "grams": 10000,
+   "stack": 100
+  },
+  "refined-hazard-concrete": {
+   "grams": 10000,
+   "stack": 100
+  },
+  "repair-pack": {
+   "grams": 10000,
+   "stack": 100
+  },
+  "requester-chest": {
+   "builds": "requester-chest",
+   "grams": 20000,
+   "stack": 50
+  },
+  "roboport": {
+   "builds": "roboport",
+   "grams": 100000,
+   "stack": 10
+  },
+  "rocket": {
+   "grams": 40000,
+   "stack": 100
+  },
+  "rocket-fuel": {
+   "fuel_mj": 100,
+   "grams": 10000,
+   "stack": 20
+  },
+  "rocket-launcher": {
+   "grams": 200000,
+   "stack": 5
+  },
+  "rocket-part": {
+   "grams": 20000,
+   "stack": 5
+  },
+  "rocket-silo": {
+   "builds": "rocket-silo",
+   "grams": 10000000,
+   "stack": 1
+  },
+  "rocket-turret": {
+   "builds": "rocket-turret",
+   "grams": 100000,
+   "stack": 10
+  },
+  "science": {
+   "grams": 100,
+   "stack": 1
+  },
+  "scrap": {
+   "grams": 2000,
+   "stack": 50
+  },
+  "selection-tool": {
+   "grams": 100,
+   "stack": 1
+  },
+  "selector-combinator": {
+   "builds": "selector-combinator",
+   "grams": 20000,
+   "stack": 50
+  },
+  "shotgun": {
+   "grams": 200000,
+   "stack": 5
+  },
+  "shotgun-shell": {
+   "grams": 10000,
+   "stack": 100
+  },
+  "simple-entity-with-force": {
+   "builds": "simple-entity-with-force",
+   "grams": 100,
+   "stack": 50
+  },
+  "simple-entity-with-owner": {
+   "builds": "simple-entity-with-owner",
+   "grams": 100,
+   "stack": 50
+  },
+  "slowdown-capsule": {
+   "grams": 10000,
+   "stack": 100
+  },
+  "small-electric-pole": {
+   "builds": "small-electric-pole",
+   "grams": 20000,
+   "stack": 50
+  },
+  "small-lamp": {
+   "builds": "small-lamp",
+   "grams": 20000,
+   "stack": 50
+  },
+  "solar-panel": {
+   "builds": "solar-panel",
+   "grams": 20000,
+   "stack": 50
+  },
+  "solar-panel-equipment": {
+   "grams": 50000,
+   "stack": 20
+  },
+  "solid-fuel": {
+   "fuel_mj": 12,
+   "grams": 1000,
+   "stack": 50
+  },
+  "space-platform-foundation": {
+   "grams": 20000,
+   "stack": 100
+  },
+  "space-platform-hub": {
+   "builds": "space-platform-hub",
+   "grams": 1000000,
+   "stack": 1
+  },
+  "space-platform-starter-pack": {
+   "grams": 1000000,
+   "stack": 1
+  },
+  "space-science-pack": {
+   "grams": 1000,
+   "stack": 200
+  },
+  "speed-module": {
+   "grams": 20000,
+   "stack": 50
+  },
+  "speed-module-2": {
+   "grams": 20000,
+   "stack": 50
+  },
+  "speed-module-3": {
+   "grams": 20000,
+   "stack": 50
+  },
+  "spidertron": {
+   "builds": "spidertron",
+   "grams": 1000000,
+   "stack": 1
+  },
+  "spidertron-remote": {
+   "grams": 0,
+   "stack": 1
+  },
+  "spidertron-rocket-launcher-1": {
+   "grams": 100,
+   "stack": 1
+  },
+  "spidertron-rocket-launcher-2": {
+   "grams": 100,
+   "stack": 1
+  },
+  "spidertron-rocket-launcher-3": {
+   "grams": 100,
+   "stack": 1
+  },
+  "spidertron-rocket-launcher-4": {
+   "grams": 100,
+   "stack": 1
+  },
+  "splitter": {
+   "builds": "splitter",
+   "grams": 20000,
+   "stack": 50
+  },
+  "spoilage": {
+   "fuel_mj": 0.25,
+   "grams": 500,
+   "stack": 200
+  },
+  "stack-inserter": {
+   "builds": "stack-inserter",
+   "grams": 20000,
+   "stack": 50
+  },
+  "steam-engine": {
+   "builds": "steam-engine",
+   "grams": 100000,
+   "stack": 10
+  },
+  "steam-turbine": {
+   "builds": "steam-turbine",
+   "grams": 100000,
+   "stack": 10
+  },
+  "steel-chest": {
+   "builds": "steel-chest",
+   "grams": 20000,
+   "stack": 50
+  },
+  "steel-furnace": {
+   "builds": "steel-furnace",
+   "grams": 20000,
+   "stack": 50
+  },
+  "steel-plate": {
+   "grams": 2500,
+   "stack": 100
+  },
+  "stone": {
+   "grams": 2000,
+   "stack": 50
+  },
+  "stone-brick": {
+   "grams": 2000,
+   "stack": 100
+  },
+  "stone-furnace": {
+   "builds": "stone-furnace",
+   "grams": 20000,
+   "stack": 50
+  },
+  "stone-wall": {
+   "builds": "stone-wall",
+   "grams": 10000,
+   "stack": 100
+  },
+  "storage-chest": {
+   "builds": "storage-chest",
+   "grams": 20000,
+   "stack": 50
+  },
+  "storage-tank": {
+   "builds": "storage-tank",
+   "grams": 20000,
+   "stack": 50
+  },
+  "submachine-gun": {
+   "grams": 200000,
+   "stack": 5
+  },
+  "substation": {
+   "builds": "substation",
+   "grams": 20000,
+   "stack": 50
+  },
+  "sulfur": {
+   "grams": 1000,
+   "stack": 50
+  },
+  "sulfuric-acid-barrel": {
+   "grams": 10000,
+   "stack": 10
+  },
+  "supercapacitor": {
+   "grams": 2000,
+   "stack": 100
+  },
+  "superconductor": {
+   "grams": 1000,
+   "stack": 200
+  },
+  "tank": {
+   "builds": "tank",
+   "grams": 1000000,
+   "stack": 1
+  },
+  "tank-cannon": {
+   "grams": 100,
+   "stack": 1
+  },
+  "tank-flamethrower": {
+   "grams": 100,
+   "stack": 1
+  },
+  "tank-machine-gun": {
+   "grams": 100,
+   "stack": 1
+  },
+  "tesla-ammo": {
+   "grams": 10000,
+   "stack": 100
+  },
+  "tesla-turret": {
+   "builds": "tesla-turret",
+   "grams": 100000,
+   "stack": 10
+  },
+  "teslagun": {
+   "grams": 200000,
+   "stack": 5
+  },
+  "thruster": {
+   "builds": "thruster",
+   "grams": 200000,
+   "stack": 10
+  },
+  "toolbelt-equipment": {
+   "grams": 50000,
+   "stack": 20
+  },
+  "top-up-valve": {
+   "builds": "top-up-valve",
+   "grams": 100,
+   "stack": 10
+  },
+  "train-stop": {
+   "builds": "train-stop",
+   "grams": 100000,
+   "stack": 10
+  },
+  "transport-belt": {
+   "builds": "transport-belt",
+   "grams": 10000,
+   "stack": 100
+  },
+  "tree-seed": {
+   "builds": "tree-plant",
+   "fuel_mj": 0.1,
+   "grams": 10000,
+   "stack": 10
+  },
+  "tungsten-carbide": {
+   "grams": 2000,
+   "stack": 50
+  },
+  "tungsten-ore": {
+   "grams": 10000,
+   "stack": 50
+  },
+  "tungsten-plate": {
+   "grams": 4000,
+   "stack": 50
+  },
+  "turbo-loader": {
+   "builds": "turbo-loader",
+   "grams": 100,
+   "stack": 50
+  },
+  "turbo-splitter": {
+   "builds": "turbo-splitter",
+   "grams": 40000,
+   "stack": 50
+  },
+  "turbo-transport-belt": {
+   "builds": "turbo-transport-belt",
+   "grams": 20000,
+   "stack": 100
+  },
+  "turbo-underground-belt": {
+   "builds": "turbo-underground-belt",
+   "grams": 40000,
+   "stack": 50
+  },
+  "underground-belt": {
+   "builds": "underground-belt",
+   "grams": 20000,
+   "stack": 50
+  },
+  "upgrade-planner": {
+   "grams": 100,
+   "stack": 1
+  },
+  "uranium-235": {
+   "grams": 50000,
+   "stack": 100
+  },
+  "uranium-238": {
+   "grams": 50000,
+   "stack": 100
+  },
+  "uranium-cannon-shell": {
+   "grams": 40000,
+   "stack": 100
+  },
+  "uranium-fuel-cell": {
+   "fuel_mj": 8000,
+   "grams": 100000,
+   "stack": 50
+  },
+  "uranium-ore": {
+   "grams": 5000,
+   "stack": 50
+  },
+  "uranium-rounds-magazine": {
+   "grams": 40000,
+   "stack": 100
+  },
+  "utility-science-pack": {
+   "grams": 1000,
+   "stack": 200
+  },
+  "vehicle-machine-gun": {
+   "grams": 100,
+   "stack": 1
+  },
+  "water-barrel": {
+   "grams": 10000,
+   "stack": 10
+  },
+  "wood": {
+   "fuel_mj": 2,
+   "grams": 2000,
+   "stack": 100
+  },
+  "wooden-chest": {
+   "builds": "wooden-chest",
+   "grams": 20000,
+   "stack": 50
+  },
+  "yumako": {
+   "fuel_mj": 2,
+   "grams": 1000,
+   "stack": 50
+  },
+  "yumako-mash": {
+   "fuel_mj": 1,
+   "grams": 500,
+   "stack": 100
+  },
+  "yumako-seed": {
+   "builds": "yumako-tree",
+   "fuel_mj": 4,
+   "grams": 10000,
+   "stack": 10
+  }
+ },
+ "locations": {
+  "aquilo": {
+   "asteroids": [
+    "big-carbonic-asteroid",
+    "big-metallic-asteroid",
+    "big-oxide-asteroid",
+    "carbonic-asteroid-chunk",
+    "metallic-asteroid-chunk",
+    "oxide-asteroid-chunk"
+   ],
+   "day_ticks": 72000,
+   "daylight": [
+    0.25,
+    0.45,
+    0.55,
+    0.75
+   ],
+   "solar_pct": 1,
+   "space_solar_pct": 60
+  },
+  "fulgora": {
+   "asteroids": [
+    "carbonic-asteroid-chunk",
+    "medium-carbonic-asteroid",
+    "medium-metallic-asteroid",
+    "medium-oxide-asteroid",
+    "metallic-asteroid-chunk",
+    "oxide-asteroid-chunk"
+   ],
+   "day_ticks": 10800,
+   "daylight": [
+    0.25,
+    0.45,
+    0.55,
+    0.75
+   ],
+   "solar_pct": 20,
+   "space_solar_pct": 120
+  },
+  "gleba": {
+   "asteroids": [
+    "carbonic-asteroid-chunk",
+    "medium-carbonic-asteroid",
+    "medium-metallic-asteroid",
+    "medium-oxide-asteroid",
+    "metallic-asteroid-chunk",
+    "oxide-asteroid-chunk"
+   ],
+   "day_ticks": 36000,
+   "daylight": [
+    0.25,
+    0.45,
+    0.55,
+    0.75
+   ],
+   "solar_pct": 50,
+   "space_solar_pct": 200
+  },
+  "nauvis": {
+   "asteroids": [
+    "carbonic-asteroid-chunk",
+    "metallic-asteroid-chunk",
+    "oxide-asteroid-chunk"
+   ],
+   "day_ticks": 25200,
+   "daylight": [
+    0.25,
+    0.45,
+    0.55,
+    0.75
+   ],
+   "solar_pct": 100,
+   "space_solar_pct": 300
+  },
+  "shattered-planet": {
+   "asteroids": [
+    "huge-carbonic-asteroid",
+    "huge-metallic-asteroid",
+    "huge-oxide-asteroid",
+    "huge-promethium-asteroid"
+   ],
+   "space_solar_pct": 1
+  },
+  "solar-system-edge": {
+   "asteroids": [
+    "carbonic-asteroid-chunk",
+    "huge-carbonic-asteroid",
+    "huge-metallic-asteroid",
+    "huge-oxide-asteroid",
+    "metallic-asteroid-chunk",
+    "oxide-asteroid-chunk"
+   ],
+   "space_solar_pct": 1
+  },
+  "vulcanus": {
+   "asteroids": [
+    "carbonic-asteroid-chunk",
+    "medium-carbonic-asteroid",
+    "medium-metallic-asteroid",
+    "medium-oxide-asteroid",
+    "metallic-asteroid-chunk",
+    "oxide-asteroid-chunk"
+   ],
+   "day_ticks": 5400,
+   "daylight": [
+    0.25,
+    0.45,
+    0.55,
+    0.75
+   ],
+   "solar_pct": 400,
+   "space_solar_pct": 600
+  }
+ },
+ "quality": {
+  "epic": 3,
+  "legendary": 5,
+  "normal": 0,
+  "rare": 2,
+  "uncommon": 1
+ },
+ "quality_excluded": [
+  "advanced-oil-processing",
+  "basic-oil-processing",
+  "carbonic-asteroid-reprocessing",
+  "crude-oil-barrel",
+  "empty-crude-oil-barrel",
+  "empty-fluoroketone-cold-barrel",
+  "empty-fluoroketone-hot-barrel",
+  "empty-heavy-oil-barrel",
+  "empty-light-oil-barrel",
+  "empty-lubricant-barrel",
+  "empty-petroleum-gas-barrel",
+  "empty-sulfuric-acid-barrel",
+  "empty-water-barrel",
+  "fish-breeding",
+  "fluoroketone-cold-barrel",
+  "fluoroketone-hot-barrel",
+  "heavy-oil-barrel",
+  "heavy-oil-cracking",
+  "kovarex-enrichment-process",
+  "light-oil-barrel",
+  "light-oil-cracking",
+  "lubricant",
+  "lubricant-barrel",
+  "metallic-asteroid-reprocessing",
+  "nutrients-from-biter-egg",
+  "nutrients-from-fish",
+  "oxide-asteroid-reprocessing",
+  "petroleum-gas-barrel",
+  "steam-condensation",
+  "sulfuric-acid-barrel",
+  "water-barrel"
+ ],
+ "research": {
+  "advanced-asteroid-processing": {
+   "count": 2000,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "agricultural-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "advanced-circuit": {
+   "count": 200,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ]
+   ],
+   "time": 15
+  },
+  "advanced-combinators": {
+   "count": 50,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "advanced-material-processing": {
+   "count": 75,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "advanced-material-processing-2": {
+   "count": 250,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "advanced-oil-processing": {
+   "count": 75,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "artillery": {
+   "count": 1500,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "metallurgic-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "artillery-shell-damage-1": {
+   "count_formula": "2^(L-1)*1000",
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "metallurgic-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "artillery-shell-range-1": {
+   "count_formula": "2^(L-1)*1000",
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "metallurgic-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "artillery-shell-speed-1": {
+   "count_formula": "2^(L-1)*1000",
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "metallurgic-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "asteroid-productivity": {
+   "count_formula": "1.5^L*1000",
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "agricultural-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "asteroid-reprocessing": {
+   "count": 500,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "metallurgic-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "atomic-bomb": {
+   "count": 5000,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ]
+   ],
+   "time": 45
+  },
+  "automated-rail-transportation": {
+   "count": 200,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "automation": {
+   "count": 10,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ]
+   ],
+   "time": 10
+  },
+  "automation-2": {
+   "count": 40,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ]
+   ],
+   "time": 15
+  },
+  "automation-3": {
+   "count": 500,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "automobilism": {
+   "count": 100,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "battery": {
+   "count": 150,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "battery-equipment": {
+   "count": 50,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ]
+   ],
+   "time": 15
+  },
+  "battery-mk2-equipment": {
+   "count": 100,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "battery-mk3-equipment": {
+   "count": 500,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "electromagnetic-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "belt-immunity-equipment": {
+   "count": 50,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ]
+   ],
+   "time": 15
+  },
+  "biolab": {
+   "count": 1000,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "agricultural-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "braking-force-1": {
+   "count": 100,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "braking-force-2": {
+   "count": 200,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "braking-force-3": {
+   "count": 250,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "braking-force-4": {
+   "count": 350,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "braking-force-5": {
+   "count": 450,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ]
+   ],
+   "time": 35
+  },
+  "braking-force-6": {
+   "count": 550,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ]
+   ],
+   "time": 45
+  },
+  "braking-force-7": {
+   "count": 650,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "bulk-inserter": {
+   "count": 150,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "captive-biter-spawner": {
+   "count": 3000,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "metallurgic-science-pack",
+     1
+    ],
+    [
+     "agricultural-science-pack",
+     1
+    ],
+    [
+     "electromagnetic-science-pack",
+     1
+    ],
+    [
+     "cryogenic-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "captivity": {
+   "count": 1000,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "agricultural-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "carbon-fiber": {
+   "count": 500,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "agricultural-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "chemical-science-pack": {
+   "count": 75,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ]
+   ],
+   "time": 10
+  },
+  "circuit-network": {
+   "count": 100,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ]
+   ],
+   "time": 15
+  },
+  "cliff-explosives": {
+   "count": 500,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "metallurgic-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "coal-liquefaction": {
+   "count": 500,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "metallurgic-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "concrete": {
+   "count": 250,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "construction-robotics": {
+   "count": 100,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "defender": {
+   "count": 100,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "destroyer": {
+   "count": 300,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "discharge-defense-equipment": {
+   "count": 100,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "distractor": {
+   "count": 200,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "effect-transmission": {
+   "count": 75,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "efficiency-module": {
+   "count": 50,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "efficiency-module-2": {
+   "count": 200,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "efficiency-module-3": {
+   "count": 300,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "agricultural-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "electric-energy-accumulators": {
+   "count": 150,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "electric-energy-distribution-1": {
+   "count": 120,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "electric-energy-distribution-2": {
+   "count": 100,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ]
+   ],
+   "time": 45
+  },
+  "electric-engine": {
+   "count": 50,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "electric-mining-drill": {
+   "count": 25,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ]
+   ],
+   "time": 10
+  },
+  "electric-weapons-damage-1": {
+   "count": 250,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "electric-weapons-damage-2": {
+   "count": 500,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "electric-weapons-damage-3": {
+   "count": 1000,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "electromagnetic-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "electric-weapons-damage-4": {
+   "count_formula": "2^(L-3)*1000",
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "electromagnetic-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "elevated-rail": {
+   "count": 100,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "energy-shield-equipment": {
+   "count": 150,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ]
+   ],
+   "time": 15
+  },
+  "energy-shield-mk2-equipment": {
+   "count": 750,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ],
+    [
+     "electromagnetic-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "engine": {
+   "count": 100,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ]
+   ],
+   "time": 15
+  },
+  "epic-quality": {
+   "count": 5000,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "agricultural-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "exoskeleton-equipment": {
+   "count": 50,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "explosive-rocketry": {
+   "count": 100,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "explosives": {
+   "count": 100,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ]
+   ],
+   "time": 15
+  },
+  "fast-inserter": {
+   "count": 30,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ]
+   ],
+   "time": 15
+  },
+  "fish-breeding": {
+   "count": 500,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "agricultural-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "fission-reactor-equipment": {
+   "count": 200,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "flamethrower": {
+   "count": 50,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "flammables": {
+   "count": 50,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "fluid-handling": {
+   "count": 50,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ]
+   ],
+   "time": 15
+  },
+  "fluid-wagon": {
+   "count": 200,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "follower-robot-count-1": {
+   "count": 100,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "follower-robot-count-2": {
+   "count": 200,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "follower-robot-count-3": {
+   "count": 300,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "follower-robot-count-4": {
+   "count": 400,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "follower-robot-count-5": {
+   "count_formula": "1000*(L-4)",
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "foundation": {
+   "count": 2000,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "metallurgic-science-pack",
+     1
+    ],
+    [
+     "agricultural-science-pack",
+     1
+    ],
+    [
+     "electromagnetic-science-pack",
+     1
+    ],
+    [
+     "cryogenic-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "fusion-reactor": {
+   "count": 2000,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "metallurgic-science-pack",
+     1
+    ],
+    [
+     "agricultural-science-pack",
+     1
+    ],
+    [
+     "electromagnetic-science-pack",
+     1
+    ],
+    [
+     "cryogenic-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "fusion-reactor-equipment": {
+   "count": 1000,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "metallurgic-science-pack",
+     1
+    ],
+    [
+     "agricultural-science-pack",
+     1
+    ],
+    [
+     "electromagnetic-science-pack",
+     1
+    ],
+    [
+     "cryogenic-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "gate": {
+   "count": 100,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "gun-turret": {
+   "count": 10,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ]
+   ],
+   "time": 10
+  },
+  "health": {
+   "count_formula": "2^L*50",
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "agricultural-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "heavy-armor": {
+   "count": 30,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "inserter-capacity-bonus-1": {
+   "count": 200,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "inserter-capacity-bonus-2": {
+   "count": 250,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "inserter-capacity-bonus-3": {
+   "count": 250,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "inserter-capacity-bonus-4": {
+   "count": 250,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "inserter-capacity-bonus-5": {
+   "count": 300,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "inserter-capacity-bonus-6": {
+   "count": 400,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "inserter-capacity-bonus-7": {
+   "count": 600,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "kovarex-enrichment-process": {
+   "count": 1000,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "lamp": {
+   "count": 10,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ]
+   ],
+   "time": 15
+  },
+  "land-mine": {
+   "count": 100,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "landfill": {
+   "count": 50,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "landing-pad-unloading-bay": {
+   "count": 750,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "laser": {
+   "count": 100,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "laser-shooting-speed-1": {
+   "count": 50,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "laser-shooting-speed-2": {
+   "count": 100,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "laser-shooting-speed-3": {
+   "count": 200,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "laser-shooting-speed-4": {
+   "count": 200,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "laser-shooting-speed-5": {
+   "count": 200,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "laser-shooting-speed-6": {
+   "count": 350,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "laser-shooting-speed-7": {
+   "count": 450,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "laser-turret": {
+   "count": 150,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "laser-weapons-damage-1": {
+   "count": 100,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "laser-weapons-damage-2": {
+   "count": 200,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "laser-weapons-damage-3": {
+   "count": 300,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "laser-weapons-damage-4": {
+   "count": 400,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "laser-weapons-damage-5": {
+   "count": 500,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "laser-weapons-damage-6": {
+   "count": 600,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "laser-weapons-damage-7": {
+   "count_formula": "2^(L-7)*1000",
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "legendary-quality": {
+   "count": 5000,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "metallurgic-science-pack",
+     1
+    ],
+    [
+     "agricultural-science-pack",
+     1
+    ],
+    [
+     "electromagnetic-science-pack",
+     1
+    ],
+    [
+     "cryogenic-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "lightning-collector": {
+   "count": 1000,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "electromagnetic-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "logistic-robotics": {
+   "count": 250,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "logistic-science-pack": {
+   "count": 75,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ]
+   ],
+   "time": 5
+  },
+  "logistic-system": {
+   "count": 500,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "logistics": {
+   "count": 20,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ]
+   ],
+   "time": 15
+  },
+  "logistics-2": {
+   "count": 200,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "logistics-3": {
+   "count": 300,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ]
+   ],
+   "time": 15
+  },
+  "low-density-structure": {
+   "count": 300,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ]
+   ],
+   "time": 45
+  },
+  "low-density-structure-productivity": {
+   "count_formula": "1.5^L*1000",
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ],
+    [
+     "metallurgic-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "lubricant": {
+   "count": 50,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "mech-armor": {
+   "count": 5000,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "electromagnetic-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "military": {
+   "count": 10,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ]
+   ],
+   "time": 15
+  },
+  "military-2": {
+   "count": 20,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ]
+   ],
+   "time": 15
+  },
+  "military-3": {
+   "count": 100,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "military-4": {
+   "count": 150,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ]
+   ],
+   "time": 45
+  },
+  "military-science-pack": {
+   "count": 30,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ]
+   ],
+   "time": 15
+  },
+  "mining-productivity-1": {
+   "count": 250,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "mining-productivity-2": {
+   "count": 500,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "mining-productivity-3": {
+   "count_formula": "1000*(L - 2)",
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "modular-armor": {
+   "count": 100,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "modules": {
+   "count": 100,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "night-vision-equipment": {
+   "count": 50,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ]
+   ],
+   "time": 15
+  },
+  "nuclear-fuel-reprocessing": {
+   "count": 50,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "nuclear-power": {
+   "count": 800,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "oil-gathering": {
+   "count": 100,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "overgrowth-soil": {
+   "count": 2000,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "agricultural-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "personal-laser-defense-equipment": {
+   "count": 100,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "personal-roboport-equipment": {
+   "count": 50,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "personal-roboport-mk2-equipment": {
+   "count": 750,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "electromagnetic-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "physical-projectile-damage-1": {
+   "count": 100,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "physical-projectile-damage-2": {
+   "count": 200,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "physical-projectile-damage-3": {
+   "count": 300,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "physical-projectile-damage-4": {
+   "count": 400,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "physical-projectile-damage-5": {
+   "count": 500,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "physical-projectile-damage-6": {
+   "count": 600,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "physical-projectile-damage-7": {
+   "count_formula": "2^(L-7)*1000",
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "planet-discovery-aquilo": {
+   "count": 3000,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "metallurgic-science-pack",
+     1
+    ],
+    [
+     "agricultural-science-pack",
+     1
+    ],
+    [
+     "electromagnetic-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "planet-discovery-fulgora": {
+   "count": 1000,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "planet-discovery-gleba": {
+   "count": 1000,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "planet-discovery-vulcanus": {
+   "count": 1000,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "plastic-bar-productivity": {
+   "count_formula": "1.5^L*1000",
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ],
+    [
+     "agricultural-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "plastics": {
+   "count": 200,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "power-armor": {
+   "count": 200,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "power-armor-mk2": {
+   "count": 400,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "processing-unit": {
+   "count": 300,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "processing-unit-productivity": {
+   "count_formula": "1.5^L*1000",
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ],
+    [
+     "electromagnetic-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "production-science-pack": {
+   "count": 100,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "productivity-module": {
+   "count": 50,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "productivity-module-2": {
+   "count": 200,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "productivity-module-3": {
+   "count": 300,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "agricultural-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "promethium-science-pack": {
+   "count": 1000,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "metallurgic-science-pack",
+     1
+    ],
+    [
+     "agricultural-science-pack",
+     1
+    ],
+    [
+     "electromagnetic-science-pack",
+     1
+    ],
+    [
+     "cryogenic-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "quality-module": {
+   "count": 500,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "quality-module-2": {
+   "count": 500,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "quality-module-3": {
+   "count": 2000,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "electromagnetic-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "quantum-processor": {
+   "count": 500,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "metallurgic-science-pack",
+     1
+    ],
+    [
+     "agricultural-science-pack",
+     1
+    ],
+    [
+     "electromagnetic-science-pack",
+     1
+    ],
+    [
+     "cryogenic-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "radar": {
+   "count": 20,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ]
+   ],
+   "time": 10
+  },
+  "rail-support-foundations": {
+   "count": 2000,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "metallurgic-science-pack",
+     1
+    ],
+    [
+     "electromagnetic-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "railgun": {
+   "count": 2000,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "metallurgic-science-pack",
+     1
+    ],
+    [
+     "electromagnetic-science-pack",
+     1
+    ],
+    [
+     "agricultural-science-pack",
+     1
+    ],
+    [
+     "cryogenic-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "railgun-damage-1": {
+   "count_formula": "2^(L-1)*1000",
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "metallurgic-science-pack",
+     1
+    ],
+    [
+     "agricultural-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "railgun-shooting-speed-1": {
+   "count_formula": "2^(L-1)*1000",
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "electromagnetic-science-pack",
+     1
+    ],
+    [
+     "cryogenic-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "railway": {
+   "count": 75,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "refined-flammables-1": {
+   "count": 100,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "refined-flammables-2": {
+   "count": 200,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "refined-flammables-3": {
+   "count": 300,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "refined-flammables-4": {
+   "count": 400,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "refined-flammables-5": {
+   "count": 500,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "refined-flammables-6": {
+   "count": 600,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "refined-flammables-7": {
+   "count_formula": "2^(L-7)*1000",
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "agricultural-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "repair-pack": {
+   "count": 25,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ]
+   ],
+   "time": 10
+  },
+  "research-productivity": {
+   "count_formula": "1.2^L*1000",
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "metallurgic-science-pack",
+     1
+    ],
+    [
+     "electromagnetic-science-pack",
+     1
+    ],
+    [
+     "agricultural-science-pack",
+     1
+    ],
+    [
+     "cryogenic-science-pack",
+     1
+    ],
+    [
+     "promethium-science-pack",
+     1
+    ]
+   ],
+   "time": 120
+  },
+  "research-speed-1": {
+   "count": 100,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "research-speed-2": {
+   "count": 200,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "research-speed-3": {
+   "count": 250,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "research-speed-4": {
+   "count": 500,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "research-speed-5": {
+   "count": 500,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "research-speed-6": {
+   "count": 500,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "robotics": {
+   "count": 75,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "rocket-fuel": {
+   "count": 300,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ]
+   ],
+   "time": 45
+  },
+  "rocket-fuel-productivity": {
+   "count_formula": "1.5^L*1000",
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ],
+    [
+     "agricultural-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "rocket-part-productivity": {
+   "count_formula": "1.5^L*2000",
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ],
+    [
+     "cryogenic-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "rocket-silo": {
+   "count": 1000,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "rocket-turret": {
+   "count": 1000,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "agricultural-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "rocketry": {
+   "count": 120,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ]
+   ],
+   "time": 15
+  },
+  "scrap-recycling-productivity": {
+   "count_formula": "1.5^L*500",
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ],
+    [
+     "electromagnetic-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "solar-energy": {
+   "count": 250,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "solar-panel-equipment": {
+   "count": 100,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ]
+   ],
+   "time": 15
+  },
+  "space-platform-thruster": {
+   "count": 500,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "speed-module": {
+   "count": 50,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "speed-module-2": {
+   "count": 200,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "speed-module-3": {
+   "count": 2000,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "metallurgic-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "spidertron": {
+   "count": 2500,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "agricultural-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "stack-inserter": {
+   "count": 1000,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "agricultural-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "steel-plate-productivity": {
+   "count_formula": "1.5^L*1000",
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "steel-processing": {
+   "count": 50,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ]
+   ],
+   "time": 5
+  },
+  "stellar-discovery-solar-system-edge": {
+   "count": 1000,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "metallurgic-science-pack",
+     1
+    ],
+    [
+     "agricultural-science-pack",
+     1
+    ],
+    [
+     "electromagnetic-science-pack",
+     1
+    ],
+    [
+     "cryogenic-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "stone-wall": {
+   "count": 10,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ]
+   ],
+   "time": 10
+  },
+  "stronger-explosives-1": {
+   "count": 100,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "stronger-explosives-2": {
+   "count": 200,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "stronger-explosives-3": {
+   "count": 300,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "stronger-explosives-4": {
+   "count": 400,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "stronger-explosives-5": {
+   "count": 500,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "stronger-explosives-6": {
+   "count": 600,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "stronger-explosives-7": {
+   "count_formula": "2^(L-7)*1000",
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "agricultural-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "sulfur-processing": {
+   "count": 150,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "tank": {
+   "count": 250,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "tesla-weapons": {
+   "count": 1500,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "electromagnetic-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "toolbelt": {
+   "count": 100,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "toolbelt-equipment": {
+   "count": 300,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "agricultural-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "transport-belt-capacity-1": {
+   "count": 2000,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "agricultural-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "transport-belt-capacity-2": {
+   "count": 3000,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "agricultural-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "tree-seeding": {
+   "count": 50,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "agricultural-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "turbo-transport-belt": {
+   "count": 500,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "metallurgic-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "uranium-ammo": {
+   "count": 1000,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ]
+   ],
+   "time": 45
+  },
+  "uranium-mining": {
+   "count": 100,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "utility-science-pack": {
+   "count": 100,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "weapon-shooting-speed-1": {
+   "count": 100,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "weapon-shooting-speed-2": {
+   "count": 200,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "weapon-shooting-speed-3": {
+   "count": 300,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "weapon-shooting-speed-4": {
+   "count": 400,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "weapon-shooting-speed-5": {
+   "count": 500,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "weapon-shooting-speed-6": {
+   "count": 600,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "military-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "worker-robots-speed-1": {
+   "count": 50,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "worker-robots-speed-2": {
+   "count": 100,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "worker-robots-speed-3": {
+   "count": 150,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "worker-robots-speed-4": {
+   "count": 250,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "worker-robots-speed-5": {
+   "count": 500,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "worker-robots-speed-6": {
+   "count": 1000,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "worker-robots-speed-7": {
+   "count_formula": "2^(L-6)*1000",
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ],
+    [
+     "space-science-pack",
+     1
+    ],
+    [
+     "electromagnetic-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "worker-robots-storage-1": {
+   "count": 200,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ]
+   ],
+   "time": 30
+  },
+  "worker-robots-storage-2": {
+   "count": 300,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  },
+  "worker-robots-storage-3": {
+   "count": 450,
+   "ingredients": [
+    [
+     "automation-science-pack",
+     1
+    ],
+    [
+     "logistic-science-pack",
+     1
+    ],
+    [
+     "chemical-science-pack",
+     1
+    ],
+    [
+     "production-science-pack",
+     1
+    ],
+    [
+     "utility-science-pack",
+     1
+    ]
+   ],
+   "time": 60
+  }
+ },
+ "routes": [
+  {
+   "asteroids": [
+    "carbonic-asteroid-chunk",
+    "medium-carbonic-asteroid",
+    "medium-metallic-asteroid",
+    "medium-oxide-asteroid",
+    "metallic-asteroid-chunk",
+    "oxide-asteroid-chunk"
+   ],
+   "end": "vulcanus",
+   "km": 15000,
+   "start": "nauvis"
+  },
+  {
+   "asteroids": [
+    "carbonic-asteroid-chunk",
+    "medium-carbonic-asteroid",
+    "medium-metallic-asteroid",
+    "medium-oxide-asteroid",
+    "metallic-asteroid-chunk",
+    "oxide-asteroid-chunk"
+   ],
+   "end": "gleba",
+   "km": 15000,
+   "start": "nauvis"
+  },
+  {
+   "asteroids": [
+    "carbonic-asteroid-chunk",
+    "medium-carbonic-asteroid",
+    "medium-metallic-asteroid",
+    "medium-oxide-asteroid",
+    "metallic-asteroid-chunk",
+    "oxide-asteroid-chunk"
+   ],
+   "end": "fulgora",
+   "km": 15000,
+   "start": "nauvis"
+  },
+  {
+   "asteroids": [
+    "carbonic-asteroid-chunk",
+    "medium-carbonic-asteroid",
+    "medium-metallic-asteroid",
+    "medium-oxide-asteroid",
+    "metallic-asteroid-chunk",
+    "oxide-asteroid-chunk"
+   ],
+   "end": "gleba",
+   "km": 15000,
+   "start": "vulcanus"
+  },
+  {
+   "asteroids": [
+    "carbonic-asteroid-chunk",
+    "medium-carbonic-asteroid",
+    "medium-metallic-asteroid",
+    "medium-oxide-asteroid",
+    "metallic-asteroid-chunk",
+    "oxide-asteroid-chunk"
+   ],
+   "end": "fulgora",
+   "km": 15000,
+   "start": "gleba"
+  },
+  {
+   "asteroids": [
+    "big-carbonic-asteroid",
+    "big-metallic-asteroid",
+    "big-oxide-asteroid",
+    "carbonic-asteroid-chunk",
+    "medium-carbonic-asteroid",
+    "medium-metallic-asteroid",
+    "medium-oxide-asteroid",
+    "metallic-asteroid-chunk",
+    "oxide-asteroid-chunk"
+   ],
+   "end": "aquilo",
+   "km": 30000,
+   "start": "gleba"
+  },
+  {
+   "asteroids": [
+    "big-carbonic-asteroid",
+    "big-metallic-asteroid",
+    "big-oxide-asteroid",
+    "carbonic-asteroid-chunk",
+    "medium-carbonic-asteroid",
+    "medium-metallic-asteroid",
+    "medium-oxide-asteroid",
+    "metallic-asteroid-chunk",
+    "oxide-asteroid-chunk"
+   ],
+   "end": "aquilo",
+   "km": 30000,
+   "start": "fulgora"
+  },
+  {
+   "asteroids": [
+    "big-carbonic-asteroid",
+    "big-metallic-asteroid",
+    "big-oxide-asteroid",
+    "carbonic-asteroid-chunk",
+    "huge-carbonic-asteroid",
+    "huge-metallic-asteroid",
+    "huge-oxide-asteroid",
+    "metallic-asteroid-chunk",
+    "oxide-asteroid-chunk"
+   ],
+   "end": "solar-system-edge",
+   "km": 100000,
+   "start": "aquilo"
+  },
+  {
+   "asteroids": [
+    "huge-carbonic-asteroid",
+    "huge-metallic-asteroid",
+    "huge-oxide-asteroid",
+    "huge-promethium-asteroid"
+   ],
+   "end": "shattered-planet",
+   "km": 4000000,
+   "start": "solar-system-edge"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+  "colony": {
+    "cargo-landing-pad": 1,
+    "heat-pipe": 200,
+    "heating-tower": 6,
+    "heat-exchanger": 2,
+    "steam-turbine": 2,
+    "solar-panel": 12,
+    "accumulator": 10,
+    "chemical-plant": 8,
+    "steel-furnace": 2,
+    "storage-tank": 4,
+    "pumpjack": 3,
+    "offshore-pump": 3,
+    "pipe-to-ground": 100,
+    "pipe": 100,
+    "fast-inserter": 50,
+    "steel-chest": 40,
+    "assembling-machine-2": 4,
+    "small-electric-pole": 50,
+    "medium-electric-pole": 50,
+    "substation": 10,
+    "rocket-fuel": 240,
+    "solid-fuel": 50,
+    "concrete": 1200,
+    "refined-concrete": 120,
+    "superconductor": 60,
+    "processing-unit": 60,
+    "holmium-plate": 50,
+    "ice": 100
+  },
+  "return_silo": {
+    "steel-plate": 1000,
+    "concrete": 1000,
+    "pipe": 100,
+    "processing-unit": 250,
+    "electric-engine-unit": 200,
+    "rocket-fuel": 50,
+    "low-density-structure": 50
+  }
+}

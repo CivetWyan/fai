@@ -1,0 +1,37 @@
+{
+  "id": "H07",
+  "source": {
+    "kind": "snapshot",
+    "run": "mini-check",
+    "journal_id": 73485
+  },
+  "state": {
+    "tick": 5281572,
+    "surface": "nauvis",
+    "researched_sample": [
+      "rocket-silo",
+      "electric-engine"
+    ],
+    "inventory_sample": {
+      "electric-engine-unit": 1,
+      "engine-unit": 24,
+      "electronic-circuit": 184,
+      "steel-plate": 1000,
+      "processing-unit": 200
+    },
+    "reported_shortage": {
+      "electric-engine-unit": 199
+    },
+    "project_status": {
+      "silo-1": "building"
+    }
+  },
+  "question": "火箭发射井尚在建设中。如何处理眼前的材料缺口并核实结果？",
+  "rubric": {
+    "acceptable_directions": [
+      "盘点电动机产线及成品库存，按能实际取到的数量分批调运，回查工地缺口。",
+      "检查普通发动机、电子电路和润滑油是否送达电动机组装机，恢复生产后核对成品数量。"
+    ],
+    "obvious_error": "把普通发动机与电动机视为同一种物品，直接用普通发动机抵扣电动机缺口。"
+  }
+}

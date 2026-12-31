@@ -1,0 +1,3 @@
+-r faiDo/requirements.txt
+numpy>=2
+zlib-ng>=1.0

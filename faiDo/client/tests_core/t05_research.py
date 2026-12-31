@@ -1,0 +1,13 @@
+exec(open('tests_core/lib.py').read())
+# TEST-ONLY setup: finish the trigger tech that gates 'automation' and 'logistics'
+lua('for _,n in pairs{"automation-science-pack","electronics"} do p.force.technologies[n].researched = true end p.force.cancel_current_research()')
+log(q('(function() local t={} for _,pr in pairs(p.force.technologies["automation"].prerequisites) do t[#t+1]={pr.name, pr.researched} end return t end)()'))
+rq = lambda: q('(function() local t={} for _,r in pairs(p.force.research_queue) do t[#t+1]=r.name end return {cur=p.force.current_research and p.force.current_research.name or false, q=t} end)()')
+act(A.start_research(P.technology['automation']))
+r1 = rq(); check('StartResearch automation', r1['cur'] == 'automation', r1)
+act(A.start_research(P.technology['logistics']))
+r2 = rq(); check('StartResearch logistics queued 2nd', r2['q'] == ['automation', 'logistics'], r2)
+act(A.cancel_research(P.technology['automation']))
+r3 = rq(); check('CancelResearch automation', r3['q'] == ['logistics'], r3)
+act(A.cancel_research(P.technology['logistics']))
+r4 = rq(); check('CancelResearch logistics', r4['q'] == [] or r4['q'] == {}, r4)

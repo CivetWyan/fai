@@ -1,0 +1,93 @@
+{
+  "factorio": "2.1.26",
+  "template": "23620871",
+  "source_hash": "e852ca0a642e1fee2ba0d77fa82de184050ec62fcd18a2ede670e2447d9dc9df",
+  "expected_weight": 319600,
+  "engines": 4,
+  "minimum": 12000,
+  "technologies": [
+    "advanced-combinators",
+    "automated-rail-transportation",
+    "automation-3",
+    "battery-mk2-equipment",
+    "belt-immunity-equipment",
+    "braking-force-7",
+    "discharge-defense-equipment",
+    "effect-transmission",
+    "efficiency-module-2",
+    "electric-energy-distribution-2",
+    "electric-mining-drill",
+    "electric-weapons-damage-2",
+    "elevated-rail",
+    "energy-shield-equipment",
+    "exoskeleton-equipment",
+    "explosive-rocketry",
+    "fluid-wagon",
+    "follower-robot-count-4",
+    "gate",
+    "gun-turret",
+    "inserter-capacity-bonus-7",
+    "lamp",
+    "land-mine",
+    "landing-pad-unloading-bay",
+    "laser-shooting-speed-7",
+    "laser-weapons-damage-6",
+    "logistic-system",
+    "logistics-3",
+    "mining-productivity-2",
+    "night-vision-equipment",
+    "personal-laser-defense-equipment",
+    "personal-roboport-equipment",
+    "physical-projectile-damage-6",
+    "planet-discovery-fulgora",
+    "planet-discovery-gleba",
+    "planet-discovery-vulcanus",
+    "power-armor-mk2",
+    "productivity-module-2",
+    "quality-module-2",
+    "radar",
+    "refined-flammables-6",
+    "repair-pack",
+    "research-speed-6",
+    "speed-module-2",
+    "stronger-explosives-6",
+    "tank",
+    "toolbelt",
+    "uranium-mining",
+    "weapon-shooting-speed-6",
+    "worker-robots-speed-6",
+    "worker-robots-storage-3"
+  ],
+  "rounds": [
+    {
+      "profile": "crossing",
+      "stops": [
+        "nauvis",
+        "vulcanus",
+        "nauvis"
+      ],
+      "ticks": [
+        296019,
+        305400,
+        371087,
+        381000
+      ],
+      "distance": 15000,
+      "tiles": 1398
+    },
+    {
+      "profile": "thunder",
+      "stops": ["nauvis", "fulgora", "nauvis"],
+      "ticks": [295800, 305040, 394080, 403200],
+      "distance": 15000,
+      "tiles": 1398
+    },
+    {
+      "profile": "flora",
+      "stops": ["nauvis", "gleba", "nauvis"],
+      "ticks": [296040, 305400, 359760, 369480],
+      "distance": 15000,
+      "tiles": 1398
+    }
+  ]
+}

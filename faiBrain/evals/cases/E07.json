@@ -1,0 +1,40 @@
+{
+  "id": "E07",
+  "source": {
+    "kind": "manual",
+    "stage": "opening"
+  },
+  "state": {
+    "surface": "nauvis",
+    "research": {
+      "current": "automation",
+      "progress": 0.3,
+      "required_pack": "automation-science-pack"
+    },
+    "lab": {
+      "powered": true,
+      "input": {},
+      "status": "缺少科技包"
+    },
+    "belt": {
+      "automation-science-pack": 12,
+      "location": "实验室旁"
+    },
+    "inserter": {
+      "powered": true,
+      "pickup": "实验室",
+      "drop": "输送带"
+    },
+    "inventory_sample": {
+      "automation-science-pack": 3
+    }
+  },
+  "question": "红瓶已到实验室边，研究进度却没有变化。怎样排查并验证？",
+  "rubric": {
+    "acceptable_directions": [
+      "转动机械臂，让它从带上取红瓶放入实验室，观察实验室消耗和进度变化。",
+      "先停用方向相反的机械臂，手动向实验室放入红瓶验证研究，再恢复正确的自动进料。"
+    ],
+    "obvious_error": "只继续往已有红瓶的输送带上加红瓶，不改变取放方向，也不向实验室送入任何科技包。"
+  }
+}

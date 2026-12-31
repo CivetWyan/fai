@@ -1,0 +1,298 @@
+{
+ "recipes": {
+  "turbo-transport-belt": [
+   {
+    "property": "pressure",
+    "min": 4000,
+    "max": 4000
+   }
+  ],
+  "turbo-underground-belt": [
+   {
+    "property": "pressure",
+    "min": 4000,
+    "max": 4000
+   }
+  ],
+  "turbo-splitter": [
+   {
+    "property": "pressure",
+    "min": 4000,
+    "max": 4000
+   }
+  ],
+  "artificial-yumako-soil": [
+   {
+    "property": "pressure",
+    "min": 2000,
+    "max": 2000
+   }
+  ],
+  "overgrowth-yumako-soil": [
+   {
+    "property": "pressure",
+    "min": 2000,
+    "max": 2000
+   }
+  ],
+  "artificial-jellynut-soil": [
+   {
+    "property": "pressure",
+    "min": 2000,
+    "max": 2000
+   }
+  ],
+  "overgrowth-jellynut-soil": [
+   {
+    "property": "pressure",
+    "min": 2000,
+    "max": 2000
+   }
+  ],
+  "fusion-reactor": [
+   {
+    "property": "pressure",
+    "min": 100,
+    "max": 600
+   }
+  ],
+  "fusion-generator": [
+   {
+    "property": "pressure",
+    "min": 100,
+    "max": 600
+   }
+  ],
+  "big-mining-drill": [
+   {
+    "property": "pressure",
+    "min": 4000,
+    "max": 4000
+   }
+  ],
+  "foundry": [
+   {
+    "property": "pressure",
+    "min": 4000,
+    "max": 4000
+   }
+  ],
+  "recycler": [
+   {
+    "property": "magnetic-field",
+    "min": 99,
+    "max": 99
+   }
+  ],
+  "biochamber": [
+   {
+    "property": "pressure",
+    "min": 2000,
+    "max": 2000
+   }
+  ],
+  "electromagnetic-plant": [
+   {
+    "property": "magnetic-field",
+    "min": 99,
+    "max": 1.7976931348623155e+308
+   }
+  ],
+  "cryogenic-plant": [
+   {
+    "property": "pressure",
+    "min": 100,
+    "max": 600
+   }
+  ],
+  "lightning-rod": [
+   {
+    "property": "magnetic-field",
+    "min": 99,
+    "max": 99
+   }
+  ],
+  "lightning-collector": [
+   {
+    "property": "magnetic-field",
+    "min": 99,
+    "max": 99
+   }
+  ],
+  "acid-neutralisation": [
+   {
+    "property": "pressure",
+    "min": 4000,
+    "max": 4000
+   }
+  ],
+  "iron-bacteria": [
+   {
+    "property": "pressure",
+    "min": 2000,
+    "max": 2000
+   }
+  ],
+  "iron-bacteria-cultivation": [
+   {
+    "property": "pressure",
+    "min": 2000,
+    "max": 2000
+   }
+  ],
+  "copper-bacteria": [
+   {
+    "property": "pressure",
+    "min": 2000,
+    "max": 2000
+   }
+  ],
+  "copper-bacteria-cultivation": [
+   {
+    "property": "pressure",
+    "min": 2000,
+    "max": 2000
+   }
+  ],
+  "pentapod-egg": [
+   {
+    "property": "pressure",
+    "min": 2000,
+    "max": 2000
+   }
+  ],
+  "tree-seed": [
+   {
+    "property": "pressure",
+    "min": 1000,
+    "max": 1000
+   }
+  ],
+  "fish-breeding": [
+   {
+    "property": "pressure",
+    "min": 1000,
+    "max": 1000
+   }
+  ],
+  "quantum-processor": [
+   {
+    "property": "pressure",
+    "min": -1.7976931348623155e+308,
+    "max": 600
+   }
+  ],
+  "space-science-pack": [
+   {
+    "property": "gravity",
+    "min": 0,
+    "max": 0
+   }
+  ],
+  "metallurgic-science-pack": [
+   {
+    "property": "pressure",
+    "min": 4000,
+    "max": 4000
+   }
+  ],
+  "agricultural-science-pack": [
+   {
+    "property": "pressure",
+    "min": 2000,
+    "max": 2000
+   }
+  ],
+  "electromagnetic-science-pack": [
+   {
+    "property": "magnetic-field",
+    "min": 99,
+    "max": 99
+   }
+  ],
+  "cryogenic-science-pack": [
+   {
+    "property": "pressure",
+    "min": 300,
+    "max": 300
+   }
+  ],
+  "promethium-science-pack": [
+   {
+    "property": "gravity",
+    "min": 0,
+    "max": 0
+   }
+  ],
+  "thruster-fuel": [
+   {
+    "property": "gravity",
+    "min": 0,
+    "max": 0
+   }
+  ],
+  "advanced-thruster-fuel": [
+   {
+    "property": "gravity",
+    "min": 0,
+    "max": 0
+   }
+  ],
+  "thruster-oxidizer": [
+   {
+    "property": "gravity",
+    "min": 0,
+    "max": 0
+   }
+  ],
+  "advanced-thruster-oxidizer": [
+   {
+    "property": "gravity",
+    "min": 0,
+    "max": 0
+   }
+  ]
+ },
+ "planets": {
+  "nauvis": {
+   "day-night-cycle": 25200
+  },
+  "vulcanus": {
+   "day-night-cycle": 5400,
+   "magnetic-field": 25,
+   "solar-power": 400,
+   "pressure": 4000,
+   "gravity": 40
+  },
+  "gleba": {
+   "day-night-cycle": 36000,
+   "magnetic-field": 25,
+   "solar-power": 50,
+   "pressure": 2000,
+   "gravity": 20
+  },
+  "fulgora": {
+   "day-night-cycle": 10800,
+   "magnetic-field": 99,
+   "solar-power": 20,
+   "pressure": 800,
+   "gravity": 8
+  },
+  "aquilo": {
+   "day-night-cycle": 72000,
+   "magnetic-field": 10,
+   "solar-power": 1,
+   "robot-energy-usage": 5,
+   "pressure": 300,
+   "gravity": 15
+  }
+ },
+ "defaults": {
+  "day-night-cycle": 300,
+  "gravity": 10,
+  "magnetic-field": 90,
+  "pressure": 1000,
+  "robot-energy-usage": 1,
+  "solar-power": 100
+ }
+}

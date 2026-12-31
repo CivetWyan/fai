@@ -1,0 +1,46 @@
+#!/usr/bin/env bash
+# Run from a checkout with its Python environment activated.
+set -euo pipefail
+cd "$(dirname "$0")"
+umask 077
+export PYTHONUTF8=1
+
+export DOCKER_DEFAULT_PLATFORM="${DOCKER_DEFAULT_PLATFORM:-linux/amd64}"
+op="${1:-help}"
+if [ "$#" -gt 0 ]; then shift; fi
+PYTHON="$(command -v python3 || command -v python)"
+case "$op" in
+  start|demo|check|play)
+    if [ "$op" = start ]; then op=demo; fi
+    exec "$PYTHON" start.py "$op" "$@" ;;
+esac
+export PYTHONPATH="$PWD/faiThink/Mac${PYTHONPATH:+:$PYTHONPATH}"
+case "$op" in
+  tests)
+    "$PYTHON" -m unittest discover -s faiBrain/tests -t .
+    "$PYTHON" -m unittest discover -s faiThink/tests/offline -t .
+    (cd faiBuild && "$PYTHON" -m unittest discover -s tests)
+    ;;
+  plan) exec "$PYTHON" faiBuild/fb.py plan "$@" ;;
+  preview) exec "$PYTHON" faiBuild/web.py --preview "${1:-8768}" ;;
+  view) exec "$PYTHON" faiView/view.py "$@" ;;
+  do) exec "$PYTHON" faiDo/client/hp.py "$@" ;;
+  think) exec "$PYTHON" -m faiThink "$@" ;;
+  task)
+    [ "$#" -eq 1 ] || { echo "Usage: ./fai task FILE.json" >&2; exit 2; }
+    exec "$PYTHON" -c 'import json, sys; from pathlib import Path; from faiBrain.agent import load_task; print(json.dumps(load_task(Path(sys.argv[1])), ensure_ascii=False, indent=2))' "$1"
+    ;;
+  help|-h|--help)
+    cat <<'HELP'
+./fai start                       启动离线视野与规划界面
+./fai plan iron-gear-wheel 60     计算每分钟 60 个齿轮的产线
+./fai preview                     打开本地只读规划服务 (8768)
+./fai view --demo                 离线查看一个冶炼示例 (8765)
+./fai task faiBrain/evals/tasks/T7.json   检查任务文件，不执行
+./fai do skills                   列出可用操作
+./fai think --help                运行控制器的参数说明
+./fai tests                       三组离线回归
+HELP
+    ;;
+  *) echo "未知命令。请运行 ./fai help" >&2; exit 2 ;;
+esac

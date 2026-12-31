@@ -1,0 +1,932 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>工程规划 · faiBuild</title>
+<style>
+:root{--ink:#192a30;--soft:#52646c;--border:#d5dcd8;--card:#fffefa;--paper:#f3f4f0;--green:#086657;--pale:#e4f3ea;--gold:#ab5921;--red:#a33d2d;--map:#132731;--mono:Consolas,'Cascadia Mono',monospace}
+*{box-sizing:border-box}
+body{margin:0;font:14px/1.55 "Segoe UI","Microsoft YaHei UI",sans-serif;color:var(--ink);background:var(--paper)}
+header{display:flex;align-items:center;gap:16px;padding:14px clamp(16px,3vw,48px);background:var(--card);border-bottom:1px solid var(--border)}
+.logo{display:flex;align-items:center;gap:10px;font-size:20px;font-weight:750;color:var(--green);letter-spacing:-.4px}
+.logo svg{width:32px;height:32px}
+header small{margin-left:auto;color:var(--soft)}a{color:var(--green);font-weight:600;text-decoration:none}a:hover{text-decoration:underline}
+main{display:grid;grid-template-columns:minmax(294px,338px) minmax(0,1fr);align-items:start;gap:22px;padding:20px clamp(16px,3vw,48px) 50px;max-width:1670px;margin:auto}
+aside,article,.stats>div{background:var(--card);border:1px solid var(--border);border-radius:12px}
+aside{padding:18px;min-width:0}h1,h2,h3,p{margin:0}h1{font-size:23px;letter-spacing:-.4px;line-height:1.37}h2{font-size:16px}h3{font-size:14px;margin-bottom:9px}
+.top,.bar,.run,.head{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.head{margin:2px 0 14px}.eyebrow{color:var(--soft);font:12px var(--mono);margin-bottom:6px}
+select,button,input,textarea{border:1px solid var(--border);border-radius:7px;font:inherit;background:#fff;color:var(--ink)}
+button,select,input{min-height:36px;padding:6px 11px}select,input{min-width:0;width:100%}button,select,summary{cursor:pointer}
+button{font-weight:550}button:hover:not(:disabled){background:#edf4f1;border-color:#91b9af}
+button:disabled{opacity:.46;cursor:default}button.primary{background:var(--green);color:white;border-color:var(--green);padding:9px 20px}
+button.primary:hover:not(:disabled){background:#075348}
+:focus-visible{outline:3px solid #55a68e;outline-offset:2px}
+label,.hint,small{color:var(--soft);font-size:12px}.hint{margin-top:9px}label{display:block;margin:10px 0 4px}.row{display:grid;grid-template-columns:1fr 1fr;gap:0 10px}.row label{margin:8px 0}.row input,.row select{margin-top:4px;font-size:14px}
+textarea{font:12.5px/1.52 var(--mono);display:block;width:100%;height:clamp(190px,29vh,355px);padding:10px;resize:vertical;tab-size:2;white-space:pre}
+#run{flex:1}.run{margin:14px 0 3px}#msg{min-height:18px;font-size:12px;margin-top:8px;color:var(--soft);overflow-wrap:anywhere}
+#msg.err{color:var(--red)}
+.stats{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(138px,100%),1fr));margin-bottom:14px}.stats>div{padding:12px 14px}
+.stats b{display:block;font:600 21px/1.4 var(--mono);color:var(--ink);margin-top:3px;overflow-wrap:anywhere}.stats small{font:12px "Microsoft YaHei UI",sans-serif}
+.tag{border-radius:6px;font-size:12px;padding:5px 9px;background:var(--pale);font-weight:600;color:var(--green)}
+.tag.conditional{background:#f9ebd5;color:#8c4b11}.tag.blocked{background:#ffe9e6;color:var(--red)}
+#canvasBox{position:relative;background:var(--map);color:#ecf5f1;overflow:hidden;border-radius:11px}
+.maptools{display:flex;align-items:center;justify-content:space-between;gap:4px;padding:11px 14px}
+.maptools button{background:#1c3642;color:#cfdee3;border-color:#42606c;min-height:30px;padding:3px 10px}
+.maptools button:hover:not(:disabled){color:#fff;background:#315566;border-color:#c5efde}
+.maptools strong{font-size:13px;letter-spacing:.3px}
+canvas{width:100%;height:clamp(275px,43vh,575px);display:block;cursor:grab;touch-action:none}
+canvas:active{cursor:grabbing}
+.legend{display:flex;flex-wrap:wrap;gap:6px 17px;padding:11px 15px;font-size:12px;background:#1a303b;color:#cbdadd}
+.legend i{display:inline-block;width:8px;height:8px;margin-right:6px;border-radius:2px}
+#tip{position:absolute;pointer-events:none;color:#fff;background:#071920ef;max-width:255px;padding:7px 11px;word-break:break-word;border:1px solid #3a616e;border-radius:6px;font-size:12px}
+#facts{margin-top:14px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}
+article{padding:15px 17px;overflow-wrap:anywhere;min-width:0}article.full{grid-column:1/-1}
+article+article.full{margin-top:0}.proof{background:var(--pale);border-color:#bfdfcf}
+.proof h3{color:var(--green)}.caution{background:#fff7e9;border-color:#e7cfaa}.caution h3{color:var(--gold)}.invalid{background:#ffefec;border-color:#f0d4cd}
+.invalid h3{color:var(--red)}
+ul,ol{margin:4px 0;padding-left:20px}li+li{margin-top:6px}
+.table{max-height:306px;overflow:auto}table{width:100%;border-collapse:collapse;font-size:13px}
+th{font-weight:500;color:var(--soft);text-align:left;white-space:nowrap}td,th{padding:6px 0}tr+tr{border-top:1px solid #e5eae6}
+td+td,th+th{text-align:right;font-variant-numeric:tabular-nums;padding-left:12px}
+details{margin-top:14px}summary{font-weight:600;color:var(--green);padding:4px 0}
+pre{max-height:440px;overflow:auto;background:#20343c;color:#e6f0ef;padding:16px;border-radius:8px;font:12px/1.5 var(--mono)}
+.route{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:7px 0}.route b{padding:4px 10px;border-radius:6px;background:#edf2ed}
+section{min-width:0}#status{max-width:100%}.sub{color:var(--soft);font-size:13px}.job{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:6px}
+[hidden]{display:none!important}
+@media(max-width:1020px){main{grid-template-columns:276px minmax(0,1fr);gap:13px;padding:14px}.grid{grid-template-columns:1fr}aside{padding:14px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}h1{font-size:20px}}
+@media(max-width:740px){main{display:block}aside{margin-bottom:16px}.logo{font-size:18px}header{gap:10px;flex-wrap:wrap}header small{display:none}header a{margin-left:auto}textarea{height:133px}canvas{height:340px}.head{margin-top:18px}}
+.dispatch-preview{display:grid;gap:3px;max-height:318px;overflow:auto;margin:12px 0;padding:3px}
+.delivery-point{display:grid;gap:12px;grid-template-columns:minmax(60px,auto) minmax(70px,1fr) minmax(65px,auto);align-items:center;font-size:12px;text-align:left;border-color:transparent;min-height:30px;padding:5px 8px;background:var(--paper)}
+.delivery-point>span:first-child{min-width:58px}.delivery-point>span:last-child{text-align:right}
+.delivery-point[aria-pressed=true]{border-color:var(--green);background:var(--pale)}
+.delivery-point span:nth-child(2){height:8px;position:relative;background:#dbe2e0;border-radius:2px}
+.delivery-point i{display:block;height:100%;border-radius:2px}
+.delivery-point .arrived{background:var(--green)}.delivery-point .short{background:var(--gold)}
+.delivery-point i.goal{position:absolute;top:-3px;height:14px;width:2px;background:var(--ink)}
+.dispatch-preview+output{display:block;margin:8px 0 16px}
+@media(max-width:470px){.delivery-point{padding:4px;gap:5px;overflow-wrap:anywhere;grid-template-columns:55px minmax(30px,1fr) 63px}}
+</style></head>
+<body>
+<header>
+<div class="logo"><svg viewBox="0 0 36 36" aria-hidden="true"><rect x="0" width="36" height="36" rx="9" fill="#096658"/><path d="M7 26V14h6v6l7-6v6l7-6v12z" fill="#f7f8f2"/><path d="M7 7h6v5H7z" fill="#ffb860"/></svg>faiBuild</div>
+<b>工程规划</b><small>本地预览 · 不会改动游戏存档</small><a href="/">产线测试台 ↗</a>
+</header>
+<main>
+<aside>
+<div class="top"><h2>规划请求</h2><button id="reset">还原示例</button></div>
+<label for="group">任务类别</label><select id="group"></select>
+<label for="demo">选择示例</label><select id="demo"></select>
+<div id="fields" class="row"></div>
+<div class="bar"><label for="raw">请求 JSON</label><button id="copyIn">复制请求</button></div>
+<textarea id="raw" spellcheck="false"></textarea>
+<div class="run"><button class="primary" id="run">生成规划</button><button id="save">保存结果</button></div>
+<div id="msg" role="status"></div>
+<p class="hint">可直接修改请求，按 Ctrl + Enter 运行。地形用世界格坐标，右下边界不含在内。未提供科技列表时按全科技估算。</p>
+<details><summary>给 AI 的接口</summary>
+<p class="hint">POST /api/project<br>Content-Type 为 application/json。返回规划状态、前置条件、资源、施工清单和实测记录。<br>添加 <code>"output": "summary"</code> 可缩短输出。只有完整结果包含蓝图。</p>
+</details>
+</aside>
+<section>
+<div class="head"><div><div class="eyebrow" id="sub">PROJECT / 01</div><h1 id="title">工程规划</h1></div>
+<div class="bar"><span id="status" class="tag">准备中</span><button id="copyBp" disabled>复制蓝图</button><button id="copyTrain" hidden>复制含列车整图</button><button id="copyStart" hidden>复制启动蓝图</button></div></div>
+<div id="stats" class="stats"></div>
+<div id="canvasBox" hidden>
+<div class="maptools"><strong id="caption">布局</strong><div><button id="zoomout" aria-label="缩小">−</button> <button id="fit">适应窗口</button> <button id="zoomin" aria-label="放大">＋</button></div></div>
+<canvas id="map" aria-label="可拖动和缩放的项目布局"></canvas><div id="tip" hidden></div>
+<div class="legend" id="legend"></div>
+</div>
+<div id="facts"></div><div class="grid" id="details"></div>
+<details id="rawBox"><summary>完整结果 JSON</summary><pre id="json"></pre></details>
+</section>
+</main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), el=(tag,cls,text)=>{let e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e;};
+const countries={nauvis:'新地星',vulcanus:'祝融星',gleba:'句芒星',fulgora:'雷神星',aquilo:'玄冥星','space-platform':'太空平台','solar-system-edge':'太阳系边缘','shattered-planet':'破碎星球'};
+let labels={},examples=[],data=null,current=null,preview={},requestNr=0,rendered=null;
+const num=x=>typeof x==='number'?x.toLocaleString('zh-CN',{maximumFractionDigits:4}):x, pretty=x=>JSON.stringify(x,null,2), zh=k=>countries[k]||labels[k]||k;
+function msg(s,bad=false){$('msg').textContent=s;$('msg').className=bad?'err':''}
+function option(value,text){return new Option(text,value)}
+function fields(q){
+ const box=$('fields');box.replaceChildren();
+ const captions={search:'两端选址范围 / 格',cycle_seconds:'估计往返 / 秒',batch:'发车下限 / 件',wagons:'车厢数',stable_s:'连续观测要求 / 秒',reserve_policy:'矿耗核算',pickup_slots:'成品箱可用格数',horizon_min:'保障时长 / 分',productivity_pct:'采矿产能加成 %',stock:'收货点期初库存',reserve:'交货后保留量',transit_s:'运输时长 / 秒',planet:'星球',per_min:'产量 / 分',mw:'目标 MW',reserve_pct:'预留 %',buffer_min:'缓冲分钟',launches_per_min:'火箭 / 分',units_per_min:'研究单位 / 分',turn_km:'折返距离 km',start:'出发轨道',end:'目标轨道',seed_stock:'启动重油库存',tracks:'轨道数',technology:'科技',item:'物品',speed_bonus_pct:'速度加成 %',spare_slots:'空余仓位',solar_columns:'两侧太阳能列数'};
+ if(['outpost','extract','railworks'].includes(q.kind))q={horizon_min:60,reserve_policy:'conservative',...q};
+ if(['shuttle','railworks'].includes(q.kind))q={cycle_seconds:180,wagons:1,...q};
+ if(q.kind==='preheat')q={stable_s:60,...q};
+ for(let [k,v] of Object.entries(q)){
+  if(!captions[k]||!['string','number'].includes(typeof v))continue;
+  let label=el('label',null,captions[k]),input;
+  if(k==='reserve_policy'){
+   input=el('select');input.add(option('conservative','满消耗 · 保守'));input.add(option('expected','原型平均值 · 需复测'));
+  }else if(['planet','start','end'].includes(k)){
+   input=el('select');
+   for(let [key,title] of Object.entries(countries))if((k==='planet'&&!['solar-system-edge','shattered-planet'].includes(key))||(k!=='planet'&&key!=='space-platform'))input.add(option(key,title));
+   if(!countries[v])input.add(option(v,v));
+  }else{input=el('input');if(typeof v==='number'){input.type='number';input.step='any'}}
+  input.value=v;input.onchange=()=>{try{let req=JSON.parse($('raw').value);req[k]=typeof v==='number'?Number(input.value):input.value;$('raw').value=pretty(req);dirty()}catch(e){msg(e.message,true)}};
+  label.append(input);box.append(label)
+ }
+}
+function lockResult(){$('copyBp').disabled=true;$('copyStart').hidden=true;$('copyTrain').hidden=true;$('save').disabled=true}
+function dirty(){requestNr++;$('run').disabled=false;$('run').textContent='生成规划';lockResult();$('status').textContent='等待重新生成';$('status').className='tag conditional';msg('请求已修改。下方为上次生成的结果。')}
+function group(value){
+ $('group').value=value;$('demo').replaceChildren(...examples.filter(e=>e.group===value).map(e=>option(e.id,e.label)))
+}
+async function choose(id,auto=true){
+ const seq=++requestNr,row=examples.find(e=>e.id===id)||examples[0];current=row;group(row.group);$('demo').value=row.id;
+ history.replaceState(null,'','#'+row.id);
+ lockResult();$('raw').readOnly=true;$('copyIn').disabled=true;$('run').disabled=true;$('fields').replaceChildren();
+ $('raw').value='';msg('读取示例…');
+ try{
+  if(!row.request){
+   const res=await fetch('/api/projects?example='+encodeURIComponent(row.id)),body=await res.json();
+   if(!res.ok||!body.request||body.id!==row.id)throw Error(body.error||'示例读取失败。');
+   row.request=body.request;
+  }
+  if(seq!==requestNr)return;
+  $('raw').value=pretty(row.request);fields(row.request);$('copyIn').disabled=false;msg('');
+ }catch(e){if(seq===requestNr)msg(e.message,true);return}
+ finally{if(seq===requestNr){$('raw').readOnly=false;$('run').disabled=false;$('run').textContent='生成规划'}}
+ if(auto)await run()
+}
+function showRequest(q){$('raw').value=pretty(q);fields(q);run()}
+$('group').onchange=()=>{group($('group').value);choose($('demo').value)};
+$('demo').onchange=()=>choose($('demo').value);$('reset').onclick=()=>choose(current.id);
+$('raw').oninput=()=>{dirty();try{fields(JSON.parse($('raw').value))}catch(e){}};
+$('raw').onkeydown=e=>{if((e.ctrlKey||e.metaKey)&&e.key==='Enter'){e.preventDefault();run()}};
+async function copy(s){if(!s)return;try{await navigator.clipboard.writeText(s);msg('已复制到剪贴板。')}catch(e){let t=el('textarea');t.value=s;document.body.append(t);t.select();let ok=document.execCommand('copy');t.remove();msg(ok?'已复制到剪贴板。':'复制失败，请打开完整结果手动复制。',!ok)}}
+$('copyIn').onclick=()=>copy($('raw').value);
+$('copyBp').onclick=()=>copy(data?.blueprint||data?.design?.blueprint);
+$('copyStart').onclick=()=>copy(data?.startup?.design?.blueprint);
+$('copyTrain').onclick=()=>copy(data?.with_train_blueprint);
+$('save').onclick=()=>{if(!data)return;let a=el('a');a.href=URL.createObjectURL(new Blob([pretty(data)],{type:'application/json'}));a.download='faibuild-'+(data.kind||'result')+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)};
+$('run').onclick=run;
+async function run(){
+ if($('raw').readOnly)return;
+ let n=++requestNr,req;
+ $('run').disabled=true;$('run').textContent='规划中…';lockResult();msg('正在检查资源、场地与约束…');
+ try{
+  req=JSON.parse($('raw').value);
+  let res=await fetch('/api/project-preview',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(req)}), r=await res.json();if(n!==requestNr)return;
+  if(!res.ok||!r.result)throw Error(r.error||'请求未完成');
+  data=r.result;preview=r.view||{};rendered=req;present(req,data);msg(data.error||'已生成 · '+(data.request_sha256||'').slice(0,12),!!data.error);
+ }catch(e){if(n===requestNr){msg(e.message,true);$('status').textContent='请求失败';$('status').className='tag blocked'}}
+ finally{if(n===requestNr){$('run').disabled=false;$('run').textContent='生成规划'}}
+}
+const needLabels={payload:'准备外运货物',check_hub:'确认轨道收货容量',materials:'补齐建材',inventory:'核对库存',replicate:'布置所有并联组',imports:'安排跨星球供给',provided:'落实外部原料',clear:'确认待清理地块',heating:'补齐热管覆盖',startup:'准备启动用料',commission:'试运行与维护',verify_existing:'复测原厂指纹',site:'核对现场地形',technology:'核对科技',connect_inputs:'接入物料',upstream:'完成上游',review:'检查提示',check_pad:'检查已有接收站',dedicated_track:'确认独立专线',equipment:'运入异星设备'};
+function panel(title,cls=''){let p=el('article',cls);p.append(el('h3',null,title));$('details').append(p);return p}
+Object.assign(needLabels,{verify_resource:'复核矿格和岸线',power:'接通矿区电网',backup_power:'核对备用电源',separate_power:'分区独立供电',charge:'检查两岸蓄电',starter:'核对启动储备',territory:'复核领地',bootstrap_heat:'点火与解冻',isolated_logistics:'隔离物流网',foundation:'铺设地面',verify_downstream:'复测主干下游',reconnect:'复核跨区接线',resurvey:'施工前复查拼接视野',logistics:'检查物流覆盖和机器人'})
+function list(parent,items,ordered=false){let e=el(ordered?'ol':'ul');for(let v of items)e.append(el('li',null,v));parent.append(e)}
+function table(title,heads,rows,cls=''){
+ if(!rows?.length)return;
+ let p=panel(title,cls),wrap=el('div','table'),t=el('table');
+ for(let [i,row]of [heads,...rows].entries()){let tr=el('tr');for(let col of row)tr.append(el(i?'td':'th',null,num(col)));t.append(tr)}
+ wrap.append(t);p.append(wrap)
+}
+function amounts(title,values,unit='每分钟'){
+ if(!values||typeof values!=='object'||Array.isArray(values))return;
+ let rows=Object.entries(values).filter(([k,n])=>typeof n==='number'&&n>0).sort((a,b)=>b[1]-a[1]).map(([k,n])=>[zh(k),n]);
+ table(title,['物品',unit],rows)
+}
+function metric(title,value,unit=''){
+ let card=el('div');card.append(el('small',null,title),el('b',null,num(value)+(unit?' '+unit:'')));$('stats').append(card)
+}
+function dispatchPanel(q,req){
+ const unit=q.fluid?'流体单位':'件',labels={covered:'记录覆盖',missed:'未赶上',between_samples:'需加密读数',beyond_trace:'超出实测'};
+ metric('累计交货',q.total,unit);
+ metric('首个未确认时点',q.first_uncovered_s==null?'均已覆盖':num(q.first_uncovered_s/60)+' 分');
+ metric('需额外备货',q.additional_stock,unit);
+ metric('或提前开机',q.start_earlier_s==null?'记录不足':num(q.start_earlier_s/60)+' 分');
+ const p=panel((q.receiving==='orbit'?'轨道到货 · ':'逐批交货 · ')+zh(q.item),'full');
+ if(q.receiving==='orbit')p.append(el('p','sub','源星球每批外供 '+num(q.received_per_batch)+' 件载荷。只累计整批到达轨道的货物。运输用时从轨道收货后另计。'));
+ p.append(el('p','sub','从起始读数算起。收货点原有 '+num(q.stock)+'，每次交货后保留 '+num(q.reserve)+'，运输用时 '+num(q.transit_s)+' 秒。'));
+ const visual=el('div','dispatch-preview');
+ const read=el('output','sub');
+ read.setAttribute('aria-live','polite');
+ const controls=el('div','bar');
+ function tryRequest(text,f){
+  let b=el('button',null,text);
+  b.onclick=()=>{if(req!==rendered||$('save').disabled)return;let job=JSON.parse(JSON.stringify(req));f(job);showRequest(job)};
+  controls.append(b)
+ }
+ if(q.additional_stock>0)tryRequest('补足期初库存试算',r=>r.stock=Number((q.stock+q.additional_stock).toFixed(6)));
+ if(q.start_earlier_s>0)tryRequest('顺延整组交货试算',r=>{for(let o of r.orders)o.at_s=Number((Number(o.at_s)+q.start_earlier_s).toFixed(9))});
+ if(q.candidates){
+  if(q.rail_source)table('开矿后算起 · 只计卸车及加工后实际收货',['候选','车厢','发车门槛','供电','装车站','卸车站'],q.candidates.filter(v=>v.rail).map(({rail:r,index:i})=>[i?'备选 '+i:'原方案',r.wagons,r.full?'满车 '+r.limit:'至少 '+r.limit,r.power==='lightning'?'雷电预充':'外接',r.start.join(', '),r.end.join(', ')]),'full');
+  table('逐个方案回放相同订单 · 共用原料不能重复计算',['方案','成品储罐','试验次数','首个缺口 / 分','需补库存','或提前开机 / 分','核对结果'],q.candidates.map(v=>[
+   (v.index===q.selected_source_index?'选用 · ':'')+(v.index?'备选 '+v.index:'原方案'),v.tank_count??'—',v.trials??'—',v.first_uncovered_s==null?'—':v.first_uncovered_s/60,v.additional_stock??'—',v.start_earlier_s==null?'—':v.start_earlier_s/60,!v.usable?v.reason:v.covered?'按时交付':v.past_end?'记录时长不足':'需调整'
+  ]),'full');
+  for(const v of q.candidates)if(v.usable&&v.index!==q.selected_source_index)tryRequest('单看'+(v.index?'备选 '+v.index:'原方案'),r=>{r.source=[r.source,...r.alternatives][v.index];delete r.alternatives});
+ }
+ tryRequest('查看上游请求',r=>{let a=[r.source,...(r.alternatives||[])][q.selected_source_index||0];for(let k of Object.keys(r))delete r[k];Object.assign(r,a)});
+ const max=Math.max(1,...q.orders.map(o=>Math.max(o.cumulative+q.reserve,q.stock+o.confirmed)));
+ function focusOrder(o,node){
+  for(let b of visual.children)b.setAttribute('aria-pressed',String(node===b));
+  read.textContent='第 '+num(o.at_s/60)+' 分钟 · '+labels[o.status]+'。含期初库存已确认 '+num(q.stock+o.confirmed)+'，累计需 '+num(o.cumulative+q.reserve)+'（含保留量）。'+(o.ready_s==null?'记录期内未确认收齐。':'记录中最迟在第 '+num(o.ready_s/60)+' 分钟确认收齐。')
+ }
+ {
+  let chosen;
+  for(let o of q.orders){
+   const b=el('button','delivery-point'),name=el('span',null,num(o.at_s/60)+' 分'),a=el('i'),bar=el('span'),goal=el('i','goal');
+   a.className=o.status==='covered'?'arrived':'short';
+   a.style.width=Math.min(100,100*(q.stock+o.confirmed)/max)+'%';
+   goal.style.left=Math.min(100,100*(o.cumulative+q.reserve)/max)+'%';
+   bar.append(a,goal);b.append(name,bar,el('span',null,o.stock_gap?'缺 '+num(o.stock_gap):'已覆盖'));
+   b.setAttribute('aria-label',name.textContent+' · '+labels[o.status]+' · 尚缺 '+num(o.stock_gap));
+   b.onclick=()=>focusOrder(o,b);visual.append(b);
+   if(!chosen&&o.at_s===q.first_uncovered_s)chosen=[o,b]
+  }
+  focusOrder(...(chosen||[q.orders[0],visual.firstChild]));
+  p.append(el('p','hint','色条表示累计确认量和期初库存，竖线表示累计需求和保留量。选择一行查看读数。'),visual,read)
+ }
+ p.append(controls);
+ table('到货核对',['截止 / 分','本批','累计','生产到货','扣除订单后','尚缺','收齐 / 分','结论'],q.orders.map(o=>[o.at_s/60,o.count,o.cumulative,o.confirmed,o.balance,o.stock_gap,o.ready_s==null?'未见':o.ready_s/60,labels[o.status]]),'full');
+ table('收货记录 · 只累计首读之后的新增量',['来源','分钟','采样次数','末次实收','需要多备'],q.experiments.map(e=>[e.case==='field'?'现场出口':e.case,e.duration_s/60,e.readings,e.total_received,e.extra_stock]),'full');
+}
+function present(req,q){
+ $('details').replaceChildren();$('facts').replaceChildren();$('stats').replaceChildren();$('save').disabled=false;
+ let d=q.design||{},items=preview.entities||[],status=q.status,safe=status!=='blocked',g=q.kind;
+ $('copyBp').disabled=!(safe&&(d.blueprint||q.blueprint));$('copyStart').hidden=!(safe&&q.startup?.design?.blueprint);$('copyTrain').hidden=!(safe&&q.with_train_blueprint);
+ $('title').textContent=JSON.stringify(req)===JSON.stringify(current.request)?current.label:[zh(q.planet),zh(q.item||q.technology||q.mission||q.kind)].filter(Boolean).join(' · ');
+ $('sub').textContent='FAIBUILD  /  '+String(g||'project').toUpperCase();
+ $('status').textContent=({conditional:'需落实条件',blocked:'暂不可建',planned:'规划完成',satisfied:g==='reconcile'?'选区已建齐':g==='upgrade_check'?'升级已完成':g==='reinforce'?'现有矿带余量足够':'现有产量足够',source:'直接取得'})[status]||'待检查';$('status').className='tag '+status;
+ $('json').textContent='';if($('rawBox').open)$('json').textContent=pretty(q);
+ if(typeof q.per_min==='number')metric(q.source_only?'取得量 / 分':g==='measure'?'验收目标 / 分':g==='expand'||g==='steady'?'扩建后 / 分':'计划产出 / 分',q.per_min);
+ if(g==='dispatch'&&q.orders?.length)dispatchPanel(q,req);
+ let m=g==='measure'?q:g==='diagnose'?q.receipt:q.measurement;
+ if(g==='preheat'&&q.latest){
+  const a=q.latest,names={network:'电网核对',readings:'补查状态',unseen:'补查管网',plumbing:'管网异常',fuel:'检查燃料',thaw:'继续解冻',power:'启动供电不足',water:'等待供水',heat:'升温产汽',distribution:'检查各支路',load:'等待带载',stabilize:'复测带载',trial:'可分步试运行',ready:'带载'};
+  $('status').textContent=names[q.stage]||q.stage;
+  metric('最低管温',a.minimum,'°C');
+  metric('冻住设备',a.frozen,'件');
+  metric('带载汽轮机',a.active+' / '+a.turbines);
+  metric('连续观测',num(q.stable_s)+' / '+num(q.required_s),'秒');
+  list(panel('试运行判断','full'),[q.action,...q.notes]);
+  table('玄冥星 · 热源到最远热管的现场读数',['游戏刻','热源 °C','最低管温 °C','最低换热 °C','冻结','欠电或停电','机组带载','判断'],q.samples.map(s=>[s.tick,s.source,s.minimum,s.exchanger_min,s.frozen,s.low_power,s.active+' / '+s.turbines,names[s.reason]]),'full');
+  table('同帧供水与产汽',['供水方式','融冰连通','有水的换热器','换热器存水','有蒸汽的汽轮机','汽轮机存汽','最冷管位置'],[[q.water_from_ice?'氨海分离与融冰':'外部供水',a.melt_linked??'不适用',a.filled+' / '+a.exchangers,a.water,a.wet+' / '+a.turbines,a.steam,a.coldest.join(', ')]],'full');
+ }
+ if(g==='diagnose'&&q.stage){
+  let names={site:'复查现场',resources:'采集区余量',construction:'等待施工',damage:'设备受损',heat:'冻结',fuel:'燃料',power:'供电',configuration:'配置',outlet:'排出',feed:'进料',control:'控制条件',delivery:'交付',observe:'继续观察',accept:'交付达标'};
+  metric('优先检查',names[q.stage]||q.stage);metric('设备到位',q.present+' / '+q.expected);metric('观测跨度',q.duration_seconds,'秒');
+  if(q.mineral_readings?.length){
+   const mark={ok:'储量满足',reserve:'准备接替',depleted:'能力不足',unknown:'补扫矿格',changed:'矿床变化',shared:'另有矿机',shore_changed:'核对岸线'};
+   table('运行中的采集区 · 从当前时刻估算未来 '+num(q.mineral_readings[0].horizon_min)+' 分钟，矿量变化不计作交货',['原料','原矿初值','原矿余量','原矿减少量','原矿满速 / 分钟','目标 / 分','含支线期末可供 / 分','复查'],q.mineral_readings.map(r=>[
+    zh(r.item),r.original??'—',r.stock??'—',r.decrease??'—',r.full_speed_min??'—',r.demand_per_min,r.end_per_min??'待核对',mark[r.status]||r.status
+   ]),'full');
+   if(q.checked_batches){
+    metric('已核验接替批次',q.checked_batches);
+    table('已核验支线 · 同一入口按能独立满足需求的矿带核算',['资源','原矿状态','支线完成刻','支线存量','支线可维持 / 分','支线状态','入口综合'],q.mineral_readings.flatMap(r=>(r.branches||[]).map(b=>[zh(r.item),mark[r.original_status||r.status],b.completed_tick,b.stock,b.demand_min,mark[b.status],mark[r.status]])),'full');
+   }
+   if(q.mine_review){
+    const m=q.mine_review;
+    table('固体矿带复查 · 从最早观测刻算起，预留完整保障周期',['物料','入口首台矿机','按需求保守 / 分','预留 / 分','最晚复查游戏刻','距本次观测 / 分'],m.sources.map(s=>[zh(s.item),s.at.join(', '),s.minutes,s.coverage_min,s.review_tick,s.review_tick<=q.last_tick?'现在复查':(s.review_tick-q.last_tick)/3600]),'full');
+   }
+  }
+  if(q.reinforcement_request&&req.target&&(req.observed||req.view)){
+   const p=panel('补接矿区','full'),apply=el('button',null,'按当前快照试算接替支线');
+   apply.type='button';apply.onclick=()=>showRequest({...q.reinforcement_request,target:req.target,observed:req.observed||req.view});
+   p.append(el('p',null,q.action),apply);
+  }
+  if(q.coldest_pipe)metric('最低热管温度',q.coldest_pipe.temperature,'°C');
+  if(q.findings.length)table('设备诊断',['类别','数量','持续异常','位置示例','检查建议'],q.findings.map(x=>[names[x.category],x.count,x.persistent,x.examples.slice(0,3).map(e=>e.at.join(', ')).join(' / '),x.action]),'full');
+  if(q.culture_bins?.length){
+   const status={matched:'白名单相符',mismatch:'过滤不符',unobserved:'需打开机械臂复查'};
+   table('菌种转矿 · 矿箱和入箱机械臂',['矿箱坐标','入箱臂坐标','应当只抓取','过滤设置','发现的异物','保留矿石'],q.culture_bins.map(b=>[
+    b.at.join(', '),b.arm.join(', '),b.culture,status[b.filter_status],
+    Object.entries(b.unexpected).map(([k,n])=>(k==='spoilage'?'变质物':k)+' × '+n).join('，')||(b.observed_contents?'未见异物':'未读全'),b.ore
+   ]),'full');
+  }
+  if(q.status_counts?.steam_reserve)metric('机组蒸汽已满',q.status_counts.steam_reserve,'台');
+  if(q.status_counts?.solar_idle)metric('太阳能板待机',q.status_counts.solar_idle,'块');
+  if(q.grid?.grids?.length){
+   const label={connected:'同一电网',separate:'同帧分网',partial:'分帧或数据不全'};
+   table('供电回读 · 限原图纸内可见设备',['状态','电杆已读 / 合计','分区设备数','储电 MJ'],q.grid.grids.map(row=>[
+    label[q.grid.state],q.grid.poles_with_id+' / '+q.grid.poles,Object.entries(row.counts).map(([k,n])=>k+' × '+n).join('，'),q.grid.grids.length===1?(q.grid.stored_mj??'—'):'—'
+   ]),'full')
+  }
+  if(q.status_counts?.overflow_idle)metric('溢料塔待料',q.status_counts.overflow_idle,'座');
+  if(q.ports?.length){
+   let seen={connected:'已接通',unmapped:'未指定外侧格',open:'外侧空闲',hidden:'不可见',details:'缺连接细节',time:'跨帧需重看',foreign:'其他阵营',pending:'正在变更',obstructed:'占地冲突',direction:'方向不符',fluid:'流体不符',changed:'设备已变更',disconnected:'没有接通',occupied:'位置被占'};
+   table('接口复核 · 库存为观测瞬间数量',['物品','方向','外侧坐标','连接','端口库存'],q.ports.map(r=>[zh(r.item),r.kind==='output'?'输出':'输入',r.interface?.outside?.join(', ')||'—',seen[r.interface?.status]||'待复查',r.quantity==null?'—':num(r.quantity)]),'full')
+  }
+  if(q.short_items.length)table('缺料线索',['物品'],q.short_items.map(x=>[zh(x)]));
+ }
+ const gap=m?.startup_gap||q.startup_gap||q.evidence?.records?.find(v=>v.startup_gap)?.startup_gap;
+ if(gap){
+  table('从首次观测开始匀速交付 · 按观测区间末尾收货估算',['目标 / 分','含启动全程 / 分','首批出现 / 秒','最大实测缺口','保守预备量','期末净变化','最长采样间隔 / 秒'],[[
+   gap.target_per_min,gap.full_per_min,gap.first_observed_s??'—',gap.observed_deficit,gap.conservative_stock,gap.net_change,gap.longest_interval_s
+  ]],'full')
+ }
+ if(m?.windows){
+  metric('实收均值 / 分',m.observed_per_min);metric('可抵扣 / 分',m.credited_per_min);metric('观测分钟',m.minutes);
+  if(m.input_balance){let b=m.input_balance;
+   table('上游供给 · 每批 '+b.batch_size+' 件成品',['原料','每批用量','全程供料 / 分','后段供料 / 分','后段库存变化','估算空箱 / 满箱 %','按净消耗还可用几分','可支持成品 / 分'],
+    b.materials.map(r=>[zh(r.item),r.units_per_batch,r.per_min,r.recent_per_min,r.buffer_change??'—',(r.empty_pct??'—')+' / '+(r.full_pct??'—'),r.minutes_at_drain??'—',r.supports_per_min]),'full')
+  }
+  if(m.batches){let t=m.batches;
+   table('整批收货 · 从计量起点累计',['每批','收齐批次','余量','零散入库次数','首次收齐秒数','首末之间批 / 分'],[[t.size,t.complete,t.remainder,t.partial_changes,t.first_seconds??'—',t.batches_per_min??'—']],'full')
+  }
+  if(m.cadence){let t=m.cadence;table('分批收货 · 仅用于观察节拍',['批次','每批','平均间隔','最短','最长','折合 / 分'],[[t.events,t.batch,t.mean_seconds+' 秒',t.min_seconds+' 秒',t.max_seconds+' 秒',t.per_min]],'full')}
+  if(m.target_met!=null)metric('实收验收',m.target_met?'达标':'尚未达标');
+  table('交付记录 · 最近 20 段',['游戏刻区间','实收增量','每分钟'],m.intervals.slice(-20).map(v=>[v.start+' – '+v.end,v.amount,v.per_min]),'full')
+ }
+ if((g==='commission'||g==='dock')&&q.stage){
+  const a=q.platform,v=q.propulsion,p=q.progress;
+  if(q.thermal){let t=q.thermal;
+   table('堆与发电机 · 设备内读数',['核反应堆','最高温度 °C','聚变堆运行 / 总数','发电机','冷氟酮','热氟酮','等离子体'],[[t.nuclear,t.max_c,t.operating+' / '+t.reactors,t.generators,t.cold,t.hot,t.plasma]],'full')
+  }
+  metric('平台',a.name||a.index);metric('轨道 / 航段',zh(a.location||a.connection||'待核对'));
+  if(v)metric('两液齐备的推进器',v.paired+' / '+v.total);
+  if(p)metric('剩余里程',p.remaining_km,'km');
+  let h=panel('航行检查 · 仅读取所给快照','full');
+  list(h,q.findings.map(row=>row.message));h.append(el('p','sub','本次观测来自游戏刻 '+a.t+'。不会自动更改时刻表或发船。'));
+  if(v)table('推进液与施工',['燃料','氧化剂','残留虚影','受损推进器'],[[v.fuel,v.oxidizer,v.ghosts,v.damaged]],'full');
+  if(v?.unpaired?.length)table('供料不全的推进器',['坐标','燃料','氧化剂'],v.unpaired.map(k=>[k.at.join(', '),k.fuel,k.oxidizer]),'full');
+  if(p?.mean_km_s!=null)table('两次快照之间',['区间秒数','前进 km','平均 km/s','预计剩余秒数'],[[p.seconds,p.delta_km,p.mean_km_s,p.estimate_s??'—']],'full');
+  if(q.balance){let u=q.balance;
+   table('推进液净变化 · 仅储罐与推进器',['间隔','燃料变化','氧化剂变化','燃料每秒','氧化剂每秒'],[[u.seconds+' 秒',u.delta.fuel,u.delta.oxidizer,u.per_second.fuel,u.per_second.oxidizer]],'full')
+  }
+  if(q.endurance){const f=q.endurance;
+   table('库存续航估计 · 按设定充盈度持续推进，未计途中补产',['充盈度','单液耗 / 秒','较少一侧','按设定可维持','单段预算时间'],[[f.fill_pct+'%',f.per_fluid_per_second,f.limiting==='fuel'?'燃料':'氧化剂',f.seconds_at_setting+' 秒',f.leg_seconds==null?'未指定':f.leg_seconds+' 秒']],'full')
+  }
+  if(g==='dock'){
+   metric('地面实收',q.delivery_verified?'已核对':'待核对');
+   table('货物去向',['物品','每批','枢纽现有','地面现有','当班实收'],Object.entries(q.per_trip).map(([k,n])=>[zh(k),n,q.aboard[k]??'—',q.ground[k]??'—',q.receipts[k]?.received??'—']),'full');
+   if(q.storage_change){let u=q.storage_change;
+    table('货仓变化 · 已扣除货单',['相隔秒数','原空位','现空位','净增占用','整批和预留后剩余'],[[u.seconds,u.start_free,u.end_free,u.net_slots_used,u.full_load_spare]],'full');
+    table('增加占用的物品',['物品','品质','增加件数','增加格数','现有库存'],u.largest_increases.map(x=>[zh(x.item),zh(x.quality),x.delta,x.extra_slots,x.count]),'full')
+   }
+   table('物流请求',['位置','物品','分组','开关','设定量','目标量','起运地'],q.checked_requests.map(x=>[x.source==='hub'?'平台':'着陆舱',zh(x.item),x.section,x.active?'开':'关',x.observed.count,x.expected.count,zh(x.observed.import_from||'—')]),'full');
+   table('发射井',['编号','状态','在制组件','当前服务平台'],q.silos.map(x=>[x.unit,zh(x.status||'—'),x.parts??'—',x.platform??'—']),'full')
+  }
+  if(q.missing?.length)table('枢纽待核对库存',['物品','品质','数量'],q.missing.map(r=>[zh(r.item),zh(r.quality),r.count]),'full')
+ }
+ let recv=(['cargo','commission','freight'].includes(g)?q:q.payload)?.receiving;
+ if(recv)table('轨道收货 · 只计整批',['枢纽格数','已有库存格','可用空格','新占用格','要求保留','可收整箭','缺口','补扩展舱'],[[recv.slots,recv.used_slots,recv.empty_slots,recv.needed_empty_slots,recv.spare_slots,recv.complete_loads,recv.shortage,recv.additional_bays]],'full');
+ if(g==='steady'&&q.single_metered){
+  const b=q.single_metered, labels={stalled:'实测停产',supply:'供料不足',equipment:'进口设备不足',research_or_layout:'科技或布局不符',not_reproduced:'无法复现',superseded:'旧布局，仅供对照',power:'供电不足'};
+  metric('单组较慢窗口 / 分',b.slower_per_min);
+  if(q.grids!=null)metric('独立电网',q.grids);
+  metric('产能余量',b.reserve_pct,'%');
+  metric('标称新增 / 分',q.nominal_per_min);
+  table('按单组实收选型 · 预热后两个独立窗口',['标称 / 分','实收一 / 分','实收二 / 分','计入 / 分','组数','设备总数','结论'],q.capacity_options.options.map(p=>[
+    p.planned_per_min,...p.observed_per_min,p.credited_per_min,p.copies,p.entity_count,p.case===q.sample_case?'已选':p.reasons.length?labels[p.reasons[0].reason]:'备选，待复核'
+  ]),'full');
+  const linked=q.capacity_options.options.filter(v=>v.parallel_trial);
+  if(linked.length)table('并联实测修正 · 保留较低的可用产能',['单组记录','并联记录','较慢分区 / 分','单组原估 / 分','修正后 / 分','决策'],linked.map(v=>[
+   v.case,v.parallel_trial.case,v.parallel_trial.slowest,v.single_credit,v.credited_per_min,v.case===q.sample_case?'采用':v.derated?'调低':'备选'
+  ]),'full');
+  table('单组实测时长',['记录','第一段 / 分钟','第二段 / 分钟'],[[b.case,...b.seconds.map(x=>x/60)]])
+ }
+ if(q.outlet_tanks?.length){
+  table('出口储罐 · 假设空罐开始且无下游消耗',['液体','罐中心','排出管口','外接位置','容量','流量 / 分','单罐装满 / 分钟'],q.outlet_tanks.map(v=>[
+    zh(v.item),v.tank.join(', '),v.pipe.join(', '),v.feed_from.join(', '),v.capacity,v.per_min??'—',v.empty_fill_seconds==null?'—':v.empty_fill_seconds/60
+  ]),'full')
+ }
+ const parallel=(q.evidence?.records||[]).find(v=>v.scope==='combined_delivery');
+ if(parallel)table('整线同期验收 · 各分区后半程',['分区','实收 / 分','单组目标 / 分','实测时长 / 分钟'],Object.entries(parallel.per_block_rates).map(([k,x])=>[k,x,parallel.requested/parallel.copies,parallel.seconds/60]),'full');
+ if(g==='chemistry'&&q.auto_prime){
+  if(q.startup.water_limit)metric('暂停冷凝水位',q.startup.water_limit);
+  metric('补重油阈值',q.startup.below);metric('允许下游取油',q.startup.release_above);
+  const trials=(q.evidence?.records||[]).filter(r=>r.scope==='oil_restart');
+  if(trials.length)table('停煤与恢复 · 出口实收',['启动用时 / 分钟','停煤前 / 分','停煤 / 分钟','恢复后 / 分','补油机','接收端'],trials.map(v=>[
+    v.first_output==null?'—':v.first_output/60,v.before.received,v.shutdown_s/60,v.after.received,v.backup_idle?'稳态待机':'仍需补油',v.collection_limited?'收货受限，不计入验收':v.receiver?'外接储罐':v.buffer_verified?'内置储罐已核对':'直接取样'
+  ]),'full')
+ }
+ if(g==='expand'||g==='steady'){
+  metric('需补 / 分',q.delta_per_min);
+  if(q.added_per_min!=null)metric('新增 / 分',q.added_per_min);
+  if(q.per_block_per_min!=null)metric('单组 / 分',q.per_block_per_min)
+ }
+ if(q.requested_mw!=null)metric('需求功率',q.requested_mw,'MW');
+ if(q.net_mw!=null)metric('净功率',q.net_mw,'MW');
+ if(q.peak_mw!=null)metric('设备功率估计',q.peak_mw,'MW');
+ if(q.heat_mw>0)metric('供热需求',q.heat_mw,'MW');
+ if(q.selection)metric('采用工艺',q.selection);
+ if(g==='scrap'){metric('废料 / 分',q.feed_per_min);metric('回收机',q.recyclers)}
+ if(g==='island'&&q.assets){
+  metric('目标发射 / 分',q.launches_per_min);metric('满产期望上限 / 分',q.expected_ceiling);metric('每组物流机器人',q.robots_per_block,'台');
+  table('单组关键位置',['设备','中心坐标'],Object.entries(q.assets).map(([k,v])=>[zh(k),v.join(', ')]));
+  table('只接两种原料',['原料','满产预留 / 分'],Object.entries(q.feed_per_min).map(([k,v])=>[zh(k),num(v)]));
+  table('各组保留库存',['物料','保留','供货箱中心'],Object.entries(q.stock_per_block).map(([k,v])=>[zh(k),v,q.storage_positions[k]?.join(', ')||'—']),'full')
+ }
+ if(g==='cold_launch'&&q.parts_per_launch){
+  metric('目标发射 / 分',q.launches_per_min);metric('含余量 / 分',q.designed_per_min);metric('本地火箭燃料 / 分',q.fuel_per_min);
+  table('自动发货 · 单组单批',['货物','满箭数量','枢纽空位','进口件运输 / 箭每分'],[[q.load_item?zh(q.load_item):'另装',q.batch||'—',q.receipt_per_launch?.storage_slots||'—',num(q.import_transport.launches_per_min)]],'full');
+  metric('每组指令平台',1+q.charging_ports);
+  metric('补充充电 · '+(q.automatic_charging?'自动':'指定'),q.charging_ports+' 座');
+  amounts('外部货物带 / 分',q.payload_per_min)
+ }
+ if(g==='rocket'&&q.parts_per_launch){metric('设计发射 / 分',q.design_rate);metric('每箭组件',q.parts_per_launch)}
+ if(q.freshness?.at_use_pct!=null){
+  let f=q.freshness;
+  table('农业科技包 · 保鲜预算',['起始新鲜度','等待与运输','使用时新鲜度','剩余时间','消耗倍率'],[[num(f.starting_pct)+'%',num(f.age_seconds/60)+' 分',num(f.at_use_pct)+'%',num(f.remaining_seconds/60)+' 分',num(f.consumption_factor)]],'full')
+ }
+ if(q.spoilage_trial){let z=q.spoilage_trial;
+  let h=panel('新鲜度折算 · 隔离服单机对照','full');h.append(el('p','sub',z.summary));
+  table('农业科研包消耗',['设备','初始 → 结束','完成单位','红瓶实耗','农业瓶实耗','农业瓶预计'],z.tests.map(v=>[zh(v.lab),v.start_pct+'% → '+v.end_pct+'%',v.units,v.normal,v.agricultural,v.expected]),'full')
+ }
+ if(g==='science'&&q.labs){metric('研究单位 / 分',q.achievable_units_per_min);metric('实验室',q.labs);metric('预计时间',q.estimated_minutes,'分')}
+ if(q.route){metric('航程',q.route.total_km,'km');metric('建造发射',q.construction.launches,'次');metric('平台质量',q.starter.weight_kg/1000,'t');metric('最低日照额定光伏',q.metrics.solar_mw,'MW')}
+ if(g==='cargo'&&q.launches!=null){metric('发射次数',q.launches);metric('货物质量',q.total_kg,'kg');metric('所占仓位',q.storage_slots,'格')}
+ if(g==='landing'&&q.capacity){metric('目标仓位',q.required_slots,'格');metric('建成容量',q.capacity,'格')}
+ if(g==='freight'&&q.service){
+  const s=q.service;
+  metric('船数',s.fleet);metric('发射井',s.silos);metric('每班火箭',s.launches_per_visit);metric('往返用时',num(s.cycle_s/60),'分');
+  let h=panel('航点与时刻','full');h.append(el('p',null,q.stops.map(zh).join(' → ')));
+  h.append(el('p','sub','计划每 '+num(s.interval_s/60)+' 分钟一班。去程约 '+num(s.one_way_s)+' 秒，返程约 '+num(s.return_s)+' 秒，起运停留 '+num(s.origin_s)+' 秒，目的地停留 '+num(s.destination_s)+' 秒。'));
+  if(s.warmup_s)h.append(el('p','hint','暖机预留 '+s.warmup_s+' 秒。货物已备齐时，首批预计 '+num(s.first_delivery_s/60)+' 分钟落地。'));
+  table('分段用时 · 秒',['起点','终点','基础用时','最长复核记录','计划含余量','风险'],s.legs.map(x=>[zh(x.start),zh(x.end),num(x.cruise_s),x.tested?num(x.slowest_s):'—',num(x.scheduled_s),x.at_risk?'超预算':x.tested?'已覆盖样本':'待试航']),'full');
+  table('货单与地面接收',['货物','每班发运','目标 / 分','接收库存'],Object.entries(q.per_trip).map(([k,n])=>[zh(k),n,q.items_per_min[k],q.pad_targets[k]]),'full');
+  if(q.hub_requests?.length)table('枢纽请求 · 待核对',['起运地','货物','目标库存','最低运量'],q.hub_requests.map(t=>[zh(t.import_from),zh(t.item),t.count,t.min_delivery]),'full');
+  if(q.offload)table('地面另收 · 平台副产物',['物品','地面目标库存'],Object.entries(q.offload).map(([k,n])=>[zh(k),n]));
+  table('发射井原料',['物品','平均 / 分','装货期 / 分','每班备货'],Object.entries(q.origin_components_per_min).map(([k,n])=>[zh(k),n,q.peak_components_per_min[k],q.origin_buffer[k]]),'full');
+  table('易腐货物估计',['物品','装箱前','到站时','使用时','剩余分钟'],Object.entries(q.perishables).map(([k,t])=>[zh(k),num(t.starting_pct)+'%',num(q.on_arrival[k].at_use_pct)+'%',num(t.at_use_pct)+'%',num(t.remaining_seconds/60)]),'full')
+ }
+ if(q.lightning_cover){
+  let a=q.lightning_cover;
+  table('雷电覆盖 · 核对最终布局和预留接口',['核对点数','接闪设备','补装前缺口','新增接闪设备','新增电杆','新增未并网','剩余缺口'],[[a.centres,a.attractors,a.before,a.added,a.relays||0,a.off_grid_added,a.uncovered]],'full')
+ }
+ if(q.extraction_jobs?.length){
+  table('上游采集需求 · 还需选址',['资源','每分钟','取得方式','下一步'],q.extraction_jobs.map(v=>[zh(v.item),v.per_min,({solid:'采矿机',well:'抽油机',shore:'海上泵'})[v.method],'提供 '+zh(v.planet)+' 现场视野']),'full');
+ }
+ if(g==='outpost'&&q.connections?.length){
+  const e=q.electricity;
+  metric('采集区负载',e.field_mw,'MW');
+  metric('总用电峰值',e.peak_mw,'MW');
+  if(e.net_mw!=null)metric('并网后净出力',e.net_mw,'MW');
+  metric('剩余外供入口',d.ports.filter(p=>p.kind==='input').length,'个');
+  table('采集到生产 · 同图直连',['原料','设备','数量','需求 / 分','全开估计 / 分','采集端末格','入厂格'],q.connections.map(v=>[zh(v.item),zh(v.machine),v.count,v.demand_per_min,v.peak_per_min,v.route_end.join(', '),v.factory_inlet.join(', ')]),'full');
+  table('矿床和井口 · '+num(q.horizon_min)+' 分钟预算',['原料','可见余量','保守满速 / 分','平均消耗 / 分钟','期末可供 / 分','覆盖格数','核算依据'],q.connections.map(v=>[zh(v.item),v.field.stock??'持续抽取',v.field.full_speed_min??'—',v.field.expected_min??'—',v.horizon_per_min,v.field.unique_tiles,v.field.expected_only?'按平均值 · 需复测':v.field.type==='shore'?'已确认岸线':'保守']),'full');
+  const offset=q.connections.filter(v=>v.field.offset_pair);
+  if(offset.length)table('错位双矿机 · 分别落到两侧带面',['物料','单侧带宽 / 分','两侧设计流量 / 分','消耗率','矿机中心格'],offset.map(v=>[zh(v.item),v.field.lane_capacity,v.field.lane_per_min.map(num).join(' / '),num(v.field.drain*100)+'%',v.field.drills.map(d=>d.tile.join(', ')).join(' → ')]),'full');
+  const records=(q.evidence?.records||[]).filter(v=>v.scope==='field_receipts');
+  if(q.heat_distribution){
+   const h=q.heat_distribution,t=q.bootstrap;
+   metric('热管覆盖',d.heating?.uncovered?'有缺口':'布局覆盖');
+   table('玄冥星 · 防冻与地面施工',['热源','热管总数','新增连接','最远段数','外接热口','混凝土上限','工区防冻需求 MW'],[[h.external?'图外供热':'图内电站',d.heating.pipes,h.added,h.furthest_hops,h.inlet_count,d.ground.count,h.thermal_load_mw]],'full');
+   if(h.external)list(panel('开机条件','full'),['需要外部供电和热源。铺好混凝土，复核所有热管入口、进出料口和最远端的温度。']);
+   if(d.heat_connections?.required?.length){
+    const a=d.heat_connections;table('热源接入 · 坐标',['类型','接入格','热管格'],[...a.required.map(r=>['需要接通',r.connect_from.join(', '),r.pipe.join(', ')]),...a.optional.map(r=>['可选辅助',r.connect_from.join(', '),r.pipe.join(', ')])],'full');
+   }
+   const joins=q.connections.filter(v=>v.underground);
+   if(joins.length)table('地下管道接入 · 两端需分别保温',['原料','工厂端','采集端','外侧管道格'],joins.map(v=>[zh(v.item),...v.underground.ends.map(t=>t.join(', ')),v.underground.field_pipe.join(', ')]),'full');
+   if(t){
+    table('开机预留 · 供热稳定前分批补料',['保守预热 / 分','启动外电 MW','热网容量 MJ/K','新增防冻 MW'],[[t.preheat_seconds/60,t.external_drive_mw,h.warm_mass_mj_per_k,h.extra_heat_mw]],'full');
+    amounts('电站预热期备料 · 首批装入后按消耗补料',t.initial_items,'数量');
+   }
+   if(q.local_water){
+    const l=q.local_water;
+    table('氨海现场制水 · 无需外接电站水源',['氨溶液 / 分','融水 / 分','需水 / 分','融冰区用电 MW','启动存水','须处理副产物'],[[l.input_per_min,l.water_per_min,l.required_per_min,l.power_mw,t.initial_water,zh(l.byproduct)]],'full');
+   }
+   const island=records.filter(v=>v.isolated).map(v=>v.isolated);
+   if(island.length)table('隔离服 · 启动与断开外电后的运行',['启动方式','首次发电 / 分','预热 / 分','启动外电 MJ','计量分钟','后续外电 MJ','累计化冰供水','累计收氨'],island.map(s=>[s.control==='observed'?'观测判定':s.has_starter===false?'无启动外电':'保守计时',s.first_power_s/60,s.preheat_s/60,s.aux_mj,s.secs/60,s.post_aux_mj,s.melted,s.ammonia]),'full');
+   const polar=records.filter(v=>v.heat_trial);
+   if(polar.length)table('游戏内井区 · 后半程防冻和收货',['实测分钟','供热条件','最低管温 °C','冻结采样次数','收货端冻结','停电采样','成品实收'],polar.map(v=>[v.seconds/60,v.heat_trial,v.min_temp,v.frozen,v.cold_receiver,v.unpowered,v.delivered]),'full');
+  }
+  else if(q.bootstrap)amounts('电站首次手动投料',q.bootstrap.initial_items,'数量');
+  else list(panel('开机条件','full'),['需要外部电网。请把采集和加工设备的用电都计入。']);
+  if(records.length)table('矿区联建 · 下游独立实收',['记录分钟','净收货','全记录 / 分','后段一 / 分','后段二 / 分','外电 MJ','蒸汽机 MJ'],records.map(v=>[v.seconds/60,v.delivered,v.elapsed_rate??v.delivered*60/v.seconds,...v.delivered_rates,v.external_mj,v.generated_mj]),'full');
+  const reserve=records.filter(v=>v.reserve_trial).map(v=>v.reserve_trial);
+  if(reserve.length){
+   table('从开矿计时 · 任务时长与矿床消耗',['目标分钟','选择依据','满消耗 / 分钟','平均消耗 / 分钟','可采矿量','期内消耗','观测总分钟','首次挖空 / 分钟','超期收货 / 分'],reserve.map(s=>[s.requested_min,s.policy==='expected'?'平均':'满消耗',s.conservative_min,s.expected_min,s.reachable,s.depleted,s.monitored_min,s.first_empty_min??'未观测到',s.after_goal_rate??'样本不足']),'full');
+   const belts=reserve.filter(s=>s.lanes).map(s=>s.lanes);
+   if(belts.length)table('错位矿机 · 两侧带面实测',['分钟','左右侧有货采样','总采样','两台矿机分别消耗 / 分','回收机处理 / 分','矿机非工作采样'],belts.map(s=>[s.seconds/60,s.occupied.join(' / '),s.samples,s.drain_per_min.map(num).join(' / '),s.recycle_per_min,s.idle]),'full');
+  }
+  const balances=records.filter(v=>v.water_balance).map(v=>v.water_balance);
+  if(balances.length)table('融冰与出货 · 同一时刻的水量核对',['观测分钟','已制水','下游实收','厂内存水','其中储罐','收货管存水','核对次数'],balances.map(b=>[b.seconds/60,b.made,b.received,b.onsite,b.tank,b.customer,b.samples]),'full');
+  const cold=records.flatMap(r=>r.cold_delivery||[]);
+  if(cold.length)table('从矿机开工起 · 独立出口累计水量',['开机分钟','产水','厂内留存','实收','实收 / 分'],cold.map(b=>[b.seconds/60,b.made,b.onsite,b.received,60*b.received/b.seconds]),'full');
+  const repairs=records.filter(v=>v.repair).map(v=>v.repair);
+  if(repairs.length)table('游戏内补建一台矿机 · 其余实体编号保持不变',['补建落点','保留设备','运行采样','复测分钟','实收','实收 / 分'],repairs.map(r=>[r.position.join(', '),r.retained,r.working+' / '+r.samples,r.seconds/60,r.received,r.per_min]),'full');
+ }
+ if(g==='reinforce'&&q.retained){
+  metric('保留原设备',q.retained.count,'件');
+  metric('本次新增',d.place?.length||0,'件');
+  if(q.downstream)metric('下游目标',q.downstream.goal,zh(q.downstream.item)+'/分');
+  if(q.installed?.length){
+   metric('已登记支线批次',q.installed.length);
+   table('已接入矿带 · 本次重新核对',['施工完成刻','本批设备','峰值 MW','资源','当前余量','在原需求下可维持 / 分','供矿状态'],q.installed.flatMap(old=>old.readings.map(r=>[old.completed_tick,old.count,old.peak_mw,zh(r.item),r.stock,r.demand_min,({ok:'充足',depleted:'已不足',reserve:'需接替'})[r.status]])),'full');
+  }
+  const changes=q.branches||[{previous:q.previous,merge:q.merge,extraction:q.extraction}];
+  table('原矿带接替 · 仅新增支线，原矿机保留',['资源','原余量','原目标可维持 / 分','新矿区保守 / 分','接入旧带坐标','支线朝向','新增峰值 MW'],changes.map(({previous:r,merge:m,extraction:a})=>[
+   zh(r.item),r.stock,r.demand_min,a?.full_speed_min??'无需接替',m?.at?.join(', ')??'—',({north:'向北',south:'向南',west:'向西',east:'向东'})[m?.side]||'—',m?.power?.extra_peak_mw||0
+  ]),'full');
+  if(q.combined_load){
+   const load=q.combined_load;
+   table('原电站带新矿机 · 假设原设备继续运行',['电站净出力 MW','合计负荷 MW','含预留需求 MW','净余量 MW'],[[load.net_mw,load.load_mw,load.required_mw,load.surplus_mw]],'full');
+  }
+  const added=changes.filter(v=>v.merge);
+  if(added.length)table('接电复查 · 放置后确认同网',['资源','原电杆','新增电杆','中继杆数量','旧带编号'],added.map(({previous:r,merge:m})=>[zh(r.item),m.power.old.join(', '),m.power.new.join(', '),m.power.relays.length,m.unit]),'full');
+  const trials=(q.evidence?.records||[]).filter(v=>v.scope==='resupply');
+  if(trials.length)table('接替后原工厂的游戏内实收',['成品','验证分钟','前后相同编号','交货量','后段一 / 分','后段二 / 分','验收'],trials.map(v=>[zh(v.product),v.seconds/60,v.kept,v.delivered,...v.delivered_rates,v.passed?'达标':'需复核']),'full');
+  for(const r of trials)if(r.followup){
+   const t=r.followup;
+   table('结束首轮验收后继续观察 · 从接入支线计时',['开始 / 分','结束 / 分','额外实收','末次到货 / 分','均速','最低分段均速','8 段验收'],[[t.start_min,t.end_min,t.received,t.last_receipt_min??'—',t.average,t.minimum,t.met_all?'全部达标':'有掉速或异常']],'full');
+   table('后续观察 · 矿量变化包含矿带暂存',['来源','资源','起始量','已消耗','剩余量','本段首次减少 / 分','挖空 / 分'],t.resources.filter(m=>m.start>0).map(m=>[m.layer==='original'?'原矿带':'接替带',zh(m.item),m.start,m.used,m.left,m.first_drop_min??'未消耗',m.empty_min??'未挖空']),'full');
+   table('后续各段 · '+zh(r.product)+'实收',['起始分钟','终止分钟','实际入账','实收 / 分','目标 / 分'],t.intervals.map(s=>[s.start_min,s.end_min,s.received,s.per_min,r.requested]),'full');
+  }
+ }
+ if(['extract','reinforce'].includes(g)&&q.extraction){
+  const a=q.extraction,drills=a.drills;
+  metric(zh(a.machine),a.machine_count,'台');
+  metric('全开估计 / 分',a.peak_per_min);
+  metric('核算时长',a.horizon_min,'分钟');
+  metric('持续供给',a.expected_only?'仅平均值满足':a.horizon_ok?'预算足够':'需补充');
+  if(a.drain<1)metric('按平均消耗估算',a.expected_min,'分');
+  if(q.electricity?.peak_mw)metric(g==='reinforce'?'新增峰值':'外部供电',q.electricity.peak_mw,'MW');
+  if(a.type!=='shore')metric('采矿产能加成',a.productivity_pct,'%');
+  const dir={north:'北',south:'南',east:'东',west:'西'};
+  if(a.type==='solid'){
+   table('覆盖与带宽 · 重叠格只计一次',['不重复矿格','合计余量','保守满速时长 / 分','每侧带宽 / 分','两侧负载 / 分'],[[a.unique_tiles,a.stock,a.full_speed_min,a.lane_capacity,a.lane_per_min.map(num).join(' / ')]],'full');
+   table('采矿机 · 覆盖量不可直接相加',['机心矿格','出矿方向','覆盖矿格','范围余量','独占余量','重叠机数','保守时长 / 分'],drills.map(v=>[v.tile.join(', '),dir[v.direction],v.reach_tiles,v.observed,v.exclusive,v.competing,v.reserve_min]),'full');
+  }else if(a.type==='well'){
+   table('井口流量 · 按当前余量和最大衰减核算',['井口','当前余量','出管位置','现在 / 分','期末估算 / 分','耗尽时间 / 分'],drills.map(v=>[v.tile.join(', '),v.observed,v.outlet.join(', '),v.now_per_min,v.end_per_min,v.full_speed_min??'可持续，流量衰减']),'full');
+  }else{
+   table('从岸边抽取 '+zh(q.item),['放泵格','抽取格','接管格','泵额定 / 分'],drills.map(v=>[v.tile.join(', '),v.intake.join(', '),v.outlet.join(', '),v.now_per_min]),'full');
+  }
+  if(d.heat_connections?.required?.length)table('外部供热 · 接口与收货端都要保温',['热管入口','从此格接入','图内保温 kW'],d.heat_connections.required.map(v=>[v.pipe.join(', '),v.connect_from.join(', '),d.heating.demand_kw]),'full');
+  const trials=(q.evidence?.records||[]).filter(v=>v.scope==='extraction_receipts');
+  if(trials.length)table('实机验收 · 独立收货箱或储罐',['持续分钟','净收货','矿床读数变化量','后半程首段 / 分','次段 / 分','冻结采样次数'],trials.map(v=>[v.seconds/60,v.delivered,a.type==='shore'?'—':v.depleted,...v.delivered_rates,v.frozen]),'full');
+ }
+ if(g==='powered'&&q.electricity){
+  const e=q.electricity,b=q.bootstrap,t=q.heat_distribution;
+  metric('生产峰值',e.production_mw,'MW');
+  metric('设计负载',e.design_mw,'MW');
+  if(e.net_mw!=null)metric('机组净出力',e.net_mw,'MW');
+  else metric('无雷储备',e.storage_mj,'MJ');
+  const types={boiler:'锅炉',acid:'硫酸中和',tower:'供热塔',fission:'核裂变',fusion:'核聚变',solar:'太阳能',lightning:'雷电'};
+  table('全厂供电 · 机组自耗已扣除',['方式','组数','额外负载 MW','机组自耗 MW','余量 MW','启动外援 MW','预热预算 / 分钟'],[[
+   types[q.mode]||q.mode,q.station_copies,e.extra_mw,e.auxiliary_mw,e.surplus_mw??'待实测',b.external_drive_mw,b.preheat_seconds/60]],'full');
+  if(e.backup_mw)list(panel('雷暴间歇','full caution'),['按 '+num(e.quiet_seconds)+' 秒储备电量，建议保留 '+num(e.backup_mw)+' MW 备用容量。连续观察多个昼夜，现场核对最低储电。']);
+  if(t?.connected)table('玄冥星热网',['保温负荷 MW','生产设备','配热管数','本次接通新增','最远热管距离','整网热容 MJ/K'],[[e.thermal_load_mw,t.served,t.distribution_pipes,t.added,t.furthest_hops,t.warm_mass_mj_per_k]],'full');
+  amounts('电站启动库存',b.plant_stock,'数量');
+  amounts('生产循环启动库存',b.production_stock,'数量');
+  if(q.first_fill_ports?.length)table('首次生产投料 · 并网后一次送入',['物品','进料位置','送往','数量'],q.first_fill_ports.map(v=>[zh(v.item),v.feed_from?.join(', ')||'—',zh(v.consumer),v.amount]),'full');
+  else amounts('可选 · 生产区首次备料',b.suggested_fill,'数量');
+  if(q.pickup_check){
+   const check=q.pickup_check, verified=check.status==='passed', a=check.suggested_slots;
+   const box=panel('图外收货箱 · '+(a?'已验证的最小箱容 '+a+' 格，可放 '+num(check.suggested_capacity)+' 件':'暂无已通过的箱容'), 'full');
+   list(box,[check.note,...(check.requested_slots?[(verified?'所选格数通过。':check.selected?'所选格数有漏单或设备异常。':'尚无所选格数的对应试验。')]:[])]);
+   if(a&&a!==check.requested_slots){
+    const apply=el('button',null,'试算 '+a+' 格');apply.type='button';apply.onclick=()=>showRequest({...req,pickup_slots:a});box.append(apply);
+   }
+   if(check.tested.length)table('同一取货计划 · 各组的最大漏单量',['箱格','可放件数','试验次数','停取前','恢复后','其中末段','恢复时库存下限','验收'],check.tested.map(t=>[t.slots,t.capacity,t.trials,t.before_max,t.after_max,t.late_max,t.at_reopen_min,t.passed?'通过':'需调整']),'full');
+  }
+  const pickups=(q.evidence?.records||[]).filter(r=>r.scope==='scheduled_pickup');
+  for(const v of pickups){
+   const desc=panel('限量取货 · 允许库存 '+v.capacity+' 个',v.passed?'full':'full caution');
+   list(desc,['开机 20 分钟后开始取货。停取时有 '+v.hold_at_close+' 个，35 分钟后恢复取货时有 '+v.hold_at_open+' 个，最多容纳 '+v.capacity+' 个。'+(v.resume_s==null?'观测结束前未见新的成品入箱。':'恢复取货约 '+num(v.resume_s)+' 秒后观测到新成品入箱。'),'每次仅取当期所需，缺货不补单。下游没取走的库存不计入实收。最后 40 分钟包含在恢复期内。']);
+   table('按需交付 · 库存上限 '+v.capacity+' 个',['取货阶段','需求','按时取到','缺货','成品入箱'],[['停取前',v.before],['恢复后',v.after],['其中最后约 40 分钟',v.late]].map(([name,w])=>[name,w.orders,w.received,w.misses,w.production]),'full');
+  }
+  const tests=(q.evidence?.records||[]).filter(r=>r.scope==='onsite_power');
+  if(tests.length)table('独立供电试验 · 切断启动电源后',['独立运行 / 分钟','预热期外接 MJ','后半程首段 / 分','后半程次段 / 分','欠电采样次数','冻结采样次数'],tests.map(v=>[v.off_grid_s/60,v.external_mj,...v.delivered_rates,v.unpowered,v.frozen]),'full')
+ }
+ if(g==='powered'||g==='reclaim'){
+  if(q.receipt_points?.length)table('成品验收位置 · 只统计生产区',['分区','物品','出口位置','统计口径'],[...q.receipt_points,...q.excluded_points].map(v=>[v.block,zh(v.item),v.position.join(', '),q.receipt_points.includes(v)?'计入实收':'同名拆解物，单独计数']),'full');
+ }
+ if(g==='reclaim'){
+  if(q.light_oil_limit)metric('轻油限位',q.light_oil_limit);
+  amounts('中间品带上库存上限',q.belt_buffers,'件');
+  metric('供入废料 / 分',q.feed_per_min?.scrap??'—');
+  if(q.recyclers)metric('分选回收机',q.recyclers,'台');
+  if(q.water_per_min!=null)metric('内部制水 / 分',q.water_per_min);
+  if(q.internal_tanks?.length)table('工区内储罐',['分区','液体','罐中心','容量'],q.internal_tanks.map(c=>[c.block,zh(c.item),c.pos.join(', '),c.capacity]));
+  const proofs=(q.evidence?.records||[]).filter(r=>r.scope==='scrap_to_product')
+  if(proofs.length)table('游戏内废料联产 · 限量进料',['后半程首段 / 分','后半程次段 / 分','实测供水管网实体数','未计入同名物品','掉电设备采样次数'],proofs.map(r=>[...r.delivered_rates,r.segments.map(n=>n.actual).join(' / '),r.excluded_output,r.unpowered]),'full')
+ }
+ if(g==='district'&&q.launch_fit){
+  let a=q.launch_fit;
+  const reject=p=>({late:'首批晚于要求',repeat:'复测未通过',changed:'布局已变化',site:'场地或技术不符',delivery:'发射余量不足',
+   supply:'每分钟还缺 '+num(p.gap)+' '+(p.item?zh(p.item):''),equipment:'还缺 '+num(p.gap)+' 台 '+(p.item?zh(p.item):'')})[p.code]||p.code;
+  const show=t=>Object.entries(t).map(([k,v])=>zh(k)+' '+num(v)).join('、')||'无';
+  table('限供发射实测选型 · 后半程取两种口径的较低值',['设备数','进口设备','原料 / 分','首批 / 秒','计入 / 箭每分','结论'],a.options.map(t=>[
+    t.entity_count,show(t.equipment_needed),show(t.metered_per_min),t.first_batch_s??'—',t.credit_per_min,
+    t.selected?'已选 · 同图复核':t.reason.length?t.reason.map(reject).join('，'):'备选 · 待核对场地'
+  ]),'full');
+  list(panel('选型依据','full'),[
+   '优先'+({entities:'减少设备',first:'尽早到货',cadence:'提高实收频率'})[a.objective]+'。按目标频率再留 '+num(a.margin_pct)+'% 余量。'+(a.first_by_s==null?'':'首批最迟 '+num(a.first_by_s)+' 秒。'),
+   '按轨道收货点计时，外供电力与每箭 1,000 件铁板载荷。其他货物需重新验证。',
+   ...(a.unchecked_supply?.length?['未填写流量上限，需确认产能 '+a.unchecked_supply.map(zh).join('、')+'。']:[])
+  ])
+ }
+ if(g==='district'||g==='reclaim'||g==='powered'){
+  if(q.goal?.kind==='rocket')metric('发射目标 / 分',q.goal.launches_per_min);
+  if(q.grids!=null)metric('独立电网',q.grids);
+  if(q.connections?.length){metric('跨区连接',q.connections.reduce((s,e)=>s+e.tiles,0),'段');metric('跨区地下连接',q.connections.reduce((s,e)=>s+(e.underground_pairs||0),0),'对')}
+  if(!q.assumptions?.measured_site)list(panel('场地假设','full caution'),['当前使用已整备的矩形。施工前在请求里换成真实地形或多张现场视野，重新规划。'])
+  for(let [w,t] of Object.entries(q.imported_machines_by_planet||{}))amounts(zh(w)+' · 运入设备',t,'台数')
+ }
+ if(g==='chain'&&q.tasks){
+  metric('分区',q.tasks.length);metric('跨区运输',q.transport.length);
+  table('各星球同时负载',['地表','设备峰值 MW','需供热 MW'],Object.entries(q.peak_mw_by_planet).map(([w,v])=>[zh(w),v,q.heat_mw_by_planet[w]||0]),'full');
+  table('分区施工清单',['区域','任务','需求 / 分','设计 / 分','组数','单组范围'],q.tasks.map(t=>[zh(t.planet),zh(t.item||t.kind),t.per_min??'—',t.design_per_min??'—',t.copies,t.size?.join(' × ')||'轨道']),"full");
+  const imports=q.tasks.flatMap(t=>Object.entries(t.imported_machines||{}).map(([k,v])=>[zh(v.planet),zh(t.planet),zh(k),v.count]));
+  if(imports.length)table('一次性设备运输',['来源','工区','设备','台数'],imports,'full');
+  }
+ if(g==='chain'||g==='district'){
+  for(let [key,title] of [['resources_by_planet','本地原料'],['imports_by_planet','跨星球原料'],['provided_by_planet','外供物料'],['startup_fluids_by_planet','启动液']]){
+   for(let [w,t] of Object.entries(q[key]||{}))amounts(zh(w)+' · '+title,t,key==='startup_fluids_by_planet'?'初始库存':'每分钟')
+  }
+  if(q.transport?.length)table('星际运输',['出发地','接收地','物品','箭 / 分'],q.transport.map(t=>[zh(t.source),zh(t.destination),Object.keys(t.items_per_min).map(zh).join('、'),t.launches_per_min??'投料']),'full');
+  amounts('终端初始缓冲',q.buffer,'数量');
+ }
+ if(q.copies>1)metric('并联组数',q.copies);
+ if(g==='reconcile'&&q.report){
+  metric('保留设备',q.report.retained);metric('施工虚影',q.report.ghosts);metric('缺失实体',q.report.missing);metric('冲突',q.report.conflicts);
+  if(q.conflicts.length)table('现场冲突',['实体','坐标','原因'],q.conflicts.map(t=>[zh(t.item),t.at.join(', '),t.reason]),'full');
+  if(q.batch){
+   let t=q.batch;
+   metric('本批 / 上限',t.selected+' / '+t.limit);metric('尚待续建',t.remaining);metric('等待扩大选区',t.blocked_by_window);
+   if(q.deferred_links?.length)metric('后续批次接线',q.deferred_links.length)
+  }
+  if(q.connections){
+   let t=q.connections,s={power:'供电',circuit:'控制线',tunnel:'地下连接'};
+   table('现场连接 · 按实际端点复核',['类型','原图直连','同网绕接','待施工','缺失','复查'],Object.entries(t.by_kind).map(([k,v])=>[s[k]||k,v.confirmed||0,v.routed||0,v.pending||0,v.missing||0,(v.unknown||0)+(v.disputed||0)]),'full');
+   if(t.alternate_paths.length)table('电杆替代路径',['起点','经过','终点'],t.alternate_paths.map(p=>[p[0].join(', '),p.slice(1,-1).map(r=>r.join(', ')).join(' → '),p[p.length-1].join(', ')]),'full');
+   if(t.problems.length)table('连接待处理',['类型','起点','终点','状态'],t.problems.map(v=>[s[v.kind],v.start.position.join(', '),v.end.position.join(', '),({missing:'缺少连接',unknown:'待观测',disputed:'两端不一致'})[v.state]]),'full')
+  }
+  if(q.link_back?.length)table('补建后接回原网络',['新增','原网络','接点编号'],q.link_back.map(t=>[zh(t.new.item)+' '+t.new.position.join(', '),zh(t.existing.item)+' '+t.existing.position.join(', '),t.new.connector+' → '+t.existing.connector]),'full')
+ }
+ if(q.survey?.surface==='vulcanus'||q.survey?.territory_checked!=null){
+  metric('排除领地区块',q.survey.territory?.length||0);
+  metric('领地已核对',q.survey.territory_checked?'是':'待核对')
+ }
+ if(q.survey){metric('可建地块',q.survey.free_tiles);metric('连通区域',q.survey.island_count);metric('未勘察格',q.survey.unknown)}
+ if(g==='upgrade_check'&&q.counts){
+  metric('目标设备',q.total);metric('已到位',q.counts.complete||0);metric('等待机器人',q.counts.pending||0);metric('待标记',q.counts.ready||0);
+  if(q.conflicts.length)table('复查设备',['位置','问题','原设备','目标设备'],q.conflicts.map(v=>[v.at.join(', '),v.reason,zh(v.old),zh(v.new)]),'full');
+ }
+ if(q.changes){metric('改动',q.changes.length,'处');if(q.unchanged!=null)metric('保留',q.unchanged,'个')}
+ if(q.delivery?.one_train_per_min){
+  const t=q.delivery;
+  metric('单列上限 / 分',t.one_train_per_min);
+  if(q.site_search){
+   const p=q.site_search;
+   if(p.mode==='auto'){
+    table('沿岸找站 · 核对矿床、装卸通道、桥跨及两岸接线',['站台','位置要求','选用轨道中心','连通陆地 / 格'],['装车','卸车'].map((label,i)=>[label,p.requested[i]?.join(', ')||'自动选择',p.actual[i].join(', '),p.land[i]]),'full');
+    table('地形筛选 · 以能接通完整工厂为准',['跨水面或悬崖 / 格','矿格到装车侧距离 / 格','两端陆地','核对桥位','试排工厂'],[[p.crossing_tiles,p.ore_tiles,p.different_land?'分离':'相通',p.checked,p.planned]],'full');
+   }else table('自动选址 · 在两端各 '+num(p.radius)+' 格内核对车站、接口和桥跨',['站台','原定轨道中心','选用轨道中心','横向平移','纵向平移'],['装车','卸车'].map((label,i)=>[label,p.requested[i].join(', '),p.actual[i].join(', '),...p.shift[i]]),'full');
+  }
+  table('专列时刻表 · 核对两端站名',['装车站','卸车站','货物','车厢数','发车条件','卸车离站条件','车厢合计容量'],[[...q.stations,zh(t.item),t.wagons,t.depart_at?'至少 '+num(t.depart_at)+' 件':'满载','卸空',t.per_train]],'full');
+  table('发车间隔与站台缓冲',['需求 / 分','估计往返秒','目标允许间隔 / 秒','卸车带上限 / 分','缓存最低件数','站台容量'],[[t.requested_per_min,t.cycle_seconds,t.max_departure_interval_s,t.belt_limit_per_min,t.minimum_buffer,q.buffer_items]],'full');
+  if(g==='railworks'){
+   metric('首车装货下界',t.first_departure_min_s,'秒');
+   metric('矿机与专列合计上限',q.transfer_limit_per_min,'件/分');
+   const layout={standard:'原侧',load:'装车侧翻面',drop:'卸车侧翻面',both:'两侧翻面'};
+   if(q.alternatives?.length)table('比较站台两侧 · 保留直轨位置',['站台布置','分配矿机顺序','地面设备','接厂带长 / 格','清理格','选择'],q.alternatives.map(v=>[layout[v.layout],v.order==='front'?'从车头':'从车尾',v.count,v.connectors.join(' / ')||'直接收货',v.clear,q.dock_layout===v.layout?'采用':'—']),'full');
+   table('装车侧 · 每节车厢独立采矿',['车厢','矿机','数量','供料需求 / 分','全开 / 分','可采矿量','保守维持 / 分钟','装车带入口'],q.connections.map(c=>[c.wagon,zh(c.machine),c.count,c.demand_per_min,c.peak_per_min,c.field.stock,c.field.full_speed_min,c.factory_inlet.join(', ')]),'full');
+   if(q.fuel_return){
+    const f=q.fuel_return;
+    table('卸车站补料 · 首次发车前手动装入燃料',['燃料','每台预装','机车数','回收带','车头补给点','余料出口','保障采矿 / 分钟'],[[zh(q.fuel),q.startup.per_locomotive,q.startup.locomotives,f.from_belt.join(', '),f.feeds.map(x=>x.join(', ')).join(' / '),f.overflow.join(', '),q.horizon_min]],'full');
+   }else table('单独供电 · 机车燃料从装车端补充',['装车侧峰值 MW','卸车侧峰值 MW','机车燃料','燃料入口','采矿保障 / 分钟'],[[q.shore_power_mw.load,q.shore_power_mw.drop,zh(q.fuel),d.ports.filter(p=>p.purpose==='locomotive').map(p=>p.feed_from.join(', ')).join(' / '),q.horizon_min]],'full');
+   if(q.shore_storage){
+    table('两岸分别蓄电 · 先观察实际雷电来量',['位置','峰值 MW','蓄电池','容量 MJ','最大充放电 MW','满电按峰值可用秒','接电避雷设施','未覆盖点'],Object.entries(q.shore_storage).map(([side,v])=>[side==='load'?'装车':'卸车',v.peak_mw,v.accumulators,v.storage_mj,v.charge_mw,v.from_full_s,Object.entries(v.connected).map(([k,n])=>zh(k)+' × '+n).join('、'),v.coverage.uncovered]),'full');
+   }
+   if(q.receivers.length)table('卸车端 · 直接接入收货工厂',['车厢','卸货出口','工厂入口','连接带长','工厂左上角'],q.receivers.map(c=>[c.wagon,c.from_belt.join(', '),c.to_belt.join(', '),c.path.length,c.anchor.join(', ')]),'full');
+   const actual=(q.evidence?.records||[]).filter(r=>r.rail_trial);
+   if(q.train_placement){
+    const loc=q.train_placement;
+    table('含车整图 · 仅此实测版本的游戏落点',['模式','点击坐标','实体数','含车图指纹'],[['普通 · 北向',loc.click.join(', '),loc.entities,loc.with_train_sha256.slice(0,12)]],'full');
+   }
+   for(const r of actual)if(r.lightning_trial){
+    const m=r.lightning_trial;
+    table('原生岛屿 · 从蓄电完成并启动采矿起计时',['完整昼夜','开矿前等待秒','外电 MJ','机车预供燃料','悬崖','油海格','石块及遗迹'],[[m.whole_days,m.wait_before_mining_s,m.external_mj,m.supplied_fuel,m.cliffs,m.wet_tiles,m.rocks_and_ruins]],'full');
+    if(m.refuel){
+     table('机车实测 · 仅参加启动的燃料由外部提供，回收余料实收 '+num(m.refuel.overflow)+' 件',['车头','起始预装','首次补料 / 秒','最低库存','最高库存','末次库存','至少回补'],m.refuel.engines.map((e,i)=>[i+1,e.start,e.first_s,e.minimum,e.maximum,e.last,e.replenished]),'full');
+    }
+    table('两岸实测 · 电网分别计量',['位置','蓄电池','满电 MJ','开矿电量 %','最低电量 %','末次电量 %','收集雷电 MJ'],Object.entries(m.banks).map(([k,b])=>[k==='load'?'装车':'卸车',b.count,b.capacity_mj,b.start_pct,b.minimum_pct,b.last_pct,b.generated_mj]),'full');
+   }
+   if(actual.length){
+    table('隔离服 · 从开矿到对岸成品入库',['实测分钟','首发 / 秒','首次到货 / 秒','发车次数','满程实收 / 分','后段一 / 分','后段二 / 分','累计净收货'],actual.map(r=>[r.seconds/60,r.rail_trial.first_departure_s,r.rail_trial.first_receipt_s,r.rail_trial.departures,r.elapsed_rate,...r.delivered_rates,r.delivered]),'full');
+    table('专列运行记录',['开矿消耗','实际出站装载范围','平均发车间隔 / 秒','最长间隔 / 秒','首小时实收','两岸用电 MJ','异常采样'],actual.map(r=>[r.depleted,r.rail_trial.loads.join(' – '),r.rail_trial.mean_interval_s,r.rail_trial.worst_interval_s,r.rail_trial.first_hour,r.external_mj,r.rail_trial.faults]),'full');
+   }
+  }
+ }
+ if(g==='railcheck'&&q.latest){
+  const a=q.latest,st={load:'装车',unload:'卸车',transit:'行驶中',manual:'手动',observe:'待补扫',schedule:'时刻表不符',cargo:'混料',power:'供电异常',fuel:'检查燃料',full:'目的站满',track:'线路复核',reserve:'需要接替',depleted:'供矿不足',unload_wait:'卸车停滞',load_wait:'装车停滞'};
+  $('status').textContent=st[q.stage]||'需复查';
+  metric('列车编号',q.train_id??'待核实');
+  metric('车上存货',a.loaded??'未知',zh(q.freight_item));
+  metric('轨道段',a.rails??'未知');
+  metric('可见发车',q.observed_trips.length,'次');
+  list(panel('专列巡检 · 现场判断','full'),[q.action,...q.notes]);
+  table('核对同一列车 · 库存与到站事件',['游戏刻','当前阶段','停靠站','装车箱','车上存货','卸车箱','欠电设备'],q.samples.map(s=>[s.tick,st[s.reason]||'待复查',s.at??'—',s.loading??'—',s.loaded??'—',s.unloading??'—',s.low_power??'—']),'full');
+  if(q.mineral_readings.length)table('上游同帧矿量',['资源','可采矿量','需求 / 分','当前估计 / 分','保守维持 / 分钟'],q.mineral_readings.map(m=>[zh(m.item),m.stock,m.demand_per_min,m.now_per_min,m.demand_min]),'full');
+ }
+ if(q.seed_required)metric('初始重油',q.seed_required);
+ if(g!=='flight'&&d.place?.length){metric(q.copies>1&&!q.combined?'单组实体':'实体',d.place.length);if($('stats').childElementCount<4&&d.size)metric(q.combined?'合计占地':'单组占地',d.size.join('×'))}
+ let proof=q.evidence?.records||[];
+ if(proof.length){
+  let p=el('article','proof');p.append(el('h3',null,'真机记录 · 隔离服 '+q.evidence.game));
+  list(p,proof.map(e=>e.summary));p.append(el('p','hint',q.evidence.scope));$('facts').append(p)
+ }else if(safe&&!q.source_only&&!q.satisfied&&!['survey','measure','dispatch','diagnose','preheat','railcheck','upgrade_check','commission','dock'].includes(g))$('facts').append(el('p','sub','当前请求没有完全匹配的真机记录，以下为规划结果。'));
+ if(q.rate_check){let t=q.rate_check,u=({launches_per_min:'箭 / 分',fluid_per_min:'流体单位 / 分'})[t.unit]||'件 / 分';
+  table(t.per_block?'匹配试验 · 仅核对单组产量':'匹配试验 · 达标判断',['口径','单位','目标','实收','达成率','剩余缺口','验收'],[[({endurance:'长时间补料',rail_receipts:'专列下游实收',field_receipts:'矿区联建实收',extraction_receipts:'矿区与岸泵实收',physical_delivery:'整厂后段',metered_delivery:'限供发射 · 批次间隔',intervals:'后半程固定窗口',cold_run:'低温实收',delivery:'分批交付',outlet:'出口实收',cold_delivery:'低温发射',metered:'限量供料',oil_restart:'停煤前后较低值',port_metered:'分口限流',onsite_power:'独立供电后段较低值',combined_delivery:'并联整线实收',scrap_to_product:'随机拆解后段较低值',recovery:'解除堵塞后'})[t.scope]||t.scope,u,num(t.requested),num(t.observed),num(t.fraction*100)+'%',num(t.shortfall),t.meets_request&&t.trial_passed?'达标':t.trial_passed?'偏差范围内':'需调整']],'full')
+ }
+ const metered=proof.find(v=>v.case===q.rate_check?.case&&v.scope==='metered_delivery');
+ if(metered){
+  table('发射区 · 轨道实收',['首批到货 / 分钟','轨道收货批数','全程实收 / 件','后半程整窗 / 箭每分','后半程批次间隔 / 箭每分'],[[
+   metered.first_batch_s==null?'—':metered.first_batch_s/60,metered.times.length,metered.received,metered.window_per_min,metered.launches_per_min
+  ]],'full');
+  table('限供实测 · 进料口投放量，含未消耗库存',['工区','物料','送往','上限 / 分','全程投放','平均投放 / 分','额度使用率'],metered.branches.map(p=>{
+   const mean=p.sent*60/metered.meter_seconds;
+   return [zh(p.block.split('.').pop()),zh(p.item),zh(p.consumer),p.per_min,p.sent,mean,num(100*mean/p.per_min)+'%']
+  }),'full')
+ }
+ if(q.connectors?.length)table('进料接驳 · 已计入蓝图',['原料','设备','上游供料格','接入格','接出格','流向'],q.connectors.map(c=>[
+   zh(c.item),zh(c.belt)+' × '+c.count,c.feed_from.join(', '),c.entry.join(', '),c.turn?'转弯':c.exit.join(', '),({north:'北',south:'南',west:'西',east:'东'})[c.direction]
+ ]),'full');
+ if(q.ore_windows&&Object.keys(q.ore_windows).length)table('回流矿石 · 环带控制',['矿石','缓冲秒数','暂停进料','分流余矿','启动与补料条件'],Object.entries(q.ore_windows).map(([k,s])=>[
+   zh(k),s.window_s||'默认下限',s.stop_at+' 件',s.overflow_at+' 件',s.seed_flux?'生物通量 ≥ '+s.seed_flux+'，两组核心分别在营养素达到 '+s.core_limit+' / '+Math.floor(s.core_limit/2)+' 时暂停进果':'默认控制'
+ ]));
+ let issues=q.validation?.issues||[];
+ if(issues.length)list(panel(safe?'需留意':'请先处理',safe?'full caution':'full invalid'),[...new Set(issues.map(v=>v.message))]);
+ if(q.placement?.click&&!q.source_only){let p=panel(g==='reconcile'?'局部补建落点':'蓝图落点','full');p.append(el('p','sub','世界坐标 ('+q.placement.click.join(', ')+')，按默认方向和普通模式放置。现场复核范围 ['+q.placement.bounds.join(', ')+']。'))}
+ if(q.requires?.length){let p=panel('执行前核对','full');p.append(el('p','sub',q.requires.map(x=>needLabels[x]||x).join('  ·  ')))}
+ if(q.route){let p=panel('航程与停靠','full'),row=el('div','route');for(let [i,v] of q.route.stops.entries()){if(i)row.append(el('span',null,'→'));row.append(el('b',null,zh(v)))}p.append(row);
+  let extras=q.route.legs.filter(x=>x.partial);if(extras.length)p.append(el('p','hint','向破碎星球方向飞行 '+num(extras[0].km)+' km 后折返。'));
+  if(q.metrics.commissioning_supplies?.length)p.append(el('p','hint','启动补给包括 '+q.metrics.commissioning_supplies.map(zh).join('、')));
+  p.append(el('p','hint','构造蓝图无自动航程。须先完成驻留或试航检查。'))
+ }
+ if(q.initial_load){let v=q.initial_load;
+  if(v.manifest?.length){
+   table(v.source==='trial'?'开机物资 · 试验配额':'开机物资 · 指定配额',['物品','品质','数量'],v.manifest.map(z=>[zh(z.item),z.quality,z.count]));
+   table('开机物资运输 · 独立于建材与载荷',['发射次数','总质量 kg','仓位','含任务载荷与预留位'],[[v.transport.launches,v.transport.total_kg,v.transport.storage_slots,v.slots_with_payload]])
+  }
+  if(v.reactors)table('聚变启动 · 先确认电力和冷却回路',['起点太阳能 MW','反应堆输入 MW','倒桶','冷却','初装冷氟酮','空桶数'],[[v.solar_at_origin_mw,v.reactor_input_mw,v.unbarrelling?'有':'缺失',v.cooling?'有':'缺失',v.initial_coolant,v.empty_barrels]],'full');
+  if(v.unbudgeted?.length)list(panel('仍需核定数量的物资','full caution'),v.unbudgeted.map(zh))
+ }
+ if(q.trial_status?.legs.length){
+  if(q.trial_status.complete_journey_verified)metric(q.trial_status.complete_round_trip_verified?'同船全程往返':'同船全程到达','逐段复核通过');
+  if(q.trial_status.startup_tested){
+   let t=q.trial_status;
+   if(q.feed_priority)metric('推进原料分流',({original:'玩家原图',shared:'平均分流',drive:'推进优先'})[q.feed_priority]);
+   metric('驻留启动',t.startup_ready_s!=null?'约 '+num(t.startup_ready_s/60)+' 分钟':t.startup_verified?'已验证':'未通过');
+  }
+  table('航段实测',['起点','终点','抵达','船体复核','完整复核次数','实测最长 / 秒'],q.trial_status.legs.map(l=>[
+   zh(l.start),zh(l.end),l.partial?'折返段未核验':!l.tested?'未验证':l.arrived?'已到达':'未到达',
+   !l.tested?'待核验':l.failures?'存在失败记录':l.checked?'逐格通过':l.intact?'抵达时未见损伤':'待核验',l.checked_trials,l.slowest_s==null?'—':num(l.slowest_s)
+  ]),'full')
+ }
+ if(q.steps?.length)list(panel('施工与验证','full'),q.steps,true);
+ if(d.heat_access?.required){
+  const a=d.heat_access;
+  table('热源接驳 · 世界坐标',['接点','接入格','热管格'],[
+    ...a.required.map(t=>['常规',t.connect_from.join(', '),t.pipe.join(', ')]),
+    ...a.optional.map(t=>['辅助',t.connect_from.join(', '),t.pipe.join(', ')]),
+    ...a.blocked.map(t=>['待勘察','—',t.join(', ')])
+  ],'full');
+  if(a.optional.length)panel('热管路径').append(el('p','sub','原最远 '+a.max_hops+' 段，全部辅助热源接通后最远 '+a.with_optional_hops+' 段。'+a.guidance))
+ }
+ if(q.startup_per_block?.solid_fuel&&q.per_block&&d.heating){
+  const b=q.per_block,s=q.startup_per_block,h=d.heating;
+  table('单组供热与周转',['项目','数值'],[
+   ['冷启动固体燃料',s.solid_fuel],['物流机器人',s.robots],['稳态燃料 / 分',b.burn_per_min],
+   ['热管数量',h.pipes],['最远热管距离',h.longest_hops],['热氟酮回流 / 分',b.hot_return_per_min],
+   ['需处理余冰 / 分',b.excess_ice_per_min]]);
+  amounts('单组满火时原料预算',s.full_fire_per_min);
+  table('单组物流位置',['用途','物品','坐标'],[
+    ['存入 '+s.reserve,zh('solid-fuel'),s.seed_chest.join(', ')],['点火 '+s.ignition,zh('heating-tower'),s.tower.join(', ')],['投放机器人',zh('roboport'),s.roboport.join(', ')],
+    ...(h.charging_ports||[]).map(t=>['补充充电',zh('roboport'),t.join(', ')]),
+    ...Object.entries(d.logistic_inputs).map(([k,t])=>['进口箱',zh(k),t.join(', ')]),
+    ...Object.entries(d.logistic_outputs).flatMap(([k,pts])=>pts.map(t=>[k===q.item?'成品箱':'周转箱',zh(k),t.join(', ')]))
+   ],'full');
+  table('单组工序',['配方','设备','台数','配方次数 / 分'],(q.stages_per_block||b.stages).map(v=>[zh(v.recipe),zh(v.machine),v.machines,v.crafts_per_min]),'full')
+ }
+ if(q.branch_meters)table('总线限流',['物品','限流 / 分','信号'],Object.entries(q.branch_meters).map(([k,v])=>[zh(k),v.per_min,v.signal]));
+ const subjobs=[...(q.supply_jobs||[]),...(q.transport||[]).filter(t=>t.freight_request).map(t=>t.freight_request)];
+ if(subjobs.length){let p=panel('配套项目','full');for(let job of subjobs){
+  let row=el('div','job'),name=job.item||job.mission||({'landing':'地面接收站',scrap:'废料分选',freight:'跨星运输',chain:'配套生产',rocket:'发射井'})[job.kind]||job.kind;
+  row.append(el('span',null,[job.start?zh(job.start)+' → '+zh(job.end):zh(job.planet),zh(name),typeof job.per_min==='number'?num(job.per_min)+'/分':''].filter(Boolean).join(' · ')));let b=el('button',null,'查看请求');
+  b.onclick=()=>{let t={...job};delete t.requires;showRequest(t);window.scrollTo({top:0,behavior:'smooth'})};row.append(b);p.append(row)
+ }}
+ amounts('当地原始资源',q.native_per_min);amounts('由废料一次拆解',q.sorted_per_min);
+ amounts('跨星球输入',q.imports_per_min);amounts('外部指定供给',q.provided_per_min);
+ if(q.port_feeds?.length){
+  table(q.copies>1&&!q.combined?'单组逐口供料 · 总供料见物料接口表':'逐口供料 · 同物料各入口合计等于总预算',['物料','送往','供料坐标','净耗 / 分','建议 / 分','占比'],q.port_feeds.map(v=>[
+   zh(v.item),(v.block?v.block+' · ':'')+zh(v.consumer)+(v.allocation==='estimate'?' · 均分估算':''),v.feed_from?.join(', ')||'—',num(v.net_per_min),num(v.feed_per_min),num(v.feed_share*100)+'%'
+  ]),'full')
+ }
+ amounts('物料接口',q.feed_per_min);amounts('机组输入',q.input_per_min);amounts('总线取料',q.tap_per_min);
+ amounts('科研包消耗',q.packs_per_min);amounts('一次性启动原料',q.startup?.ingredients,'数量');amounts('需消纳的余料',q.surplus_per_min);
+ if(g==='compare'&&q.alternatives?.length)table('同一目标下的工艺对比',['工艺','矿物 / 分','峰值 MW','占地格','可行性'],q.alternatives.map(v=>[v.label,v.ore_per_min,v.peak_mw,v.tiles,v.feasible?'可行':v.reasons.join('、')]),'full');
+ if(q.imported_machines)table('需运入设备',['设备','来源','数量'],Object.entries(q.imported_machines).map(([k,v])=>[zh(k),zh(v.planet),v.count]));
+ if(q.placements?.length)table('分区选址',['分区','岛屿','实体占地','范围'],q.placements.map(p=>[p.id,p.islands.join('、'),p.tiles,p.bounds.join(', ')]),'full');
+ if(q.connections?.length)table('已连接的物流',['物料','上游','下游','类型','预计消耗 / 分','段数','地下对数','管网跨度'],q.connections.map(c=>[zh(c.item),c.source,c.target,c.fluid?'管道':zh(c.belt),c.demand_per_min||'—',c.tiles,c.underground_pairs||0,c.extent?.join(' × ')||'—']),'full');
+ if(g==='salvage'&&q.streams?.length)table('废料库存 · 按单组列出',['物料','保留数量','箱位','余料处理上限 / 分','回收对满产负荷','箱子中心'],q.streams.map(v=>[zh(v.item),v.buffer_items,v.buffer_slots,num(v.disposal_per_min),num(100*v.pair_usage)+'%',v.chest?.join(', ')]),'full');
+ else if(q.streams?.length)table('分选与溢出',['物品','均值 / 分','消耗 / 分','余量 / 分','缓冲格'],q.streams.map(v=>[zh(v.item),v.mean_per_min,v.use_per_min,v.surplus_per_min,v.buffer_slots]),'full');
+ if(q.survey)table('连通区域',['格数','范围'],q.survey.largest.map(x=>[x.tiles,x.bounds.join(', ')]));
+ if(q.observations){let o=q.observations;table('视野拼接',['采用 / 总数','过期','截断','设备存疑','已知格','待勘察','最旧观测'],[[o.used+' / '+o.frames,o.expired,o.clipped,o.disputed??0,o.known,o.pending,o.oldest_age==null?'无':num(o.oldest_age/60)+' 秒']],'full')}
+ if(q.rescan?.length)table('待复查的施工范围',['建议观察中心','左上角','右下角（不含）','待核对格数'],q.rescan.map(v=>[v.focus.join(', '),v.bounds.slice(0,2).join(', '),v.bounds.slice(2).join(', '),v.tiles]),'full');
+ if(q.service_routes?.length)table('检修通道 · 图中浅蓝色区域',['起点','终点','宽度','长度','折点'],q.service_routes.map(v=>[v.start.join(', '),v.end.join(', '),v.width,v.length,Math.max(0,v.waypoints.length-2)]));
+ for(let [n,v] of [['待补建材',q.missing_materials],['建造清单',q.manifest],['地面最低库存',q.requests||q.drop?.requests]]){
+  if(v?.length)table(n,['物品','品质','数量'],v.map(z=>[zh(z.item),z.quality,z.count]))
+ }
+ amounts('建造清单',q.total_materials,'数量');amounts('原位回收',q.recovered,'数量');
+ let groups=q.upgrade_orders?.batches||q.remaining;
+ if(Array.isArray(groups)&&groups.length&&groups[0]?.mapping){
+  table('原位升级 · 每次只启用一项映射',['原设备','替换设备','数量','选区左上 → 右下'],groups.map(b=>[zh(b.mapping.old),zh(b.mapping.new),b.count,b.selections.map(t=>[t.x1,t.y1].join(', ')+' → '+[t.x2,t.y2].join(', ')).join(' / ')]),'full');
+ }
+ if(q.changes?.length)table('改动范围',['位置','原设施','新设施'],q.changes.map(v=>[(v.tile||v.position)?.join(', '),zh(v.old),zh(v.new)]),'full');
+ if(d.ports?.length)table('物料口',['用途','物品','位置'],d.ports.map(v=>[({input:'入',output:'出',prime:'启动',connect:'内部',surplus:'余料'})[v.kind]||v.kind,zh(v.item),(v.pipe||v.belt||v.belt_tile||[]).join(', ')]));
+ if(q.loads?.length)table('分批装载',['发射次数','单箭货物','kg'],q.loads.map(v=>[v.copies,v.items.map(r=>zh(r.item)+' × '+r.count).join('、'),v.kg]),'full');
+ if(d.plan?.stages?.length)table('工序',['配方','设备','数量'],d.plan.stages.map(v=>[zh(v.recipe),zh(v.machine),v.machines]),'full');
+ if(q.notes?.length)list(panel('计算口径与限制','full'),q.notes);
+ $('canvasBox').hidden=!(items.length||preview.area);if(!$('canvasBox').hidden){$('caption').textContent=(q.copies>1&&!q.combined?'单组布局':items.length?'布局预览':'场地勘察')+'  ·  拖动平移，滚轮缩放';fit()}
+}
+$('rawBox').ontoggle=()=>{if($('rawBox').open&&data)$('json').textContent=pretty(data)};
+const canvas=$('map'),ctx=canvas.getContext('2d'),swatches={
+  入厂接点:'#f4e287',采集设备:'#80cbbd',开采范围:'#c5aa77',其余矿格:'#706b5b',待确认矿格:'#84586b',生产设备:'#7bc2b9',输送:'#eebf61',机械臂:'#e39d59',流体:'#65a6dc',能源:'#c598eb',平台:'#8ca5ba',改动:'#fc8b69',异常:'#ff8b74',原厂:'#61747b',其他:'#a7babe',接入口:'#a2ef83',输出口:'#ffa78c',禁建:'#bc625d',水面:'#255479',可建:'#34534f'};
+function groupOf(r){
+ let [x,y,w,h,d,n,recipe,t,m]=r;
+ if(m==='tap')return '改动';if(m==='fault')return '异常';if(m==='old')return '原厂';
+ if(t==='mining-drill'||t==='offshore-pump')return '采集设备';
+ if(t.includes('inserter'))return '机械臂';
+ if(/belt|splitter|rail/.test(t))return '输送';
+ if(/heat|electric-pole|accumulator|solar|reactor|generator|boiler|lightning/.test(t))return '能源';
+ if(/pipe|pump|tank/.test(t))return '流体';
+ if(/cargo|space|thruster|collector/.test(t))return '平台';
+ if(recipe||/lab|assembling|furnace|rocket-silo/.test(t))return '生产设备';return '其他'
+}
+let scale=1,ox=0,oy=0,drag=null,width=1,height=1;
+function fit(){
+ if($('canvasBox').hidden)return;
+ width=canvas.clientWidth;height=canvas.clientHeight;
+ const ratio=Math.min(2,window.devicePixelRatio||1);canvas.width=width*ratio;canvas.height=height*ratio;ctx.setTransform(ratio,0,0,ratio,0,0);
+ let bounds=[Infinity,Infinity,-Infinity,-Infinity],used=new Set();
+ function include(x,y){bounds[0]=Math.min(bounds[0],x);bounds[1]=Math.min(bounds[1],y);bounds[2]=Math.max(bounds[2],x);bounds[3]=Math.max(bounds[3],y)}
+ if(preview.area){let {origin:[x,y],rows}=preview.area;include(x,y);include(x+rows[0].length,y+rows.length);used.add('可建');used.add('水面');used.add('禁建')}
+ for(let r of preview.entities){include(r[0]-r[2]/2,r[1]-r[3]/2);include(r[0]+r[2]/2,r[1]+r[3]/2);used.add(groupOf(r))}
+ if(preview.resources?.length){used.add('开采范围');used.add('其余矿格')}
+ if(preview.field_links?.length)used.add('入厂接点');
+ if(preview.unidentified?.length)used.add('待确认矿格');
+ for(let [x,y] of preview.floor||[]){include(x,y);include(x+1,y+1)}
+ for(let p of preview.ports||[])used.add(p.kind==='output'?'输出口':'接入口');
+ $('legend').replaceChildren(...[...used].map(g=>{let v=el('span',null,g),i=el('i');i.style.background=swatches[g];v.prepend(i);return v}));
+ let [a,b,c,d]=bounds;scale=Math.min(46,(width-55)/Math.max(c-a,1),(height-40)/Math.max(d-b,1));ox=(width-(a+c)*scale)/2;oy=(height-(b+d)*scale)/2;draw()
+}
+function draw(){
+ ctx.clearRect(0,0,width,height);
+ const X=x=>ox+x*scale,Y=y=>oy+y*scale;
+ function rect(x,y,w,h,color,gap=0){
+  let u=X(x),v=Y(y),sw=w*scale,sh=h*scale;
+  if(u>width||v>height||u+sw<0||v+sh<0)return;
+  ctx.fillStyle=color;ctx.fillRect(u+gap,v+gap,Math.max(.6,sw-2*gap),Math.max(.6,sh-2*gap))
+ }
+ if(preview.area){
+  let {origin:[a,b],rows}=preview.area;
+  let colors={'.':'#34534f',A:'#649db1',C:'#615f3f',I:'#416754',M:'#826836',R:'#4c5660','?':'#243440','~':'#255479',o:'#523e69',D:'#473959','!':'#95483e','#':'#784b4b','^':'#805248'};
+  for(let j=Math.max(0,Math.floor(-oy/scale)-b);j<Math.min(rows.length,1+(height-oy)/scale-b);j++){
+   let s=rows[j];for(let i=Math.max(0,Math.floor(-ox/scale)-a);i<Math.min(s.length,1+(width-ox)/scale-a);){
+    let k=i+1;while(k<s.length&&s[k]===s[i])k++;rect(i+a,j+b,k-i,1,colors[s[i]]||'#38434a');i=k
+   }
+  }
+ }
+ for(let [x,y]of preview.floor||[])rect(x,y,1,1,'#2a4651');
+ for(let [x,y,n,name,planned]of preview.resources||[])rect(x+.08,y+.08,.84,.84,swatches[planned?'开采范围':'其余矿格']);
+ for(let [x,y]of preview.unidentified||[])rect(x,y,1,1,swatches['待确认矿格']);
+ let step=scale>=10?scale:scale*10;
+ if(step>5){ctx.strokeStyle='#d7ecec16';ctx.lineWidth=1;ctx.beginPath();for(let i=ox%step;i<width;i+=step){ctx.moveTo(i,0);ctx.lineTo(i,height)}for(let i=oy%step;i<height;i+=step){ctx.moveTo(0,i);ctx.lineTo(width,i)}ctx.stroke()}
+ for(let r of preview.entities){
+  let [x,y,w,h,d,name,recipe,t,mode]=r,u=X(x),v=Y(y);
+  if(u+w*scale<0||v+h*scale<0||u-w*scale>width||v-h*scale>height)continue;
+  rect(x-w/2,y-h/2,w,h,swatches[groupOf(r)],Math.min(1.4,scale*.085));
+  if(scale>=8&&/inserter|belt|splitter|mining-drill|offshore-pump/.test(t)){
+   ctx.save();ctx.translate(u,v);ctx.rotate(d*Math.PI/8);ctx.lineWidth=Math.min(scale*.13,2.3);ctx.strokeStyle='#23363a';ctx.beginPath();ctx.moveTo(-.22*scale,.1*scale);ctx.lineTo(0,-.17*scale);ctx.lineTo(.22*scale,.1*scale);ctx.stroke();ctx.restore()
+  }else if(w*scale>45&&h*scale>16){
+   ctx.fillStyle='#143636';ctx.textAlign='center';ctx.textBaseline='middle';ctx.font='600 11px Microsoft YaHei UI,sans-serif';let label=zh(recipe||name);if(ctx.measureText(label).width>w*scale-6)label=label.slice(0,Math.max(2,Math.floor(w*scale/12)-1))+'…';ctx.fillText(label,u,v,w*scale-5)
+  }
+ }
+ for(let [x,y] of preview.field_links||[]){
+  ctx.beginPath();ctx.arc(X(x+.5),Y(y+.5),Math.max(4,scale*.56),0,7);ctx.lineWidth=2;ctx.strokeStyle=swatches['入厂接点'];ctx.stroke()
+ }
+ for(let e of preview.ports||[]){
+  let t=e.belt||e.pipe;if(!t)continue;
+  ctx.beginPath();ctx.arc(X(t[0]),Y(t[1]),Math.max(3.4,Math.min(scale*.43,7)),0,7);ctx.fillStyle=swatches[e.kind==='output'?'输出口':'接入口'];ctx.fill();ctx.lineWidth=1.5;ctx.strokeStyle='#153139';ctx.stroke()
+ }
+}
+function zoom(factor,x=width/2,y=height/2){let s=Math.min(150,Math.max(.01,scale*factor));ox=x-(x-ox)*s/scale;oy=y-(y-oy)*s/scale;scale=s;draw()}
+$('fit').onclick=fit;$('zoomin').onclick=()=>zoom(1.5);$('zoomout').onclick=()=>zoom(1/1.5);
+canvas.onwheel=e=>{e.preventDefault();zoom(e.deltaY>0?.85:1/.85,e.offsetX,e.offsetY)};canvas.ondblclick=fit;
+canvas.onpointerdown=e=>{drag=[e.clientX-ox,e.clientY-oy];canvas.setPointerCapture(e.pointerId);$('tip').hidden=true};
+canvas.onpointerup=canvas.onpointercancel=()=>drag=null;
+canvas.onpointerleave=()=>$('tip').hidden=true;
+canvas.onpointermove=e=>{
+ if(drag){ox=e.clientX-drag[0];oy=e.clientY-drag[1];draw();return}
+ let x=(e.offsetX-ox)/scale,y=(e.offsetY-oy)/scale,t=$('tip');
+ let r=preview.entities.find(([a,b,w,h])=>Math.abs(a-x)<w/2&&Math.abs(b-y)<h/2);
+ let p=preview.ports?.find(q=>{let z=q.belt||q.pipe;return z&&Math.hypot(z[0]-x,z[1]-y)<.7});
+ if(!r&&!p&&!preview.area){t.hidden=true;return}
+ let mineral=preview.resources?.find(v=>v[0]===Math.floor(x)&&v[1]===Math.floor(y));
+ t.textContent=[r&&zh(r[5]),r&&r[6]&&zh(r[6]),p&&zh(p.item),mineral&&zh(mineral[3])+' × '+num(mineral[2]),Math.floor(x)+', '+Math.floor(y)].filter(Boolean).join(' · ');t.hidden=false;
+ t.style.left=Math.max(4,Math.min(e.offsetX+12,width-t.offsetWidth-4))+'px';t.style.top=(canvas.offsetTop+Math.min(height-t.offsetHeight-2,e.offsetY+12))+'px'
+};
+new ResizeObserver(()=>{if(!$('canvasBox').hidden&&(canvas.clientWidth!==width||canvas.clientHeight!==height))fit()}).observe(canvas);
+async function start(){
+ try{let x=await (await fetch('/api/projects?index=1')).json();labels=x.labels;examples=x.examples;
+ $('group').replaceChildren(...[...new Set(examples.map(e=>e.group))].map(v=>option(v,v)));
+ choose(location.hash.slice(1)||'acid');window.onhashchange=()=>choose(location.hash.slice(1));
+ }catch(e){msg('无法读取本地示例。'+e.message,true)}
+}
+start();
+</script></body></html>

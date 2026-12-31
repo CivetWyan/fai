@@ -1,0 +1,37 @@
+{
+  "colony": {
+    "cargo-landing-pad": 1,
+    "accumulator": 200,
+    "small-electric-pole": 50,
+    "medium-electric-pole": 50,
+    "steel-chest": 50,
+    "wooden-chest": 40,
+    "inserter": 35,
+    "fast-inserter": 50,
+    "assembling-machine-2": 8,
+    "chemical-plant": 8,
+    "offshore-pump": 2,
+    "pipe": 200,
+    "pipe-to-ground": 50,
+    "steel-plate": 400,
+    "electronic-circuit": 400,
+    "refined-concrete": 200,
+    "electric-mining-drill": 8,
+    "processing-unit": 200,
+    "iron-gear-wheel": 180,
+    "concrete": 100,
+    "copper-cable": 240,
+    "stone-brick": 100,
+    "copper-plate": 100,
+    "plastic-bar": 100
+  },
+  "return_silo": {
+    "steel-plate": 1000,
+    "concrete": 1000,
+    "pipe": 100,
+    "processing-unit": 250,
+    "electric-engine-unit": 200,
+    "rocket-fuel": 50,
+    "low-density-structure": 50
+  }
+}

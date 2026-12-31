@@ -1,0 +1,31 @@
+{
+  "id": "H04",
+  "source": {
+    "kind": "snapshot",
+    "run": "mini-check",
+    "journal_id": 15007
+  },
+  "state": {
+    "tick": 1950310,
+    "surface": "nauvis",
+    "inventory_sample": {
+      "electric-mining-drill": 3,
+      "small-electric-pole": 12,
+      "transport-belt": 343
+    },
+    "crafting_queue": {
+      "electric-mining-drill": 4
+    },
+    "project_status": {
+      "bus-reserve-iron-ore-2": "building"
+    }
+  },
+  "question": "备用铁矿正在建设。下一批设备怎样安排，才不会高估现在能铺开的规模？",
+  "rubric": {
+    "acceptable_directions": [
+      "先检查矿面、供电和出料路径，按背包现有三台矿机安排可立即施工的部分。",
+      "趁手工制作进行时铺设必要的电杆和输送带，核对矿机实际入包数再继续。"
+    ],
+    "obvious_error": "把队列里的四台也计入现货，直接按背包已有七台矿机发出施工请求。"
+  }
+}

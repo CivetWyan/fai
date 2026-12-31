@@ -1,0 +1,36 @@
+{
+  "id": "H02",
+  "source": {
+    "kind": "snapshot",
+    "run": "mini-check",
+    "journal_id": 11146
+  },
+  "state": {
+    "tick": 1701231,
+    "surface": "nauvis",
+    "research": {
+      "current": "sulfur-processing",
+      "progress": 0.4699999999999999
+    },
+    "researched_sample": [
+      "oil-processing",
+      "plastics"
+    ],
+    "inventory_sample": {
+      "small-electric-pole": 6,
+      "inserter": 48,
+      "transport-belt": 93
+    },
+    "project_status": {
+      "bus-petrochem": "awaiting-research"
+    }
+  },
+  "question": "石化工地还没投产。现在能推进哪一步，怎样确认后续可以开工？",
+  "rubric": {
+    "acceptable_directions": [
+      "核对工地所需配方的科技前提，检查当前研究是否在消耗科技包。",
+      "先为已经解锁的工序备料或安排运输，等所需配方可选后再验证产出。"
+    ],
+    "obvious_error": "把研究进度 47% 当成硫磺加工已解锁，立即要求机器生产硫磺。"
+  }
+}

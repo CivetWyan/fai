@@ -1,0 +1,6 @@
+{
+  "task": "通上电并开始研究 automation",
+  "checks": [
+    {"kind": "research_started", "name": "automation"}
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "harvest": {
+    "copper-stromatolite": [
+      "stone",
+      "copper-ore",
+      "copper-bacteria"
+    ],
+    "fish": [
+      "raw-fish"
+    ],
+    "funneltrunk": [
+      "spoilage",
+      "wood"
+    ],
+    "iron-stromatolite": [
+      "stone",
+      "iron-ore",
+      "iron-bacteria"
+    ],
+    "jellystem": [
+      "jellynut"
+    ],
+    "lithium-iceberg-big": [
+      "ice-platform",
+      "ice",
+      "lithium"
+    ],
+    "tree-01": [
+      "wood"
+    ],
+    "yumako-tree": [
+      "yumako"
+    ]
+  },
+  "planets": {
+    "aquilo": {
+      "resources": {
+        "crude-oil": {
+          "category": "basic-fluid",
+          "products": [
+            "crude-oil"
+          ]
+        },
+        "fluorine-vent": {
+          "category": "basic-fluid",
+          "products": [
+            "fluorine"
+          ]
+        },
+        "lithium-brine": {
+          "category": "basic-fluid",
+          "products": [
+            "lithium-brine"
+          ]
+        }
+      },
+      "tiles": {
+        "ammoniacal-ocean": "ammoniacal-solution",
+        "ammoniacal-ocean-2": "ammoniacal-solution",
+        "brash-ice": "ammoniacal-solution"
+      }
+    },
+    "fulgora": {
+      "resources": {
+        "scrap": {
+          "category": "basic-solid",
+          "products": [
+            "scrap"
+          ]
+        }
+      },
+      "tiles": {
+        "oil-ocean-deep": "heavy-oil",
+        "oil-ocean-deep-2": "heavy-oil",
+        "oil-ocean-shallow": "heavy-oil",
+        "oil-ocean-shallow-2": "heavy-oil"
+      }
+    },
+    "gleba": {
+      "resources": {
+        "stone": {
+          "category": "basic-solid",
+          "products": [
+            "stone"
+          ]
+        }
+      },
+      "tiles": {
+        "gleba-deep-lake": "water",
+        "wetland-blue-slime": "water",
+        "wetland-dead-skin": "water",
+        "wetland-green-slime": "water",
+        "wetland-jellynut": "water",
+        "wetland-light-dead-skin": "water",
+        "wetland-light-green-slime": "water",
+        "wetland-pink-tentacle": "water",
+        "wetland-red-tentacle": "water",
+        "wetland-yumako": "water"
+      }
+    },
+    "nauvis": {
+      "resources": {
+        "coal": {
+          "category": "basic-solid",
+          "products": [
+            "coal"
+          ]
+        },
+        "copper-ore": {
+          "category": "basic-solid",
+          "products": [
+            "copper-ore"
+          ]
+        },
+        "crude-oil": {
+          "category": "basic-fluid",
+          "products": [
+            "crude-oil"
+          ]
+        },
+        "iron-ore": {
+          "category": "basic-solid",
+          "products": [
+            "iron-ore"
+          ]
+        },
+        "stone": {
+          "category": "basic-solid",
+          "products": [
+            "stone"
+          ]
+        },
+        "uranium-ore": {
+          "category": "basic-solid",
+          "fluid": "sulfuric-acid",
+          "fluid_amount": 10,
+          "products": [
+            "uranium-ore"
+          ]
+        }
+      },
+      "tiles": {
+        "deepwater": "water",
+        "water": "water"
+      }
+    },
+    "vulcanus": {
+      "resources": {
+        "calcite": {
+          "category": "basic-solid",
+          "products": [
+            "calcite"
+          ]
+        },
+        "coal": {
+          "category": "basic-solid",
+          "products": [
+            "coal"
+          ]
+        },
+        "sulfuric-acid-geyser": {
+          "category": "basic-fluid",
+          "products": [
+            "sulfuric-acid"
+          ]
+        },
+        "tungsten-ore": {
+          "category": "hard-solid",
+          "products": [
+            "tungsten-ore"
+          ]
+        }
+      },
+      "tiles": {
+        "lava": "lava",
+        "lava-hot": "lava"
+      }
+    }
+  },
+  "recipes": {
+    "acid-neutralisation": {
+      "inputs": {
+        "calcite": 1,
+        "sulfuric-acid": 100
+      },
+      "outputs": {
+        "steam": 1000
+      }
+    },
+    "ammoniacal-solution-separation": {
+      "inputs": {
+        "ammoniacal-solution": 50
+      },
+      "outputs": {
+        "ammonia": 50,
+        "ice": 5
+      }
+    },
+    "concrete-recycling": {
+      "inputs": {
+        "concrete": 1
+      },
+      "outputs": {
+        "iron-ore": 0.025,
+        "stone-brick": 0.125
+      }
+    },
+    "copper-bacteria-cultivation": {
+      "inputs": {
+        "bioflux": 1,
+        "copper-bacteria": 1
+      },
+      "outputs": {
+        "copper-bacteria": 4
+      }
+    },
+    "copper-cable-recycling": {
+      "inputs": {
+        "copper-cable": 1
+      },
+      "outputs": {
+        "copper-plate": 0.125
+      }
+    },
+    "ice-melting": {
+      "inputs": {
+        "ice": 1
+      },
+      "outputs": {
+        "water": 20
+      }
+    },
+    "iron-bacteria-cultivation": {
+      "inputs": {
+        "bioflux": 1,
+        "iron-bacteria": 1
+      },
+      "outputs": {
+        "iron-bacteria": 4
+      }
+    },
+    "iron-gear-wheel-recycling": {
+      "inputs": {
+        "iron-gear-wheel": 1
+      },
+      "outputs": {
+        "iron-plate": 0.5
+      }
+    },
+    "low-density-structure-recycling": {
+      "inputs": {
+        "low-density-structure": 1
+      },
+      "outputs": {
+        "copper-plate": 5,
+        "plastic-bar": 1.25,
+        "steel-plate": 0.5
+      }
+    },
+    "oxide-asteroid-crushing": {
+      "inputs": {
+        "oxide-asteroid-chunk": 1
+      },
+      "outputs": {
+        "ice": 5,
+        "oxide-asteroid-chunk": 0.3
+      }
+    },
+    "scrap-recycling": {
+      "inputs": {
+        "scrap": 1
+      },
+      "outputs": {
+        "advanced-circuit": 0.03,
+        "battery": 0.04,
+        "concrete": 0.06,
+        "copper-cable": 0.03,
+        "holmium-ore": 0.01,
+        "ice": 0.05,
+        "iron-gear-wheel": 0.2,
+        "low-density-structure": 0.01,
+        "processing-unit": 0.02,
+        "solid-fuel": 0.07,
+        "steel-plate": 0.04,
+        "stone": 0.04
+      }
+    },
+    "steam-condensation": {
+      "inputs": {
+        "steam": 1000
+      },
+      "outputs": {
+        "water": 90
+      }
+    }
+  },
+  "space_age": "2.1.26",
+  "version": "2.1.26"
+}

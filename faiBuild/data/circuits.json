@@ -1,0 +1,5118 @@
+{
+ "by_type": {
+  "constant-combinator": {
+   "constant": 2786
+  },
+  "inserter": {
+   "set_filters": 1223,
+   "enable:stack-inserter=N": 1048,
+   "read_hand": 649,
+   "enable:signal-everything≥N": 400,
+   "enable:uranium-235<N": 267,
+   "logistic_cond": 241,
+   "wired": 211,
+   "set_filters read_hand": 173,
+   "enable:signal-everything<N": 141,
+   "enable:centrifuge<N": 131,
+   "enable:metallic-asteroid-chunk>N": 123,
+   "enable:signal-everything=N read_hand": 109,
+   "enable:uncommon>N": 104,
+   "enable:nutrients<N": 97,
+   "enable:agricultural-science-pack<N": 97,
+   "enable:ice<N": 83,
+   "enable:?=N read_hand": 80,
+   "enable:signal-0=N": 72,
+   "enable:rare>N": 70,
+   "enable:signal-check=N": 67,
+   "enable:signal-T<N": 66,
+   "enable:metallic-asteroid-chunk<N": 60,
+   "enable:carbon<N": 57,
+   "enable:space-science-pack<N": 53,
+   "enable:spoilage<N": 48,
+   "enable:carbonic-asteroid-chunk<N": 46,
+   "enable:signal-green=N": 46,
+   "enable:rocket-silo<N": 44,
+   "enable:iron-plate<N": 44,
+   "enable:oxide-asteroid-chunk<N": 44
+  },
+  "container": {
+   "read_contents": 1898
+  },
+  "transport-belt": {
+   "read_belt:entire": 828,
+   "read_belt:hold": 606,
+   "wired": 359,
+   "read_belt:pulse": 100,
+   "enable:signal-A=": 72,
+   "enable:signal-P<": 65,
+   "read_belt:hold enable:signal-dot=": 26,
+   "enable:signal-check=": 22,
+   "enable:uranium-238<": 21,
+   "enable:signal-check<": 17,
+   "enable:signal-B=": 13,
+   "enable:signal-F<": 8,
+   "enable:uranium-235<": 6,
+   "read_belt:entire enable:uranium-fuel-cell>": 6,
+   "enable:pentapod-egg>": 5,
+   "read_belt:entire enable:refined-concrete>": 5,
+   "enable:?<": 4,
+   "enable:copper-plate<": 4,
+   "read_belt:entire enable:holmium-plate>": 4,
+   "read_belt:entire enable:steel-plate>": 4,
+   "read_belt:entire enable:processing-unit>": 4,
+   "enable:spoilage>": 4,
+   "enable:signal-0<": 4,
+   "enable:signal-deny<": 4,
+   "enable:steel-plate<": 3,
+   "enable:plastic-bar<": 3,
+   "enable:bioflux<": 3,
+   "enable:signal-A<": 3,
+   "enable:signal-yellow>": 3,
+   "enable:signal-green>": 2
+  },
+  "train-stop": {
+   "train-stop:read_stopped_train,train_stopped_signal": 532,
+   "train-stop:set_trains_limit,train_stopped_signal,trains_limit_signal": 124,
+   "train-stop:circuit_condition,circuit_enable_disable,train_stopped_signal": 39,
+   "train-stop:circuit_condition,set_trains_limit,train_stopped_signal,trains_limit_signal": 20,
+   "train-stop:train_stopped_signal": 18,
+   "train-stop:read_stopped_train,set_trains_limit,train_stopped_signal,trains_limit_signal": 8,
+   "train-stop:circuit_enabled,read_stopped_train,train_stopped_signal": 3,
+   "train-stop:circuit_condition,circuit_enabled,train_stopped_signal": 3,
+   "train-stop:read_from_train,train_stopped_signal": 2,
+   "train-stop:circuit_condition,circuit_enabled,read_from_train,read_stopped_train": 2,
+   "train-stop:circuit_condition,circuit_enabled,read_stopped_train,train_stopped_signal": 2
+  },
+  "storage-tank": {
+   "read_contents": 162,
+   "wired": 4
+  },
+  "pump": {
+   "enable:signal-T=": 49,
+   "enable:signal-S≤": 48,
+   "enable:signal-S>": 48,
+   "enable:light-oil>": 24,
+   "enable:signal-green>": 19,
+   "enable:heavy-oil>": 17,
+   "enable:signal-T≤": 12,
+   "enable:signal-check=": 8,
+   "wired": 8,
+   "enable:crude-oil>": 6,
+   "enable:petroleum-gas<": 4,
+   "enable:heavy-oil≥": 4,
+   "enable:petroleum-gas>": 3,
+   "enable:signal-skull<": 3,
+   "enable:thruster>": 2,
+   "enable:signal-T<": 2,
+   "enable:signal-A≤": 2,
+   "enable:signal-B≤": 2,
+   "enable:signal-C≤": 2,
+   "enable:crude-oil≥": 2,
+   "enable:signal-check≠": 1,
+   "enable:?≠": 1,
+   "enable:rocket-fuel<": 1,
+   "enable:signal-R>": 1,
+   "enable:water>": 1,
+   "enable:heavy-oil<": 1,
+   "enable:lubricant>": 1
+  },
+  "wall": {
+   "wall:circuit_condition,circuit_open_gate,circuit_read_sensor,output_signal": 18,
+   "wall:circuit_condition,circuit_open_gate": 6
+  },
+  "rail-signal": {
+   "rail-signal:circuit_read_signal": 349,
+   "rail-signal:circuit_close_signal,circuit_condition": 101,
+   "rail-signal:circuit_read_signal,green_output_signal,orange_output_signal,red_output_signal": 24,
+   "rail-signal:circuit_condition,circuit_read_signal,green_output_signal,orange_output_signal": 2,
+   "rail-signal:circuit_read_signal,orange_output_signal,red_output_signal": 2,
+   "rail-signal:circuit_read_signal,orange_output_signal": 1,
+   "rail-signal:circuit_condition,circuit_read_signal": 1,
+   "rail-signal:circuit_condition,circuit_read_signal,orange_output_signal": 1
+  },
+  "arithmetic-combinator": {
+   "arith:signal-each*N->signal-each": 230,
+   "arith:signal-each*signal-each->signal-white": 85,
+   "arith:signal-each/N->signal-each": 36,
+   "arith:signal-R*N->signal-R": 18,
+   "arith:signal-each+N->signal-check": 14,
+   "arith:signal-each*N->signal-A": 14,
+   "arith:uranium-235+N->uranium-235": 13,
+   "arith:signal-fuel*N->signal-fuel": 12,
+   "arith:signal-P*N->signal-O": 12,
+   "arith:signal-A/cargo-wagon->signal-L": 10,
+   "arith:signal-each*signal-each->signal-each": 10,
+   "arith:signal-T*N->signal-fuel": 6,
+   "arith:signal-T-N->signal-T": 6,
+   "arith:signal-each-signal-each->signal-each": 4,
+   "arith:utility-science-pack*N->signal-science-pack": 3,
+   "arith:promethium-science-pack*N->signal-science-pack": 3,
+   "arith:production-science-pack*N->signal-science-pack": 3,
+   "arith:cryogenic-science-pack*N->signal-science-pack": 3,
+   "arith:chemical-science-pack*N->signal-science-pack": 3,
+   "arith:electromagnetic-science-pack*N->signal-science-pack": 3,
+   "arith:military-science-pack*N->signal-science-pack": 3,
+   "arith:agricultural-science-pack*N->signal-science-pack": 3,
+   "arith:logistic-science-pack*N->signal-science-pack": 3,
+   "arith:metallurgic-science-pack*N->signal-science-pack": 3,
+   "arith:automation-science-pack*N->signal-science-pack": 3,
+   "arith:space-science-pack*N->signal-science-pack": 3,
+   "arith:signal-each*N->signal-check": 3,
+   "arith:signal-each*N->legendary": 3,
+   "arith:signal-T*N->signal-T": 3,
+   "arith:?-signal-each->signal-each": 3
+  },
+  "decider-combinator": {
+   "decider:metallic-asteroid-chunk>N&metallic-asteroid-chunk>N&metallic-asteroid-chunk>N&metallic-asteroid-chunk>N&carbonic-asteroid-chunk>N&carbonic-asteroid-chunk>N&carbonic-asteroid-chunk>N&carbonic-asteroid-chunk>N&oxide-asteroid-chunk>N&oxide-asteroid-chunk>N&oxide-asteroid-chunk>N&oxide-asteroid-chunk>N->metallic-asteroid-reprocessing,metallic-asteroid-reprocessing,metallic-asteroid-reprocessing,metallic-asteroid-reprocessing,carbonic-asteroid-reprocessing,carbonic-asteroid-reprocessing,carbonic-asteroid-reprocessing,carbonic-asteroid-reprocessing,oxide-asteroid-reprocessing,oxide-asteroid-reprocessing,oxide-asteroid-reprocessing,oxide-asteroid-reprocessing": 688,
+   "decider:metallic-asteroid-chunk=N&metallic-asteroid-chunk=N&metallic-asteroid-chunk=N&metallic-asteroid-chunk=N&carbonic-asteroid-chunk=N&carbonic-asteroid-chunk=N&carbonic-asteroid-chunk=N&carbonic-asteroid-chunk=N&oxide-asteroid-chunk=N&oxide-asteroid-chunk=N&oxide-asteroid-chunk=N&oxide-asteroid-chunk=N->metallic-asteroid-reprocessing,metallic-asteroid-reprocessing,metallic-asteroid-reprocessing,metallic-asteroid-reprocessing,carbonic-asteroid-reprocessing,carbonic-asteroid-reprocessing,carbonic-asteroid-reprocessing,carbonic-asteroid-reprocessing,oxide-asteroid-reprocessing,oxide-asteroid-reprocessing,oxide-asteroid-reprocessing,oxide-asteroid-reprocessing": 608,
+   "decider:signal-clock≥N&signal-clock<N->signal-A": 492,
+   "decider:signal-each≥N->signal-each": 486,
+   "decider:signal-everything=N->signal-everything": 80,
+   "decider:signal-green=N->metallic-asteroid-reprocessing,metallic-asteroid-reprocessing,metallic-asteroid-reprocessing,metallic-asteroid-reprocessing,carbonic-asteroid-reprocessing,carbonic-asteroid-reprocessing,carbonic-asteroid-reprocessing,carbonic-asteroid-reprocessing,oxide-asteroid-reprocessing,oxide-asteroid-reprocessing,oxide-asteroid-reprocessing,oxide-asteroid-reprocessing": 80,
+   "decider:locomotive≤N->signal-T": 56,
+   "decider:signal-T>N->locomotive": 56,
+   "decider:signal-star>N&signal-clock<N->signal-clock,signal-clock": 37,
+   "decider:signal-red>N->signal-star": 36,
+   "decider:signal-red>N->signal-red,signal-green,signal-blue": 36,
+   "decider:stack-inserter<N->stack-inserter": 31,
+   "decider:stack-inserter=N->stack-inserter": 29,
+   "decider:signal-anything=N->signal-L": 25,
+   "decider:signal-T=N&signal-T=N->signal-red,signal-green,signal-blue": 24,
+   "decider:signal-S>signal-R->signal-S": 23,
+   "decider:signal-each<N->signal-each": 23,
+   "decider:carbonic-asteroid-chunk<N->carbonic-asteroid-chunk": 22,
+   "decider:signal-clock<N&signal-fuel>N->signal-clock,signal-clock": 18,
+   "decider:signal-clock≥N->signal-speed": 18,
+   "decider:signal-anticlockwise-circle-arrow=N->signal-science-pack": 18,
+   "decider:signal-trash-bin>N&signal-fuel=N&signal-R>N->signal-anticlockwise-circle-arrow": 18,
+   "decider:signal-science-pack≥N&signal-trash-bin>N&signal-fuel>N&signal-speed>N->signal-trash-bin": 18,
+   "decider:signal-trash-bin>N&signal-clock<N->signal-clock,signal-clock": 18,
+   "decider:signal-trash-bin=N&signal-fuel>N->signal-check": 18,
+   "decider:signal-fuel=N&signal-fuel=N->signal-A": 18,
+   "decider:signal-fuel=N&signal-fuel=N->signal-B": 18,
+   "decider:signal-T<N&uranium-fuel-cell<N->signal-0": 16,
+   "decider:advanced-circuit>N->logistic-chest-passive-provider": 16,
+   "decider:spoilage=N&spoilage≥N&spoilage≠N->signal-dot": 15
+  },
+  "programmable-speaker": {
+   "programmable-speaker:circuit_condition,circuit_parameters": 86
+  },
+  "assembling-machine": {
+   "set_recipe read_contents": 627,
+   "read_contents": 425,
+   "set_recipe": 333,
+   "read_working enable:signal-moon=": 204,
+   "read_working": 197,
+   "wired": 96,
+   "set_recipe read_contents read_working": 83,
+   "read_ingredients": 78,
+   "enable:signal-check>": 39,
+   "enable:light-oil>": 23,
+   "set_recipe read_ingredients": 14,
+   "enable:heavy-oil>": 10,
+   "enable:light-oil≥": 10,
+   "enable:sulfur<": 8,
+   "enable:nutrients=": 7,
+   "enable:petroleum-gas<": 7,
+   "enable:solar-panel-equipment<": 6,
+   "enable:signal-S>": 5,
+   "enable:energy-shield-equipment<": 5,
+   "enable:personal-laser-defense-equipment<": 5,
+   "enable:exoskeleton-equipment<": 5,
+   "enable:personal-roboport-equipment<": 5,
+   "enable:iron-bacteria=": 5,
+   "enable:copper-bacteria=": 5,
+   "read_contents enable:signal-deny=": 5,
+   "enable:ice<": 4,
+   "enable:fission-reactor-equipment<": 4,
+   "read_contents enable:signal-check=": 3,
+   "enable:rocket-fuel<": 3,
+   "read_contents enable:nutrients<": 3
+  },
+  "logistic-container": {
+   "read_contents": 2054,
+   "wired": 47
+  },
+  "space-platform-hub": {
+   "read_contents": 28
+  },
+  "asteroid-collector": {
+   "set_filters": 315,
+   "wired": 2
+  },
+  "ammo-turret": {
+   "ammo-turret:circuit_condition,circuit_enabled": 94,
+   "ammo-turret:": 91
+  },
+  "radar": {
+   "radar:": 13
+  },
+  "display-panel": {
+   "display-panel:parameters": 83
+  },
+  "roboport": {
+   "roboport:read_robot_stats": 43,
+   "roboport:available_construction_output_signal,available_logistic_output_signal,read_robot_stats,total_construction_output_signal": 24,
+   "roboport:": 23,
+   "roboport:available_logistic_output_signal,read_robot_stats,total_construction_output_signal,total_logistic_output_signal": 6,
+   "roboport:available_construction_output_signal,available_logistic_output_signal,read_robot_stats": 5,
+   "roboport:available_construction_output_signal,read_robot_stats,total_construction_output_signal,total_logistic_output_signal": 2
+  },
+  "splitter": {
+   "splitter:set_output_side": 74,
+   "splitter:output_left_condition,output_right_condition,set_output_side": 13,
+   "splitter:": 7,
+   "splitter:set_filter": 2,
+   "splitter:input_left_condition,input_right_condition,output_right_condition,set_filter": 1
+  },
+  "pipe": {
+   "pipe:temperature_signal": 2
+  },
+  "accumulator": {
+   "accumulator:output_signal": 69
+  },
+  "reactor": {
+   "reactor:read_temperature,temperature_signal": 78,
+   "reactor:read_burner_fuel,temperature_signal": 75,
+   "reactor:read_burner_fuel,read_temperature,temperature_signal": 34
+  },
+  "selector-combinator": {
+   "selector:quality-transfer": 607,
+   "selector:random": 282,
+   "selector:quality-filter": 118,
+   "selector:select": 95,
+   "selector:rocket-capacity": 2,
+   "selector:stack-size": 1
+  },
+  "agricultural-tower": {
+   "agricultural-tower:circuit_condition,circuit_enabled": 2,
+   "agricultural-tower:read_contents": 1
+  },
+  "electric-turret": {
+   "electric-turret:circuit_condition,circuit_enabled": 227,
+   "electric-turret:": 87
+  },
+  "furnace": {
+   "wired": 27,
+   "read_contents": 16
+  },
+  "cargo-landing-pad": {
+   "read_contents": 1
+  },
+  "rocket-silo": {
+   "rocket-silo:": 2,
+   "rocket-silo:read_items_mode": 1
+  },
+  "rail-chain-signal": {
+   "rail-chain-signal:": 20
+  }
+ },
+ "by_recipe": {
+  "transport-belt": {
+   "blueprints": 17,
+   "examples": [
+    "红绿1.5/s",
+    "前期综合",
+    "Early Game (Layer 1)"
+   ],
+   "patterns": {
+    "transport-belt read_belt:hold": 10,
+    "inserter enable:transport-belt<N": 5,
+    "logistic-container read_contents": 3,
+    "constant-combinator constant": 2,
+    "container read_contents": 2,
+    "inserter enable:signal-green=N": 2,
+    "assembling-machine enable:transport-belt≠": 1,
+    "inserter enable:transport-belt>N": 1
+   }
+  },
+  "iron-gear-wheel": {
+   "blueprints": 19,
+   "examples": [
+    "红绿1.5/s",
+    "红瓶1.5/s",
+    "蓝瓶0.75/s"
+   ],
+   "patterns": {
+    "inserter enable:iron-gear-wheel<N": 20,
+    "constant-combinator constant": 19,
+    "logistic-container read_contents": 16,
+    "inserter enable:stack-inserter=N": 9,
+    "transport-belt read_belt:entire": 3,
+    "inserter enable:steel-plate<N": 2,
+    "inserter wired": 2,
+    "inserter logistic_cond": 2,
+    "transport-belt enable:steel-plate<": 1,
+    "transport-belt enable:stone<": 1,
+    "transport-belt enable:coal<": 1,
+    "transport-belt enable:plastic-bar<": 1,
+    "transport-belt enable:battery<": 1,
+    "transport-belt enable:?<": 1
+   }
+  },
+  "copper-cable": {
+   "blueprints": 28,
+   "examples": [
+    "红绿0.75/s",
+    "绿瓶1.5/s",
+    "红板7.5/s"
+   ],
+   "patterns": {
+    "constant-combinator constant": 56,
+    "assembling-machine wired": 7,
+    "logistic-container read_contents": 7,
+    "transport-belt read_belt:entire": 6,
+    "transport-belt read_belt:hold": 5,
+    "transport-belt enable:copper-plate<": 4,
+    "transport-belt enable:?<": 3,
+    "inserter enable:copper-cable<N": 3,
+    "inserter enable:steel-plate=N": 3,
+    "inserter enable:copper-plate<N": 2,
+    "transport-belt enable:steel-plate<": 2,
+    "inserter enable:steel-plate<N": 2,
+    "container read_contents": 2,
+    "transport-belt read_belt:entire enable:signal-N<": 1,
+    "inserter enable:copper-cable=N": 1
+   }
+  },
+  "automation-science-pack": {
+   "blueprints": 2,
+   "examples": [
+    "红绿0.75/s",
+    "基础六色  母星十万瓶"
+   ],
+   "patterns": {
+    "assembling-machine read_contents": 7,
+    "inserter enable:automation-science-pack>N": 7,
+    "constant-combinator constant": 3,
+    "transport-belt read_belt:entire": 1
+   }
+  },
+  "logistic-science-pack": {
+   "blueprints": 2,
+   "examples": [
+    "开局红绿瓶",
+    "基础六色  母星十万瓶"
+   ],
+   "patterns": {
+    "inserter enable:logistic-science-pack>N": 7,
+    "assembling-machine read_contents": 7,
+    "constant-combinator constant": 1
+   }
+  },
+  "military-science-pack": {
+   "blueprints": 3,
+   "examples": [
+    "灰瓶0.75/s",
+    "灰瓶1.5/s",
+    "6色瓶 45/m @LuckyStone 制作"
+   ],
+   "patterns": {
+    "constant-combinator constant": 4,
+    "transport-belt read_belt:hold": 1,
+    "inserter enable:iron-plate≥N": 1
+   }
+  },
+  "stone-wall": {
+   "blueprints": 19,
+   "examples": [
+    "灰瓶0.75/s",
+    "前期综合",
+    "Early Game (Layer 1)"
+   ],
+   "patterns": {
+    "inserter enable:stone-brick=N": 7,
+    "constant-combinator constant": 6,
+    "logistic-container read_contents": 5,
+    "inserter enable:stone-wall<N": 4,
+    "inserter enable:stone-brick>N": 3,
+    "assembling-machine read_ingredients": 2,
+    "logistic-container wired": 2,
+    "assembling-machine enable:stone-wall≠": 2,
+    "arithmetic-combinator arith:signal-each*N->signal-each": 1,
+    "inserter logistic_cond": 1
+   }
+  },
+  "grenade": {
+   "blueprints": 19,
+   "examples": [
+    "灰瓶1.5/s",
+    "前期综合",
+    "Layer 2"
+   ],
+   "patterns": {
+    "inserter enable:passive-provider-chest<N": 8,
+    "constant-combinator constant": 6,
+    "logistic-container read_contents": 5,
+    "inserter enable:grenade<N": 4,
+    "inserter enable:signal-everything<N": 2,
+    "assembling-machine enable:grenade≠": 1,
+    "inserter enable:iron-plate≥N": 1,
+    "inserter enable:firearm-magazine<N": 1,
+    "inserter enable:piercing-rounds-magazine<N": 1
+   }
+  },
+  "chemical-science-pack": {
+   "blueprints": 6,
+   "examples": [
+    "蓝瓶0.75/s",
+    "蓝瓶1.5/s",
+    "Chemiczny pakiet naukowy"
+   ],
+   "patterns": {
+    "constant-combinator constant": 6,
+    "container read_contents": 2
+   }
+  },
+  "pipe": {
+   "blueprints": 20,
+   "examples": [
+    "蓝瓶0.75/s",
+    "金瓶1K",
+    "金瓶1.5/s"
+   ],
+   "patterns": {
+    "constant-combinator constant": 20,
+    "inserter enable:pipe<N": 20,
+    "logistic-container read_contents": 12,
+    "inserter enable:steel-plate<N": 6,
+    "transport-belt read_belt:entire": 5,
+    "inserter wired": 2,
+    "inserter logistic_cond": 2,
+    "assembling-machine enable:pipe≠": 1,
+    "container read_contents": 1,
+    "inserter enable:pipe>N": 1
+   }
+  },
+  "advanced-circuit": {
+   "blueprints": 18,
+   "examples": [
+    "蓝瓶0.75/s",
+    "红板7.5/s",
+    "红板15/s"
+   ],
+   "patterns": {
+    "decider-combinator decider:advanced-circuit>N->logistic-chest-passive-provider": 16,
+    "transport-belt read_belt:hold": 9,
+    "constant-combinator constant": 8,
+    "inserter enable:logistic-chest-passive-provider=N": 8,
+    "container read_contents": 8,
+    "logistic-container read_contents": 7,
+    "inserter enable:processing-unit>N": 6,
+    "inserter enable:iron-plate<N": 4,
+    "inserter enable:steel-plate<N": 3,
+    "programmable-speaker programmable-speaker:circuit_condition,circuit_parameters": 2,
+    "inserter enable:advanced-circuit<N": 1
+   }
+  },
+  "electronic-circuit": {
+   "blueprints": 22,
+   "examples": [
+    "蓝瓶0.75/s",
+    "蓝板4.12/s",
+    "红板21.3/s"
+   ],
+   "patterns": {
+    "inserter enable:electronic-circuit<N": 26,
+    "constant-combinator constant": 21,
+    "container read_contents": 18,
+    "inserter enable:electronic-circuit>N": 16,
+    "logistic-container read_contents": 12,
+    "inserter enable:copper-cable<N": 10,
+    "assembling-machine wired": 4,
+    "inserter enable:copper-plate<N": 4,
+    "roboport roboport:": 1,
+    "inserter enable:iron-gear-wheel>N": 1,
+    "transport-belt read_belt:hold": 1
+   }
+  },
+  "production-science-pack": {
+   "blueprints": 4,
+   "examples": [
+    "紫瓶0.75/s",
+    "紫瓶1.5/s",
+    "紫瓶蓝图"
+   ],
+   "patterns": {
+    "constant-combinator constant": 20,
+    "roboport roboport:read_robot_stats": 1
+   }
+  },
+  "iron-stick": {
+   "blueprints": 8,
+   "examples": [
+    "紫瓶0.75/s",
+    "紫瓶1.5/s",
+    "前期综合"
+   ],
+   "patterns": {
+    "constant-combinator constant": 4,
+    "inserter enable:iron-stick<N": 1,
+    "container read_contents": 1,
+    "assembling-machine set_recipe read_ingredients": 1,
+    "inserter enable:small-lamp<N": 1,
+    "inserter logistic_cond": 1,
+    "logistic-container read_contents": 1,
+    "inserter wired": 1,
+    "inserter enable:stack-inserter=N": 1
+   }
+  },
+  "electric-furnace": {
+   "blueprints": 15,
+   "examples": [
+    "紫瓶0.75/s",
+    "紫瓶1.5/s",
+    "前期综合"
+   ],
+   "patterns": {
+    "inserter enable:electric-furnace<N": 10,
+    "constant-combinator constant": 5,
+    "logistic-container read_contents": 4,
+    "assembling-machine enable:electric-furnace≠": 1,
+    "assembling-machine read_ingredients": 1
+   }
+  },
+  "productivity-module": {
+   "blueprints": 9,
+   "examples": [
+    "紫瓶1k",
+    "Layer 4",
+    "Layer 5"
+   ],
+   "patterns": {
+    "constant-combinator constant": 10,
+    "inserter enable:productivity-module<N": 7,
+    "logistic-container read_contents": 3,
+    "assembling-machine read_ingredients": 2,
+    "inserter enable:concrete<N": 1,
+    "transport-belt read_belt:hold": 1,
+    "assembling-machine enable:productivity-module≠": 1,
+    "inserter enable:productivity-module>N": 1,
+    "inserter enable:productivity-module≤N": 1
+   }
+  },
+  "flying-robot-frame": {
+   "blueprints": 10,
+   "examples": [
+    "黄瓶0.75/s",
+    "金瓶1.5/s",
+    "Layer 3"
+   ],
+   "patterns": {
+    "inserter enable:flying-robot-frame<N": 9,
+    "logistic-container read_contents": 6,
+    "constant-combinator constant": 5,
+    "transport-belt read_belt:hold": 4,
+    "inserter logistic_cond": 4,
+    "inserter enable:signal-Y<N": 1,
+    "inserter enable:repair-pack<N": 1
+   }
+  },
+  "utility-science-pack": {
+   "blueprints": 5,
+   "examples": [
+    "黄瓶0.75/s",
+    "金瓶1.5/s",
+    "Użytkowy pakiet naukowy"
+   ],
+   "patterns": {
+    "inserter enable:stack-inserter=N": 6,
+    "constant-combinator constant": 4,
+    "roboport roboport:read_robot_stats": 2,
+    "inserter enable:signal-T<N": 1,
+    "decider-combinator decider:stack-inserter<N->stack-inserter": 1
+   }
+  },
+  "electric-engine-unit": {
+   "blueprints": 3,
+   "examples": [
+    "金瓶1.5/s",
+    "传说超市",
+    "BobAAAces Mega Mall - Logistics Based Mall with Filtered Storage v2.1"
+   ],
+   "patterns": {
+    "constant-combinator constant": 3,
+    "inserter wired": 2,
+    "inserter logistic_cond": 2,
+    "logistic-container read_contents": 1,
+    "inserter enable:electric-engine-unit<N": 1
+   }
+  },
+  "low-density-structure": {
+   "blueprints": 9,
+   "examples": [
+    "金瓶1.5/s",
+    "黄瓶1.5/s",
+    "白瓶1.5/s"
+   ],
+   "patterns": {
+    "constant-combinator constant": 40,
+    "inserter enable:copper-plate≥N": 10,
+    "container read_contents": 10,
+    "logistic-container read_contents": 5
+   }
+  },
+  "battery": {
+   "blueprints": 7,
+   "examples": [
+    "黄瓶1.5/s",
+    "金瓶1.5/s",
+    "Layer 4"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 9,
+    "inserter enable:battery<N": 7,
+    "constant-combinator constant": 5,
+    "inserter enable:electric-engine-unit<N": 4,
+    "assembling-machine read_ingredients": 1,
+    "arithmetic-combinator arith:signal-each*N->signal-each": 1,
+    "logistic-container wired": 1
+   }
+  },
+  "sulfur": {
+   "blueprints": 8,
+   "examples": [
+    "黄瓶1.5/s",
+    "?",
+    "Late Game (Layer 7)"
+   ],
+   "patterns": {
+    "constant-combinator constant": 13,
+    "pump enable:heavy-oil>": 1,
+    "logistic-container read_contents": 1,
+    "inserter enable:sulfur<N": 1,
+    "inserter enable:signal-R=N": 1,
+    "transport-belt enable:explosives<": 1,
+    "storage-tank read_contents": 1
+   }
+  },
+  "processing-unit": {
+   "blueprints": 20,
+   "examples": [
+    "金瓶1.5/s",
+    "白瓶1.5/s",
+    "蓝板1.5/s"
+   ],
+   "patterns": {
+    "constant-combinator constant": 21,
+    "container read_contents": 16,
+    "inserter enable:electronic-circuit=N": 12,
+    "inserter enable:processing-unit<N": 5,
+    "logistic-container wired": 4,
+    "transport-belt read_belt:hold": 3,
+    "logistic-container read_contents": 1,
+    "transport-belt enable:processing-unit<": 1,
+    "inserter logistic_cond": 1
+   }
+  },
+  "solid-fuel-from-light-oil": {
+   "blueprints": 11,
+   "examples": [
+    "白瓶1.5/s",
+    "火箭燃料1/s",
+    "Layer 3"
+   ],
+   "patterns": {
+    "inserter enable:concrete=N": 17,
+    "assembling-machine set_recipe": 8,
+    "constant-combinator constant": 5,
+    "assembling-machine wired": 4,
+    "transport-belt read_belt:hold": 3,
+    "transport-belt wired": 1,
+    "logistic-container read_contents": 1
+   }
+  },
+  "rocket-control-unit": {
+   "blueprints": 4,
+   "examples": [
+    "白瓶1.5/s",
+    "White SCI - 87.48 SPM from Raw Ore - 3-8 Trains - BobAAAces",
+    "7. Space Science 90/min - BobAAAces"
+   ],
+   "patterns": {
+    "constant-combinator constant": 3,
+    "transport-belt read_belt:hold": 2,
+    "container read_contents": 1
+   }
+  },
+  "satellite": {
+   "blueprints": 3,
+   "examples": [
+    "白瓶1.5/s",
+    "(x2,y6) Science, Rocket Silo, Cargo Landing, Equipment & Storage",
+    "星结462"
+   ],
+   "patterns": {
+    "inserter enable:satellite<N": 2,
+    "inserter enable:space-science-pack<N": 1,
+    "inserter enable:processing-unit>N": 1,
+    "inserter enable:satellite≤N": 1
+   }
+  },
+  "light-oil-cracking": {
+   "blueprints": 19,
+   "examples": [
+    "石油分馏|石油气390/s",
+    "石油气1660/s",
+    "Layer 3"
+   ],
+   "patterns": {
+    "assembling-machine enable:light-oil>": 23,
+    "logistic-container read_contents": 10,
+    "assembling-machine enable:light-oil≥": 10,
+    "pump enable:light-oil>": 8,
+    "inserter enable:signal-check=N": 6,
+    "decider-combinator decider:uranium-235>N&uranium-238>N->signal-check": 4,
+    "pump enable:petroleum-gas<": 4,
+    "constant-combinator constant": 3,
+    "transport-belt read_belt:hold": 3,
+    "storage-tank read_contents": 2,
+    "assembling-machine wired": 2
+   }
+  },
+  "heavy-oil-cracking": {
+   "blueprints": 27,
+   "examples": [
+    "石油分馏|石油气390/s",
+    "石油气1660/s",
+    "[item=automation-science-pack][item=logistic-science-pack][item=military-science-pack][item=chemical-science-pack][item=production-science-pack][item=utility-science-pack]14400"
+   ],
+   "patterns": {
+    "pump enable:heavy-oil>": 14,
+    "storage-tank read_contents": 13,
+    "assembling-machine enable:heavy-oil>": 9,
+    "pump enable:heavy-oil≥": 4,
+    "assembling-machine enable:signal-S>": 2,
+    "decider-combinator decider:heavy-oil<N&light-oil>N&petroleum-gas<N&light-oil>petroleum-gas->signal-check": 2,
+    "pump enable:signal-check=": 2,
+    "logistic-container read_contents": 2,
+    "inserter enable:copper-plate<N": 2,
+    "constant-combinator constant": 2,
+    "assembling-machine enable:heavy-oil≥": 2,
+    "decider-combinator decider:signal-S>signal-R->signal-S": 1,
+    "decider-combinator decider:heavy-oil<N->signal-R": 1,
+    "decider-combinator decider:heavy-oil>N->signal-S": 1,
+    "arithmetic-combinator arith:signal-check*N->signal-D": 1
+   }
+  },
+  "advanced-oil-processing": {
+   "blueprints": 6,
+   "examples": [
+    "石油分馏|石油气390/s",
+    "石油气1660/s",
+    "[item=automation-science-pack][item=logistic-science-pack][item=military-science-pack][item=chemical-science-pack][item=production-science-pack][item=utility-science-pack]14400"
+   ],
+   "patterns": {
+    "assembling-machine enable:petroleum-gas<": 5,
+    "constant-combinator constant": 4,
+    "assembling-machine enable:signal-S>": 2,
+    "logistic-container read_contents": 2,
+    "storage-tank read_contents": 1,
+    "decider-combinator decider:petroleum-gas<N->signal-S": 1,
+    "decider-combinator decider:petroleum-gas>N->signal-R": 1,
+    "decider-combinator decider:signal-S>signal-R->signal-S": 1
+   }
+  },
+  "lubricant": {
+   "blueprints": 17,
+   "examples": [
+    "石油分馏|石油气390/s",
+    "Layer 3",
+    "Layer 4"
+   ],
+   "patterns": {
+    "storage-tank read_contents": 22,
+    "constant-combinator constant": 5,
+    "transport-belt enable:signal-star=": 1,
+    "transport-belt enable:signal-star≠": 1,
+    "assembling-machine enable:heavy-oil>": 1,
+    "assembling-machine wired": 1,
+    "logistic-container read_contents": 1,
+    "pump enable:lubricant>": 1
+   }
+  },
+  "rocket-fuel": {
+   "blueprints": 9,
+   "examples": [
+    "火箭燃料1/s",
+    "Layer 3",
+    "Layer 4"
+   ],
+   "patterns": {
+    "pump enable:light-oil>": 6,
+    "inserter enable:rocket-fuel<N": 4,
+    "constant-combinator constant": 3,
+    "logistic-container read_contents": 3,
+    "transport-belt read_belt:entire": 2,
+    "assembling-machine set_recipe": 2,
+    "assembling-machine read_contents": 1,
+    "arithmetic-combinator arith:signal-each+N->signal-A": 1,
+    "decider-combinator decider:light-oil>N->solid-fuel-from-light-oil": 1,
+    "storage-tank read_contents": 1,
+    "selector-combinator selector:select": 1
+   }
+  },
+  "plastic-bar": {
+   "blueprints": 10,
+   "examples": [
+    "塑料30/s",
+    "01 - Normal (Starter)",
+    "02 - Legendary Upgrade"
+   ],
+   "patterns": {
+    "constant-combinator constant": 27,
+    "transport-belt enable:plastic-bar<": 2,
+    "inserter set_filters": 2,
+    "transport-belt read_belt:entire": 1,
+    "programmable-speaker programmable-speaker:circuit_condition,circuit_parameters": 1,
+    "container read_contents": 1,
+    "storage-tank read_contents": 1
+   }
+  },
+  "solid-fuel-from-petroleum-gas": {
+   "blueprints": 7,
+   "examples": [
+    "液化火电67.5MW",
+    "传奇燃料棒",
+    "火星初期黑盒"
+   ],
+   "patterns": {
+    "pump enable:petroleum-gas>": 3,
+    "assembling-machine enable:signal-check=": 2,
+    "inserter enable:signal-check=N": 2,
+    "storage-tank read_contents": 2,
+    "pump enable:signal-check=": 2,
+    "decider-combinator decider:petroleum-gas>N&light-oil<N&heavy-oil<N&petroleum-gas>N->signal-check": 2,
+    "transport-belt read_belt:hold": 1,
+    "pump enable:rocket-fuel<": 1,
+    "decider-combinator decider:rocket-fuel<N&signal-A<N->signal-check": 1,
+    "transport-belt read_belt:entire": 1
+   }
+  },
+  "coal-liquefaction": {
+   "blueprints": 9,
+   "examples": [
+    "液化火电67.5MW",
+    "?",
+    "火星初期黑盒"
+   ],
+   "patterns": {
+    "storage-tank read_contents": 7,
+    "constant-combinator constant": 2,
+    "assembling-machine enable:petroleum-gas<": 2,
+    "inserter enable:solid-fuel=N": 1
+   }
+  },
+  "firearm-magazine": {
+   "blueprints": 20,
+   "examples": [
+    "穿甲弹0.75/s",
+    "穿甲弹6/s",
+    "贫铀弹匣0.75/s"
+   ],
+   "patterns": {
+    "constant-combinator constant": 16,
+    "logistic-container read_contents": 13,
+    "inserter enable:firearm-magazine>N": 10,
+    "inserter enable:firearm-magazine<N": 7,
+    "inserter enable:firearm-magazine≤N": 5,
+    "arithmetic-combinator arith:signal-each*N->signal-each": 4,
+    "inserter enable:signal-everything<N": 2,
+    "inserter wired": 2,
+    "asteroid-collector set_filters": 2,
+    "inserter set_filters": 2,
+    "transport-belt read_belt:entire": 2,
+    "transport-belt enable:firearm-magazine<": 2,
+    "decider-combinator decider:signal-T<N&firearm-magazine<N&nauvis≠N&vulcanus≠N&gleba≠N&fulgora≠N&aquilo≠N&solar-system-edge≠N&shattered-planet≠N->signal-T": 1,
+    "inserter enable:copper-plate<N": 1,
+    "inserter enable:rocket<N": 1
+   }
+  },
+  "piercing-rounds-magazine": {
+   "blueprints": 17,
+   "examples": [
+    "贫铀弹匣0.75/s",
+    "前期综合",
+    "Layer 4"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 13,
+    "inserter enable:piercing-rounds-magazine<N": 9,
+    "constant-combinator constant": 4,
+    "inserter enable:piercing-rounds-magazine>N": 4,
+    "inserter enable:piercing-rounds-magazine≤N": 4,
+    "inserter enable:signal-everything<N": 2,
+    "electric-turret electric-turret:": 2,
+    "assembling-machine enable:piercing-rounds-magazine≠": 1,
+    "inserter enable:signal-heart>N": 1,
+    "decider-combinator decider:signal-T<N&uranium-fuel-cell=N->signal-heart": 1
+   }
+  },
+  "explosives": {
+   "blueprints": 16,
+   "examples": [
+    "爆破炮弹1/s",
+    "爆破炮弹2/s",
+    "火箭弹1.25/s"
+   ],
+   "patterns": {
+    "constant-combinator constant": 12,
+    "logistic-container read_contents": 5,
+    "inserter enable:signal-everything<N": 4,
+    "inserter enable:concrete<N": 3,
+    "transport-belt read_belt:hold": 2,
+    "decider-combinator decider:solar-system-edge=N&shattered-planet=N->signal-V": 2,
+    "transport-belt wired": 2,
+    "ammo-turret ammo-turret:": 2,
+    "inserter enable:explosives<N": 2,
+    "transport-belt read_belt:entire": 1,
+    "decider-combinator decider:solar-system-edge=N&shattered-planet=N&solar-system-edge<N&shattered-planet<N->signal-check": 1,
+    "arithmetic-combinator arith:signal-V-signal-V->signal-V": 1,
+    "arithmetic-combinator arith:signal-V/N->signal-M": 1
+   }
+  },
+  "basic-oil-processing": {
+   "blueprints": 6,
+   "examples": [
+    "爆破炮弹2/s",
+    "火箭弹1/s",
+    "火箭弹1.25/s"
+   ],
+   "patterns": {
+    "constant-combinator constant": 12
+   }
+  },
+  "explosive-cannon-shell": {
+   "blueprints": 11,
+   "examples": [
+    "爆破炮弹2/s",
+    "Layer 3",
+    "Layer 4"
+   ],
+   "patterns": {
+    "inserter enable:steel-chest<N": 6,
+    "inserter enable:explosive-cannon-shell<N": 4,
+    "logistic-container read_contents": 3,
+    "constant-combinator constant": 2,
+    "inserter logistic_cond": 1
+   }
+  },
+  "exoskeleton-equipment": {
+   "blueprints": 14,
+   "examples": [
+    "?",
+    "Layer 3",
+    "Layer 4"
+   ],
+   "patterns": {
+    "inserter enable:exoskeleton-equipment<N": 28,
+    "logistic-container read_contents": 12,
+    "assembling-machine enable:exoskeleton-equipment<": 5,
+    "inserter enable:signal-everything<N": 2,
+    "inserter enable:steel-plate=N": 2,
+    "transport-belt read_belt:hold": 1,
+    "assembling-machine read_ingredients": 1
+   }
+  },
+  "spidertron": {
+   "blueprints": 6,
+   "examples": [
+    "?",
+    "Layer 6",
+    "Late Game (Layer 7)"
+   ],
+   "patterns": {
+    "inserter enable:spidertron<N": 7,
+    "logistic-container read_contents": 7,
+    "assembling-machine enable:spidertron<": 2,
+    "logistic-container wired": 2,
+    "transport-belt read_belt:hold": 1
+   }
+  },
+  "power-armor-mk2": {
+   "blueprints": 7,
+   "examples": [
+    "?",
+    "01 - Normal (Starter)",
+    "02 - Legendary Upgrade"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 5,
+    "inserter enable:power-armor-mk2<N": 4,
+    "inserter enable:signal-everything<N": 2,
+    "transport-belt read_belt:hold": 1,
+    "assembling-machine read_ingredients": 1
+   }
+  },
+  "effectivity-module-2": {
+   "blueprints": 3,
+   "examples": [
+    "?",
+    "BobAAAces Mega Mall - Logistics Based Mall with Filtered Storage v2.1",
+    "LVL3 Starter Modules (5.7/Min) + lvl2&3 Efficiency Modules + lvl1 and lvl2 Speed Modules - BobAAAces"
+   ],
+   "patterns": {
+    "inserter enable:effectivity-module-2<N": 4,
+    "inserter enable:effectivity-module-2>N": 1,
+    "logistic-container read_contents": 1
+   }
+  },
+  "fusion-reactor-equipment": {
+   "blueprints": 8,
+   "examples": [
+    "?",
+    "01 - Normal (Starter)",
+    "02 - Legendary Upgrade"
+   ],
+   "patterns": {
+    "inserter enable:fusion-reactor-equipment<N": 9,
+    "logistic-container read_contents": 9,
+    "inserter enable:signal-everything<N": 2
+   }
+  },
+  "energy-shield-equipment": {
+   "blueprints": 12,
+   "examples": [
+    "?",
+    "Layer 3",
+    "Layer 4"
+   ],
+   "patterns": {
+    "inserter enable:energy-shield-equipment<N": 20,
+    "logistic-container read_contents": 14,
+    "assembling-machine enable:energy-shield-equipment<": 5,
+    "inserter enable:energy-shield-mk2-equipment<N": 2,
+    "inserter enable:signal-everything<N": 2,
+    "assembling-machine read_ingredients": 1
+   }
+  },
+  "personal-roboport-equipment": {
+   "blueprints": 12,
+   "examples": [
+    "?",
+    "Layer 3",
+    "Layer 4"
+   ],
+   "patterns": {
+    "inserter enable:personal-roboport-equipment<N": 27,
+    "assembling-machine enable:personal-roboport-equipment<": 5,
+    "logistic-container read_contents": 4,
+    "assembling-machine read_ingredients": 1
+   }
+  },
+  "energy-shield-mk2-equipment": {
+   "blueprints": 11,
+   "examples": [
+    "?",
+    "Layer 6",
+    "Late Game (Layer 7)"
+   ],
+   "patterns": {
+    "inserter enable:energy-shield-mk2-equipment<N": 9,
+    "logistic-container read_contents": 9,
+    "assembling-machine enable:energy-shield-mk2-equipment<": 2,
+    "inserter enable:signal-everything<N": 2,
+    "transport-belt read_belt:hold": 1,
+    "assembling-machine read_ingredients": 1,
+    "inserter enable:battery-mk2-equipment<N": 1
+   }
+  },
+  "personal-roboport-mk2-equipment": {
+   "blueprints": 11,
+   "examples": [
+    "?",
+    "Layer 6",
+    "Late Game (Layer 7)"
+   ],
+   "patterns": {
+    "inserter enable:personal-roboport-mk2-equipment<N": 11,
+    "logistic-container read_contents": 6,
+    "logistic-container wired": 4,
+    "assembling-machine enable:personal-roboport-mk2-equipment<": 2,
+    "inserter enable:personal-roboport-equipment<N": 2,
+    "inserter logistic_cond": 2,
+    "transport-belt read_belt:hold": 1,
+    "assembling-machine read_ingredients": 1
+   }
+  },
+  "rocket": {
+   "blueprints": 8,
+   "examples": [
+    "火箭弹1.25/s",
+    "黑屏飞船",
+    "01 - Normal (Starter)"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 9,
+    "inserter enable:signal-everything<N": 4,
+    "inserter enable:rocket≤N": 4,
+    "decider-combinator decider:signal-check=N->signal-V": 2,
+    "accumulator accumulator:output_signal": 2,
+    "constant-combinator constant": 1,
+    "inserter enable:rocket<N": 1
+   }
+  },
+  "laser-turret": {
+   "blueprints": 15,
+   "examples": [
+    "激光炮塔9/min",
+    "前期综合",
+    "草星黑盒蓝图"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 8,
+    "inserter enable:laser-turret<N": 8,
+    "roboport roboport:read_robot_stats": 5,
+    "inserter enable:signal-Z=N": 5,
+    "constant-combinator constant": 2,
+    "inserter enable:signal-everything<N": 2,
+    "assembling-machine read_ingredients enable:laser-turret<": 1,
+    "arithmetic-combinator arith:signal-each*N->signal-each": 1,
+    "logistic-container wired": 1,
+    "assembling-machine enable:laser-turret≠": 1,
+    "inserter logistic_cond": 1,
+    "assembling-machine read_ingredients": 1
+   }
+  },
+  "engine-unit": {
+   "blueprints": 11,
+   "examples": [
+    "前期综合",
+    "Layer 4",
+    "Layer 5"
+   ],
+   "patterns": {
+    "inserter wired": 14,
+    "inserter enable:engine-unit<N": 8,
+    "logistic-container read_contents": 2,
+    "inserter logistic_cond": 2,
+    "container read_contents": 2
+   }
+  },
+  "pipe-to-ground": {
+   "blueprints": 5,
+   "examples": [
+    "前期综合",
+    "Mall with central storage",
+    "(x2,y-1) HUB, Productivity-, Efficiency- & Speed Modules"
+   ],
+   "patterns": {
+    "inserter enable:pipe-to-ground<N": 3,
+    "logistic-container read_contents": 2,
+    "assembling-machine enable:pipe-to-ground≠": 1,
+    "inserter enable:pipe>N": 1,
+    "inserter wired": 1
+   }
+  },
+  "fast-transport-belt": {
+   "blueprints": 15,
+   "examples": [
+    "前期综合",
+    "Layer 2",
+    "Layer 3"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 7,
+    "inserter enable:iron-gear-wheel=N": 5,
+    "inserter enable:fast-transport-belt<N": 3,
+    "transport-belt read_belt:hold": 2,
+    "inserter enable:iron-gear-wheel>N": 2,
+    "inserter enable:signal-green=N": 2,
+    "inserter enable:stone-brick<N": 1,
+    "assembling-machine enable:fast-transport-belt≠": 1,
+    "inserter enable:transport-belt=N": 1
+   }
+  },
+  "long-handed-inserter": {
+   "blueprints": 8,
+   "examples": [
+    "前期综合",
+    "草星黑盒蓝图",
+    "01 - Normal (Starter)"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 8,
+    "inserter enable:long-handed-inserter<N": 5,
+    "assembling-machine read_ingredients": 2,
+    "arithmetic-combinator arith:signal-each*N->signal-each": 1,
+    "logistic-container wired": 1,
+    "assembling-machine enable:long-handed-inserter≠": 1
+   }
+  },
+  "underground-belt": {
+   "blueprints": 13,
+   "examples": [
+    "前期综合",
+    "Layer 4",
+    "Layer 5"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 8,
+    "inserter enable:underground-belt<N": 4,
+    "inserter enable:advanced-circuit<N": 3,
+    "constant-combinator constant": 2,
+    "inserter enable:signal-green=N": 2,
+    "assembling-machine enable:underground-belt≠": 1,
+    "container read_contents": 1,
+    "inserter enable:underground-belt>N": 1,
+    "inserter enable:transport-belt>N": 1
+   }
+  },
+  "inserter": {
+   "blueprints": 11,
+   "examples": [
+    "前期综合",
+    "草星黑盒蓝图",
+    "01 - Normal (Starter)"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 8,
+    "inserter enable:inserter<N": 5,
+    "container read_contents": 5,
+    "inserter wired": 3,
+    "inserter set_filters read_hand": 3,
+    "assembling-machine read_ingredients": 2,
+    "inserter enable:inserter>N": 2,
+    "arithmetic-combinator arith:signal-each*N->signal-each": 1,
+    "logistic-container wired": 1,
+    "assembling-machine enable:inserter≠": 1,
+    "assembling-machine read_contents": 1
+   }
+  },
+  "fast-underground-belt": {
+   "blueprints": 13,
+   "examples": [
+    "前期综合",
+    "Layer 2",
+    "Layer 3"
+   ],
+   "patterns": {
+    "inserter enable:iron-gear-wheel=N": 5,
+    "transport-belt read_belt:hold": 5,
+    "logistic-container read_contents": 4,
+    "inserter enable:fast-underground-belt<N": 4,
+    "inserter enable:iron-gear-wheel>N": 2,
+    "inserter enable:signal-green=N": 2,
+    "assembling-machine enable:fast-underground-belt≠": 1
+   }
+  },
+  "fast-inserter": {
+   "blueprints": 18,
+   "examples": [
+    "前期综合",
+    "Early Game (Layer 1)",
+    "Layer 2"
+   ],
+   "patterns": {
+    "transport-belt read_belt:hold": 20,
+    "logistic-container read_contents": 9,
+    "inserter enable:fast-inserter<N": 5,
+    "assembling-machine read_ingredients": 2,
+    "arithmetic-combinator arith:signal-each*N->signal-each": 1,
+    "logistic-container wired": 1,
+    "assembling-machine enable:fast-inserter≠": 1,
+    "inserter enable:fast-inserter≠N": 1
+   }
+  },
+  "fast-splitter": {
+   "blueprints": 6,
+   "examples": [
+    "前期综合",
+    "Mall with central storage",
+    "(x2,y-1) HUB, Productivity-, Efficiency- & Speed Modules"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 6,
+    "inserter enable:fast-splitter<N": 3,
+    "inserter enable:signal-green=N": 2,
+    "assembling-machine enable:fast-splitter≠": 1
+   }
+  },
+  "bulk-inserter": {
+   "blueprints": 14,
+   "examples": [
+    "前期综合",
+    "Layer 2",
+    "Layer 3"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 8,
+    "inserter enable:electronic-circuit=N": 5,
+    "inserter enable:iron-gear-wheel=N": 5,
+    "inserter enable:bulk-inserter<N": 3,
+    "assembling-machine read_ingredients": 2,
+    "arithmetic-combinator arith:signal-each*N->signal-each": 2,
+    "inserter enable:fast-inserter<N": 2,
+    "inserter enable:electronic-circuit>N": 2,
+    "inserter enable:iron-gear-wheel>N": 2,
+    "logistic-container wired": 1,
+    "decider-combinator decider:signal-each<N->signal-each": 1,
+    "assembling-machine enable:bulk-inserter≠": 1
+   }
+  },
+  "splitter": {
+   "blueprints": 10,
+   "examples": [
+    "前期综合",
+    "Layer 4",
+    "Layer 5"
+   ],
+   "patterns": {
+    "inserter enable:splitter<N": 3,
+    "transport-belt read_belt:hold": 3,
+    "logistic-container read_contents": 2,
+    "inserter enable:signal-green=N": 2,
+    "assembling-machine enable:splitter≠": 1,
+    "container read_contents": 1,
+    "inserter enable:splitter>N": 1
+   }
+  },
+  "small-electric-pole": {
+   "blueprints": 11,
+   "examples": [
+    "前期综合",
+    "Layer 2",
+    "Layer 3"
+   ],
+   "patterns": {
+    "inserter enable:refined-concrete=N": 22,
+    "logistic-container read_contents": 3,
+    "inserter enable:small-electric-pole<N": 2,
+    "transport-belt read_belt:hold": 2,
+    "assembling-machine enable:small-electric-pole≠": 1
+   }
+  },
+  "assembling-machine-1": {
+   "blueprints": 3,
+   "examples": [
+    "前期综合",
+    "Mall with central storage",
+    "BobAAAces Mega Mall - Logistics Based Mall with Filtered Storage v2.1"
+   ],
+   "patterns": {
+    "inserter enable:assembling-machine-1<N": 2,
+    "assembling-machine enable:assembling-machine-1≠": 2,
+    "logistic-container read_contents": 1
+   }
+  },
+  "medium-electric-pole": {
+   "blueprints": 9,
+   "examples": [
+    "前期综合",
+    "草星黑盒蓝图",
+    "01 - Normal (Starter)"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 8,
+    "inserter enable:medium-electric-pole<N": 3,
+    "assembling-machine read_ingredients": 2,
+    "inserter enable:refined-concrete=N": 2,
+    "arithmetic-combinator arith:signal-each*N->signal-each": 1,
+    "logistic-container wired": 1,
+    "container read_contents": 1,
+    "inserter enable:small-lamp<N": 1,
+    "inserter enable:steel-plate=N": 1,
+    "assembling-machine set_recipe read_ingredients": 1,
+    "inserter enable:advanced-circuit=N": 1,
+    "inserter enable:copper-cable=N": 1,
+    "decider-combinator decider:signal-each<N->signal-each": 1,
+    "constant-combinator constant": 1,
+    "assembling-machine enable:medium-electric-pole≠": 1
+   }
+  },
+  "big-electric-pole": {
+   "blueprints": 8,
+   "examples": [
+    "前期综合",
+    "草星黑盒蓝图",
+    "Midgame"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 6,
+    "inserter enable:big-electric-pole<N": 3,
+    "assembling-machine read_ingredients": 2,
+    "inserter enable:refined-concrete=N": 2,
+    "arithmetic-combinator arith:signal-each*N->signal-each": 1,
+    "logistic-container wired": 1,
+    "assembling-machine enable:big-electric-pole≠": 1,
+    "assembling-machine wired": 1
+   }
+  },
+  "assembling-machine-2": {
+   "blueprints": 7,
+   "examples": [
+    "前期综合",
+    "Mall with central storage",
+    "(x2,y-1) HUB, Productivity-, Efficiency- & Speed Modules"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 6,
+    "inserter enable:assembling-machine-2<N": 3,
+    "inserter enable:locomotive<N": 2,
+    "assembling-machine enable:assembling-machine-2≠": 1
+   }
+  },
+  "substation": {
+   "blueprints": 6,
+   "examples": [
+    "前期综合",
+    "草星黑盒蓝图",
+    "Mall with central storage"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 4,
+    "inserter enable:substation<N": 3,
+    "assembling-machine read_ingredients": 2,
+    "arithmetic-combinator arith:signal-each*N->signal-each": 1,
+    "logistic-container wired": 1,
+    "assembling-machine enable:substation≠": 1
+   }
+  },
+  "chemical-plant": {
+   "blueprints": 15,
+   "examples": [
+    "前期综合",
+    "Layer 2",
+    "Layer 3"
+   ],
+   "patterns": {
+    "inserter enable:chemical-plant<N": 13,
+    "logistic-container read_contents": 12,
+    "assembling-machine enable:chemical-plant≠": 1,
+    "assembling-machine read_ingredients": 1
+   }
+  },
+  "electric-mining-drill": {
+   "blueprints": 8,
+   "examples": [
+    "前期综合",
+    "01 - Normal (Starter)",
+    "02 - Legendary Upgrade"
+   ],
+   "patterns": {
+    "inserter enable:electric-mining-drill<N": 6,
+    "logistic-container read_contents": 5,
+    "assembling-machine enable:electric-mining-drill≠": 1,
+    "assembling-machine read_ingredients": 1,
+    "assembling-machine read_ingredients enable:electric-mining-drill<": 1,
+    "inserter logistic_cond": 1
+   }
+  },
+  "steam-engine": {
+   "blueprints": 4,
+   "examples": [
+    "前期综合",
+    "Mall with central storage",
+    "(x2,y-1) HUB, Productivity-, Efficiency- & Speed Modules"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 4,
+    "inserter enable:steam-engine<N": 3,
+    "assembling-machine enable:steam-engine≠": 1
+   }
+  },
+  "pumpjack": {
+   "blueprints": 17,
+   "examples": [
+    "前期综合",
+    "Layer 2",
+    "Layer 3"
+   ],
+   "patterns": {
+    "inserter enable:pumpjack<N": 34,
+    "logistic-container read_contents": 6,
+    "inserter enable:pipe<N": 2,
+    "container read_contents": 2,
+    "inserter wired": 1,
+    "assembling-machine enable:pumpjack≠": 1,
+    "assembling-machine read_ingredients": 1
+   }
+  },
+  "boiler": {
+   "blueprints": 19,
+   "examples": [
+    "前期综合",
+    "Early Game (Layer 1)",
+    "Layer 2"
+   ],
+   "patterns": {
+    "inserter enable:boiler<N": 17,
+    "logistic-container read_contents": 4,
+    "assembling-machine enable:boiler≠": 1,
+    "assembling-machine wired": 1
+   }
+  },
+  "offshore-pump": {
+   "blueprints": 10,
+   "examples": [
+    "前期综合",
+    "火星初期黑盒",
+    "01 - Normal (Starter)"
+   ],
+   "patterns": {
+    "inserter enable:offshore-pump<N": 10,
+    "logistic-container read_contents": 4,
+    "container read_contents": 2,
+    "assembling-machine enable:offshore-pump≠": 1,
+    "assembling-machine read_ingredients": 1
+   }
+  },
+  "stone-furnace": {
+   "blueprints": 17,
+   "examples": [
+    "前期综合",
+    "Early Game (Layer 1)",
+    "Layer 2"
+   ],
+   "patterns": {
+    "inserter enable:stone-furnace<N": 13,
+    "logistic-container read_contents": 4,
+    "assembling-machine wired": 2,
+    "assembling-machine enable:stone-furnace≠": 1
+   }
+  },
+  "pump": {
+   "blueprints": 12,
+   "examples": [
+    "前期综合",
+    "01 - Normal (Starter)",
+    "02 - Legendary Upgrade"
+   ],
+   "patterns": {
+    "inserter enable:pump<N": 10,
+    "container read_contents": 5,
+    "logistic-container read_contents": 4,
+    "assembling-machine enable:pump≠": 1,
+    "assembling-machine read_ingredients": 1
+   }
+  },
+  "steel-furnace": {
+   "blueprints": 12,
+   "examples": [
+    "前期综合",
+    "Layer 2",
+    "Layer 3"
+   ],
+   "patterns": {
+    "inserter enable:steel-furnace<N": 11,
+    "logistic-container read_contents": 2,
+    "assembling-machine enable:steel-furnace≠": 1
+   }
+  },
+  "iron-chest": {
+   "blueprints": 2,
+   "examples": [
+    "前期综合",
+    "Legendary Electromagntic Planet"
+   ],
+   "patterns": {
+    "inserter enable:iron-plate=N": 4,
+    "container read_contents": 2,
+    "inserter set_filters": 2,
+    "inserter enable:iron-chest<N": 1,
+    "logistic-container read_contents": 1,
+    "decider-combinator decider:signal-each≥N->signal-each": 1,
+    "furnace read_contents": 1
+   }
+  },
+  "steel-chest": {
+   "blueprints": 17,
+   "examples": [
+    "前期综合",
+    "Layer 2",
+    "Layer 3"
+   ],
+   "patterns": {
+    "inserter enable:steel-chest<N": 13,
+    "logistic-container read_contents": 11,
+    "inserter enable:steel-plate>N": 10,
+    "constant-combinator constant": 3,
+    "inserter set_filters": 3,
+    "inserter enable:steel-plate<N": 2,
+    "inserter enable:steel-plate=N": 2,
+    "container read_contents": 1,
+    "inserter enable:small-lamp<N": 1,
+    "assembling-machine set_recipe read_ingredients": 1,
+    "assembling-machine enable:steel-chest≠": 1,
+    "assembling-machine wired": 1,
+    "arithmetic-combinator arith:signal-each/N->signal-each": 1,
+    "selector-combinator selector:rocket-capacity": 1,
+    "decider-combinator decider:signal-T<N->processing-unit,low-density-structure": 1
+   }
+  },
+  "oil-refinery": {
+   "blueprints": 15,
+   "examples": [
+    "前期综合",
+    "Layer 2",
+    "Layer 3"
+   ],
+   "patterns": {
+    "transport-belt read_belt:hold": 8,
+    "inserter enable:oil-refinery<N": 5,
+    "logistic-container read_contents": 3,
+    "assembling-machine enable:oil-refinery≠": 1,
+    "assembling-machine read_ingredients": 1
+   }
+  },
+  "storage-tank": {
+   "blueprints": 9,
+   "examples": [
+    "前期综合",
+    "Mall with central storage",
+    "(x2,y-1) HUB, Productivity-, Efficiency- & Speed Modules"
+   ],
+   "patterns": {
+    "inserter enable:storage-tank<N": 8,
+    "container read_contents": 5,
+    "logistic-container read_contents": 1,
+    "assembling-machine enable:storage-tank≠": 1
+   }
+  },
+  "gate": {
+   "blueprints": 4,
+   "examples": [
+    "前期综合",
+    "Mall with central storage",
+    "(x2,y-1) HUB, Productivity-, Efficiency- & Speed Modules"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 3,
+    "inserter enable:gate<N": 3,
+    "assembling-machine enable:gate≠": 1
+   }
+  },
+  "fluid-wagon": {
+   "blueprints": 4,
+   "examples": [
+    "前期综合",
+    "Mall with central storage",
+    "(x2,y-1) HUB, Productivity-, Efficiency- & Speed Modules"
+   ],
+   "patterns": {
+    "inserter enable:fluid-wagon<N": 3,
+    "logistic-container read_contents": 3,
+    "assembling-machine enable:fluid-wagon≠": 1
+   }
+  },
+  "cargo-wagon": {
+   "blueprints": 4,
+   "examples": [
+    "前期综合",
+    "Mall with central storage",
+    "(x2,y-1) HUB, Productivity-, Efficiency- & Speed Modules"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 6,
+    "inserter enable:cargo-wagon<N": 3,
+    "assembling-machine enable:cargo-wagon≠": 1
+   }
+  },
+  "locomotive": {
+   "blueprints": 10,
+   "examples": [
+    "前期综合",
+    "Layer 4",
+    "Layer 5"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 7,
+    "inserter enable:locomotive<N": 3,
+    "container read_contents": 2,
+    "assembling-machine enable:locomotive≠": 1
+   }
+  },
+  "shotgun-shell": {
+   "blueprints": 6,
+   "examples": [
+    "前期综合",
+    "01 - Normal (Starter)",
+    "02 - Legendary Upgrade"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 6,
+    "inserter enable:shotgun-shell<N": 2,
+    "inserter enable:signal-everything<N": 2,
+    "transport-belt read_belt:entire": 2,
+    "inserter enable:shotgun-shell≤N": 2
+   }
+  },
+  "train-stop": {
+   "blueprints": 12,
+   "examples": [
+    "前期综合",
+    "Layer 2",
+    "Layer 3"
+   ],
+   "patterns": {
+    "inserter enable:train-stop<N": 7,
+    "transport-belt read_belt:hold": 6,
+    "logistic-container read_contents": 5,
+    "container read_contents": 2,
+    "assembling-machine enable:train-stop≠": 1
+   }
+  },
+  "piercing-shotgun-shell": {
+   "blueprints": 6,
+   "examples": [
+    "前期综合",
+    "01 - Normal (Starter)",
+    "02 - Legendary Upgrade"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 8,
+    "inserter enable:piercing-shotgun-shell<N": 2,
+    "inserter enable:signal-everything<N": 2,
+    "inserter wired": 2,
+    "inserter enable:piercing-shotgun-shell≤N": 2
+   }
+  },
+  "rail-chain-signal": {
+   "blueprints": 12,
+   "examples": [
+    "前期综合",
+    "Layer 2",
+    "Layer 3"
+   ],
+   "patterns": {
+    "inserter enable:centrifuge<N": 8,
+    "logistic-container read_contents": 4,
+    "inserter enable:rail-chain-signal<N": 3,
+    "assembling-machine enable:rail-chain-signal≠": 1
+   }
+  },
+  "gun-turret": {
+   "blueprints": 19,
+   "examples": [
+    "前期综合",
+    "Early Game (Layer 1)",
+    "Layer 2"
+   ],
+   "patterns": {
+    "inserter enable:steel-furnace<N": 10,
+    "logistic-container read_contents": 6,
+    "inserter enable:gun-turret<N": 5,
+    "inserter enable:copper-plate<N": 2,
+    "assembling-machine enable:gun-turret≠": 1,
+    "inserter logistic_cond": 1,
+    "assembling-machine read_ingredients": 1,
+    "inserter enable:electronic-circuit>N": 1
+   }
+  },
+  "rail-signal": {
+   "blueprints": 12,
+   "examples": [
+    "前期综合",
+    "Layer 2",
+    "Layer 3"
+   ],
+   "patterns": {
+    "inserter enable:centrifuge<N": 8,
+    "roboport roboport:read_robot_stats": 5,
+    "inserter enable:rail-signal<N": 3,
+    "logistic-container read_contents": 2,
+    "assembling-machine enable:rail-signal≠": 1
+   }
+  },
+  "flamethrower-turret": {
+   "blueprints": 7,
+   "examples": [
+    "前期综合",
+    "01 - Normal (Starter)",
+    "02 - Legendary Upgrade"
+   ],
+   "patterns": {
+    "inserter enable:flamethrower-turret<N": 5,
+    "logistic-container read_contents": 4,
+    "inserter enable:signal-everything<N": 2,
+    "container read_contents": 2,
+    "assembling-machine enable:flamethrower-turret≠": 1
+   }
+  },
+  "rail": {
+   "blueprints": 8,
+   "examples": [
+    "前期综合",
+    "Midgame",
+    "Mall with central storage"
+   ],
+   "patterns": {
+    "container read_contents": 98,
+    "inserter wired": 98,
+    "inserter set_filters read_hand": 57,
+    "constant-combinator constant": 34,
+    "assembling-machine read_contents": 4,
+    "logistic-container read_contents": 3,
+    "inserter enable:rail<N": 2,
+    "assembling-machine enable:rail≠": 2,
+    "transport-belt read_belt:hold": 1
+   }
+  },
+  "car": {
+   "blueprints": 6,
+   "examples": [
+    "前期综合",
+    "(x2,y-1) HUB, Productivity-, Efficiency- & Speed Modules",
+    "Ammunition & Vehicle Mall - from Plates - BobAAAces"
+   ],
+   "patterns": {
+    "inserter enable:car<N": 7,
+    "logistic-container read_contents": 7,
+    "inserter enable:explosive-cannon-shell<N": 1,
+    "inserter enable:explosive-uranium-cannon-shell<N": 1
+   }
+  },
+  "tank": {
+   "blueprints": 6,
+   "examples": [
+    "前期综合",
+    "(x2,y-1) HUB, Productivity-, Efficiency- & Speed Modules",
+    "Ammunition & Vehicle Mall - from Plates - BobAAAces"
+   ],
+   "patterns": {
+    "inserter enable:tank<N": 8,
+    "logistic-container read_contents": 7,
+    "inserter enable:uranium-rounds-magazine<N": 1,
+    "inserter enable:coal<N": 1
+   }
+  },
+  "radar": {
+   "blueprints": 19,
+   "examples": [
+    "前期综合",
+    "Early Game (Layer 1)",
+    "Layer 2"
+   ],
+   "patterns": {
+    "inserter enable:radar<N": 11,
+    "inserter enable:centrifuge<N": 10,
+    "logistic-container read_contents": 8,
+    "container read_contents": 2,
+    "assembling-machine read_ingredients": 1,
+    "arithmetic-combinator arith:signal-each*N->signal-each": 1,
+    "logistic-container wired": 1,
+    "assembling-machine enable:radar≠": 1
+   }
+  },
+  "solar-panel": {
+   "blueprints": 11,
+   "examples": [
+    "前期综合",
+    "Layer 2",
+    "Layer 4"
+   ],
+   "patterns": {
+    "inserter enable:solar-panel-equipment<N": 4,
+    "constant-combinator constant": 3,
+    "inserter enable:solar-panel<N": 2,
+    "logistic-container read_contents": 2,
+    "inserter enable:signal-everything<N": 2,
+    "assembling-machine enable:solar-panel≠": 1,
+    "assembling-machine wired": 1
+   }
+  },
+  "repair-pack": {
+   "blueprints": 20,
+   "examples": [
+    "前期综合",
+    "Early Game (Layer 1)",
+    "Layer 2"
+   ],
+   "patterns": {
+    "inserter enable:centrifuge<N": 10,
+    "logistic-container read_contents": 7,
+    "inserter enable:repair-pack<N": 7,
+    "container read_contents": 2,
+    "assembling-machine enable:repair-pack<": 1,
+    "transport-belt read_belt:entire": 1,
+    "assembling-machine enable:repair-pack≠": 1,
+    "assembling-machine read_ingredients": 1,
+    "assembling-machine wired": 1
+   }
+  },
+  "accumulator": {
+   "blueprints": 12,
+   "examples": [
+    "前期综合",
+    "01 - Normal (Starter)",
+    "02 - Legendary Upgrade"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 8,
+    "inserter enable:accumulator<N": 4,
+    "inserter enable:signal-everything<N": 2,
+    "inserter enable:copper-plate<N": 2,
+    "transport-belt read_belt:hold": 2,
+    "constant-combinator constant": 2,
+    "assembling-machine enable:accumulator≠": 1,
+    "assembling-machine read_ingredients": 1,
+    "inserter enable:supercapacitor>N": 1,
+    "transport-belt read_belt:entire": 1
+   }
+  },
+  "small-lamp": {
+   "blueprints": 16,
+   "examples": [
+    "前期综合",
+    "Early Game (Layer 1)",
+    "Layer 2"
+   ],
+   "patterns": {
+    "inserter enable:centrifuge<N": 10,
+    "logistic-container read_contents": 5,
+    "inserter enable:small-lamp<N": 3,
+    "constant-combinator constant": 2,
+    "inserter enable:advanced-circuit<N": 1,
+    "assembling-machine enable:small-lamp≠": 1
+   }
+  },
+  "heat-pipe": {
+   "blueprints": 15,
+   "examples": [
+    "前期综合",
+    "Layer 3",
+    "Layer 4"
+   ],
+   "patterns": {
+    "inserter set_filters": 35,
+    "logistic-container read_contents": 10,
+    "inserter enable:heat-pipe<N": 3,
+    "inserter enable:?<N": 2,
+    "inserter enable:heat-pipe=N": 2,
+    "assembling-machine wired": 2,
+    "assembling-machine enable:heat-pipe≠": 1
+   }
+  },
+  "arithmetic-combinator": {
+   "blueprints": 14,
+   "examples": [
+    "前期综合",
+    "Layer 2",
+    "Layer 3"
+   ],
+   "patterns": {
+    "inserter enable:centrifuge<N": 8,
+    "logistic-container read_contents": 5,
+    "inserter enable:electronic-circuit>N": 4,
+    "inserter enable:arithmetic-combinator<N": 3,
+    "container read_contents": 2,
+    "assembling-machine read_ingredients enable:arithmetic-combinator<": 1,
+    "arithmetic-combinator arith:signal-each*N->signal-each": 1,
+    "logistic-container wired": 1,
+    "assembling-machine enable:arithmetic-combinator≠": 1,
+    "assembling-machine read_contents": 1
+   }
+  },
+  "heat-exchanger": {
+   "blueprints": 14,
+   "examples": [
+    "前期综合",
+    "Layer 3",
+    "Layer 4"
+   ],
+   "patterns": {
+    "inserter enable:centrifuge<N": 9,
+    "inserter enable:copper-plate>N": 8,
+    "logistic-container read_contents": 5,
+    "inserter enable:heat-exchanger<N": 3,
+    "inserter enable:signal-everything<N": 2,
+    "inserter set_filters": 2,
+    "assembling-machine enable:heat-exchanger≠": 1,
+    "inserter enable:pipe<N": 1,
+    "assembling-machine read_contents": 1,
+    "selector-combinator selector:random": 1,
+    "assembling-machine wired": 1
+   }
+  },
+  "decider-combinator": {
+   "blueprints": 13,
+   "examples": [
+    "前期综合",
+    "Layer 2",
+    "Layer 3"
+   ],
+   "patterns": {
+    "inserter enable:centrifuge<N": 8,
+    "logistic-container read_contents": 4,
+    "inserter enable:decider-combinator<N": 3,
+    "pipe pipe:temperature_signal": 1,
+    "programmable-speaker programmable-speaker:circuit_condition,circuit_parameters": 1,
+    "assembling-machine read_ingredients enable:decider-combinator<": 1,
+    "arithmetic-combinator arith:signal-each*N->signal-each": 1,
+    "logistic-container wired": 1,
+    "assembling-machine enable:decider-combinator≠": 1
+   }
+  },
+  "steam-turbine": {
+   "blueprints": 9,
+   "examples": [
+    "前期综合",
+    "火星初期黑盒",
+    "01 - Normal (Starter)"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 5,
+    "assembling-machine wired": 5,
+    "inserter enable:steam-turbine<N": 4,
+    "inserter enable:signal-everything<N": 2,
+    "assembling-machine enable:steam-turbine≠": 1,
+    "inserter set_filters": 1,
+    "assembling-machine read_ingredients": 1
+   }
+  },
+  "selector-combinator": {
+   "blueprints": 9,
+   "examples": [
+    "前期综合",
+    "Layer 3",
+    "Layer 4"
+   ],
+   "patterns": {
+    "inserter enable:centrifuge<N": 6,
+    "logistic-container read_contents": 2,
+    "inserter enable:selector-combinator<N": 1,
+    "assembling-machine read_ingredients enable:selector-combinator<": 1,
+    "arithmetic-combinator arith:signal-each*N->signal-each": 1,
+    "logistic-container wired": 1,
+    "assembling-machine enable:selector-combinator≠": 1
+   }
+  },
+  "constant-combinator": {
+   "blueprints": 13,
+   "examples": [
+    "前期综合",
+    "Layer 2",
+    "Layer 3"
+   ],
+   "patterns": {
+    "inserter enable:centrifuge<N": 8,
+    "logistic-container read_contents": 4,
+    "inserter enable:constant-combinator<N": 3,
+    "assembling-machine read_ingredients enable:constant-combinator<": 1,
+    "arithmetic-combinator arith:signal-each*N->signal-each": 1,
+    "logistic-container wired": 1,
+    "assembling-machine enable:constant-combinator≠": 1
+   }
+  },
+  "power-switch": {
+   "blueprints": 12,
+   "examples": [
+    "前期综合",
+    "Layer 2",
+    "Layer 3"
+   ],
+   "patterns": {
+    "inserter enable:centrifuge<N": 8,
+    "inserter enable:power-switch<N": 3,
+    "logistic-container read_contents": 3,
+    "assembling-machine enable:power-switch≠": 1
+   }
+  },
+  "display-panel": {
+   "blueprints": 2,
+   "examples": [
+    "前期综合",
+    "(x2,y-1) HUB, Productivity-, Efficiency- & Speed Modules"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 3,
+    "inserter enable:display-panel<N": 2
+   }
+  },
+  "programmable-speaker": {
+   "blueprints": 13,
+   "examples": [
+    "前期综合",
+    "Layer 2",
+    "Layer 3"
+   ],
+   "patterns": {
+    "inserter enable:programmable-speaker<N": 10,
+    "inserter enable:centrifuge<N": 8,
+    "logistic-container read_contents": 2,
+    "assembling-machine enable:programmable-speaker≠": 1
+   }
+  },
+  "nutrients-from-bioflux": {
+   "blueprints": 14,
+   "examples": [
+    "草瓶14400",
+    "草星黑盒蓝图",
+    "V1"
+   ],
+   "patterns": {
+    "inserter enable:nutrients<N": 70,
+    "transport-belt read_belt:entire": 44,
+    "assembling-machine read_contents": 24,
+    "inserter enable:nutrients>N": 21,
+    "inserter enable:bioflux<N": 16,
+    "inserter enable:nutrients=N": 10,
+    "inserter set_filters": 9,
+    "logistic-container read_contents": 7,
+    "inserter enable:signal-check=N": 5,
+    "inserter wired": 4,
+    "container read_contents": 3,
+    "inserter enable:nutrients≤N": 2,
+    "decider-combinator decider:nutrients>N&nutrients<N->signal-check": 2,
+    "assembling-machine read_contents enable:signal-check=": 2,
+    "transport-belt enable:signal-deny<": 2
+   }
+  },
+  "yumako-processing": {
+   "blueprints": 13,
+   "examples": [
+    "草瓶14400",
+    "草星黑盒蓝图",
+    "V1"
+   ],
+   "patterns": {
+    "inserter enable:yumako-mash<N": 23,
+    "assembling-machine read_contents": 16,
+    "transport-belt read_belt:entire": 10,
+    "transport-belt wired": 7,
+    "inserter set_filters": 6,
+    "logistic-container read_contents": 6,
+    "transport-belt read_belt:hold": 5,
+    "transport-belt enable:spoilage>": 4,
+    "inserter enable:yumako-seed>N": 4,
+    "inserter enable:nutrients<N": 3,
+    "inserter enable:copper-ore=N": 2,
+    "assembling-machine enable:copper-bacteria=": 2,
+    "constant-combinator constant": 2,
+    "container read_contents": 2,
+    "inserter enable:signal-output>N": 2
+   }
+  },
+  "agricultural-science-pack": {
+   "blueprints": 6,
+   "examples": [
+    "草瓶14400",
+    "草星黑盒蓝图",
+    "Example"
+   ],
+   "patterns": {
+    "transport-belt read_belt:hold": 28,
+    "assembling-machine read_contents": 23,
+    "inserter enable:agricultural-science-pack<N": 16,
+    "splitter splitter:output_left_condition,output_right_condition,set_output_side": 12,
+    "inserter enable:signal-deny<N": 8,
+    "inserter set_filters read_hand": 8,
+    "constant-combinator constant": 6,
+    "inserter enable:pentapod-egg>N": 4,
+    "inserter enable:bioflux≥N": 4,
+    "container read_contents": 3,
+    "logistic-container read_contents": 2,
+    "reactor reactor:read_burner_fuel,temperature_signal": 2,
+    "transport-belt enable:pentapod-egg>": 2,
+    "inserter enable:pentapod-egg<N": 2,
+    "inserter set_filters": 1
+   }
+  },
+  "pentapod-egg": {
+   "blueprints": 5,
+   "examples": [
+    "草瓶14400",
+    "草星黑盒蓝图",
+    "Example"
+   ],
+   "patterns": {
+    "assembling-machine read_contents": 32,
+    "inserter enable:signal-skull=N": 24,
+    "container read_contents": 16,
+    "inserter enable:pentapod-egg<N": 12,
+    "inserter enable:pentapod-egg≠N": 12,
+    "transport-belt read_belt:entire": 6,
+    "inserter set_filters": 6,
+    "inserter enable:signal-deny=N": 6,
+    "assembling-machine read_contents enable:signal-deny=": 5,
+    "inserter enable:signal-check=N": 4,
+    "inserter enable:pentapod-egg>N": 4,
+    "transport-belt read_belt:hold": 4,
+    "transport-belt enable:pentapod-egg>": 3,
+    "programmable-speaker programmable-speaker:circuit_condition,circuit_parameters": 2,
+    "display-panel display-panel:parameters": 2
+   }
+  },
+  "bioflux": {
+   "blueprints": 10,
+   "examples": [
+    "草瓶14400",
+    "草星黑盒蓝图",
+    "Mid Game [item=spoilage,quality=legendary] - v2"
+   ],
+   "patterns": {
+    "inserter enable:bioflux<N": 13,
+    "assembling-machine read_contents": 9,
+    "transport-belt read_belt:entire": 9,
+    "inserter enable:nutrients>N": 8,
+    "inserter set_filters": 6,
+    "inserter enable:signal-deny<N": 6,
+    "inserter enable:nutrients<N": 5,
+    "transport-belt wired": 4,
+    "inserter enable:bioflux>N": 4,
+    "logistic-container read_contents": 3,
+    "inserter enable:signal-check=N": 2,
+    "inserter enable:bioflux=N": 2,
+    "inserter enable:pentapod-egg≠N": 2,
+    "inserter logistic_cond": 1,
+    "assembling-machine enable:bioflux<": 1
+   }
+  },
+  "jellynut-processing": {
+   "blueprints": 10,
+   "examples": [
+    "草瓶14400",
+    "草星黑盒蓝图",
+    "Launcher"
+   ],
+   "patterns": {
+    "inserter enable:jelly<N": 9,
+    "logistic-container read_contents": 9,
+    "inserter enable:nutrients<N": 8,
+    "assembling-machine read_contents": 7,
+    "transport-belt wired": 6,
+    "transport-belt read_belt:entire": 5,
+    "inserter set_filters": 3,
+    "inserter enable:iron-ore=N": 2,
+    "assembling-machine enable:iron-bacteria=": 2,
+    "transport-belt enable:jelly≥": 2,
+    "inserter enable:pentapod-egg≠N": 2,
+    "inserter enable:jellynut-seed>N": 2,
+    "logistic-container wired": 1,
+    "inserter logistic_cond": 1,
+    "reactor reactor:read_temperature,temperature_signal": 1
+   }
+  },
+  "solid-fuel-from-ammonia": {
+   "blueprints": 2,
+   "examples": [
+    "靛瓶14400",
+    "14.4k/m"
+   ],
+   "patterns": {
+    "assembling-machine wired": 2,
+    "inserter enable:signal-T<N": 2,
+    "reactor reactor:read_temperature,temperature_signal": 1
+   }
+  },
+  "fluoroketone": {
+   "blueprints": 1,
+   "examples": [
+    "靛瓶14400"
+   ],
+   "patterns": {
+    "assembling-machine enable:fluoroketone-hot<": 1,
+    "storage-tank read_contents": 1
+   }
+  },
+  "holmium-plate": {
+   "blueprints": 2,
+   "examples": [
+    "雷瓶14400",
+    "雷神回收蓝图"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 7,
+    "decider-combinator decider:signal-each≥N->signal-each": 5,
+    "container read_contents": 4,
+    "inserter set_filters": 4
+   }
+  },
+  "advanced-metallic-asteroid-crushing": {
+   "blueprints": 7,
+   "examples": [
+    "[item=promethium-science-pack]黑瓶船-一阶",
+    "[item=promethium-science-pack]黑瓶船-完全体",
+    "黑屏飞船"
+   ],
+   "patterns": {
+    "inserter enable:iron-ore<N": 10,
+    "inserter enable:copper-ore<N": 6,
+    "decider-combinator decider:metallic-asteroid-chunk<N->metallic-asteroid-chunk": 4,
+    "transport-belt read_belt:entire": 4,
+    "inserter read_hand": 3,
+    "decider-combinator decider:carbonic-asteroid-chunk<N->carbonic-asteroid-chunk": 2,
+    "inserter enable:metallic-asteroid-chunk=N": 2,
+    "assembling-machine enable:iron-ore<": 2,
+    "assembling-machine wired": 2,
+    "inserter enable:iron-ore≥N": 1,
+    "inserter enable:copper-ore≥N": 1,
+    "inserter set_filters": 1,
+    "assembling-machine enable:signal-green=": 1,
+    "constant-combinator constant": 1,
+    "decider-combinator decider:signal-each>signal-each->signal-each": 1
+   }
+  },
+  "advanced-carbonic-asteroid-crushing": {
+   "blueprints": 15,
+   "examples": [
+    "[item=promethium-science-pack]黑瓶船-一阶",
+    "[item=promethium-science-pack]黑瓶船-完全体",
+    "黑屏飞船"
+   ],
+   "patterns": {
+    "transport-belt read_belt:entire": 28,
+    "inserter enable:advanced-carbonic-asteroid-crushing>N": 27,
+    "inserter enable:carbon<N": 15,
+    "inserter enable:sulfur<N": 14,
+    "assembling-machine enable:sulfur<": 8,
+    "inserter enable:carbonic-asteroid-chunk=N": 8,
+    "assembling-machine set_recipe": 6,
+    "transport-belt wired": 6,
+    "inserter enable:metallic-asteroid-chunk<N": 5,
+    "transport-belt read_belt:hold": 3,
+    "inserter enable:sulfur≥N": 3,
+    "assembling-machine wired": 3,
+    "constant-combinator constant": 2,
+    "accumulator accumulator:output_signal": 2,
+    "decider-combinator decider:carbon<N&sulfur<N->advanced-carbonic-asteroid-crushing": 2
+   }
+  },
+  "advanced-oxide-asteroid-crushing": {
+   "blueprints": 19,
+   "examples": [
+    "[item=promethium-science-pack]黑瓶船-一阶",
+    "[item=promethium-science-pack]黑瓶船-完全体",
+    "黑屏飞船"
+   ],
+   "patterns": {
+    "transport-belt read_belt:entire": 39,
+    "inserter set_filters": 24,
+    "inserter enable:calcite<N": 18,
+    "inserter wired": 16,
+    "inserter set_filters read_hand": 16,
+    "transport-belt wired": 12,
+    "inserter enable:ice<N": 11,
+    "constant-combinator constant": 7,
+    "assembling-machine enable:ice<": 4,
+    "inserter enable:oxide-asteroid-chunk=N": 4,
+    "inserter enable:ice>N": 4,
+    "inserter set_filters enable:?>N": 3,
+    "assembling-machine read_contents": 3,
+    "inserter enable:advanced-oxide-asteroid-crushing>N": 2,
+    "asteroid-collector set_filters": 2
+   }
+  },
+  "ice-melting": {
+   "blueprints": 13,
+   "examples": [
+    "[item=promethium-science-pack]黑瓶船-一阶",
+    "[item=promethium-science-pack]黑瓶船-完全体",
+    "传奇铁，铜，煤，塑料等飞船"
+   ],
+   "patterns": {
+    "assembling-machine read_contents": 20,
+    "inserter enable:ice>N": 20,
+    "transport-belt read_belt:entire": 11,
+    "pump enable:signal-green>": 5,
+    "constant-combinator constant": 4,
+    "electric-turret electric-turret:": 3,
+    "inserter enable:metallic-asteroid-chunk<N": 3,
+    "inserter enable:oxide-asteroid-chunk<N": 3,
+    "inserter enable:ice=N": 3,
+    "storage-tank read_contents": 2,
+    "ammo-turret ammo-turret:": 2,
+    "pump enable:signal-T≤": 2,
+    "inserter set_filters": 2,
+    "inserter enable:ice<N": 2,
+    "electric-turret electric-turret:circuit_condition,circuit_enabled": 1
+   }
+  },
+  "coal-synthesis": {
+   "blueprints": 7,
+   "examples": [
+    "[item=promethium-science-pack]黑瓶船-一阶",
+    "[item=promethium-science-pack]黑瓶船-完全体",
+    "草星黑盒蓝图"
+   ],
+   "patterns": {
+    "transport-belt read_belt:entire": 10,
+    "inserter set_filters": 4,
+    "constant-combinator constant": 2,
+    "transport-belt enable:signal-green>": 2,
+    "assembling-machine read_contents": 2,
+    "inserter enable:coal<N": 2,
+    "inserter enable:coal≤N": 1,
+    "transport-belt wired": 1,
+    "decider-combinator decider:carbon>N->carbon": 1,
+    "transport-belt enable:sulfur>": 1,
+    "decider-combinator decider:sulfur>N&carbon<N->carbonic-asteroid-crushing": 1
+   }
+  },
+  "empty-fluoroketone-cold-barrel": {
+   "blueprints": 4,
+   "examples": [
+    "[item=promethium-science-pack]黑瓶船-一阶",
+    "[item=promethium-science-pack]黑瓶船-完全体",
+    "Late Game (Layer 7)"
+   ],
+   "patterns": {
+    "storage-tank read_contents": 3,
+    "assembling-machine wired": 2,
+    "logistic-container read_contents": 2,
+    "decider-combinator decider:captive-biter-spawner<N&fluoroketone-cold≥N&signal-snowflake=N->signal-check": 1,
+    "constant-combinator constant": 1,
+    "assembling-machine enable:fluoroketone-cold<": 1
+   }
+  },
+  "advanced-thruster-fuel": {
+   "blueprints": 14,
+   "examples": [
+    "[item=promethium-science-pack]黑瓶船-一阶",
+    "[item=promethium-science-pack]黑瓶船-完全体",
+    "黑屏飞船"
+   ],
+   "patterns": {
+    "transport-belt read_belt:entire": 10,
+    "assembling-machine enable:signal-check>": 4,
+    "decider-combinator decider:signal-T<N->signal-T": 3,
+    "storage-tank read_contents": 2,
+    "reactor reactor:read_burner_fuel,read_temperature,temperature_signal": 2,
+    "inserter enable:uranium-fuel-cell>N": 2,
+    "asteroid-collector set_filters": 2,
+    "constant-combinator constant": 2,
+    "inserter set_filters": 2,
+    "arithmetic-combinator arith:signal-each*N->signal-each": 2,
+    "inserter read_hand": 2,
+    "decider-combinator decider:solar-system-edge=N&shattered-planet=N&signal-V>N&shattered-planet=N&solar-system-edge=N&signal-V>N&piercing-rounds-magazine<N&railgun-ammo<N&explosive-rocket<N->signal-check": 1,
+    "transport-belt wired": 1,
+    "pump enable:signal-skull<": 1,
+    "decider-combinator decider:signal-V>N&signal-D>N&signal-V>N&shattered-planet>N&signal-V>N&solar-system-edge>N->signal-skull": 1
+   }
+  },
+  "lab": {
+   "blueprints": 13,
+   "examples": [
+    "Early Game (Layer 1)",
+    "Layer 2",
+    "Layer 3"
+   ],
+   "patterns": {
+    "transport-belt read_belt:hold": 12,
+    "inserter enable:lab<N": 2,
+    "assembling-machine enable:lab≠": 1
+   }
+  },
+  "battery-equipment": {
+   "blueprints": 12,
+   "examples": [
+    "Layer 2",
+    "Layer 3",
+    "Layer 4"
+   ],
+   "patterns": {
+    "inserter enable:battery-equipment<N": 15,
+    "logistic-container read_contents": 15,
+    "inserter enable:signal-everything<N": 2,
+    "transport-belt read_belt:hold": 1,
+    "container read_contents": 1,
+    "assembling-machine read_ingredients": 1
+   }
+  },
+  "solar-panel-equipment": {
+   "blueprints": 9,
+   "examples": [
+    "Layer 2",
+    "Layer 3",
+    "Layer 4"
+   ],
+   "patterns": {
+    "inserter enable:solar-panel-equipment<N": 22,
+    "assembling-machine enable:solar-panel-equipment<": 6,
+    "logistic-container read_contents": 5,
+    "container read_contents": 1,
+    "inserter enable:copper-cable<N": 1
+   }
+  },
+  "refined-concrete": {
+   "blueprints": 12,
+   "examples": [
+    "Layer 2",
+    "Layer 3",
+    "Layer 4"
+   ],
+   "patterns": {
+    "inserter enable:refined-concrete<N": 33,
+    "assembling-machine wired": 4,
+    "constant-combinator constant": 3,
+    "inserter set_filters": 2,
+    "container read_contents": 2,
+    "logistic-container read_contents": 2,
+    "inserter enable:refined-concrete≠N": 1,
+    "decider-combinator decider:signal-each=steel-plate&steel-plate<N&signal-each=steel-plate&steel-plate<N&steel-plate>N&signal-each=iron-stick&iron-stick<N&signal-each=iron-stick&iron-stick>N&iron-stick<N->signal-each": 1,
+    "inserter enable:concrete<N": 1
+   }
+  },
+  "refined-hazard-concrete": {
+   "blueprints": 7,
+   "examples": [
+    "Layer 2",
+    "Layer 3",
+    "Layer 4"
+   ],
+   "patterns": {
+    "inserter enable:refined-concrete=N": 6,
+    "logistic-container read_contents": 1,
+    "inserter enable:refined-hazard-concrete<N": 1,
+    "inserter enable:refined-concrete>N": 1
+   }
+  },
+  "concrete": {
+   "blueprints": 9,
+   "examples": [
+    "Layer 2",
+    "Layer 3",
+    "Layer 4"
+   ],
+   "patterns": {
+    "transport-belt read_belt:hold": 7,
+    "inserter enable:stone-brick=N": 7,
+    "logistic-container read_contents": 4,
+    "inserter enable:concrete<N": 4,
+    "inserter enable:hazard-concrete<N": 1
+   }
+  },
+  "landfill": {
+   "blueprints": 14,
+   "examples": [
+    "Layer 2",
+    "Layer 3",
+    "Layer 4"
+   ],
+   "patterns": {
+    "inserter enable:stone=N": 12,
+    "inserter enable:stone-brick=N": 9,
+    "inserter enable:stone>N": 7,
+    "logistic-container read_contents": 6,
+    "inserter enable:stone-brick<N": 4,
+    "transport-belt read_belt:entire": 2,
+    "arithmetic-combinator arith:signal-T*signal-V->signal-C": 1,
+    "programmable-speaker programmable-speaker:circuit_condition,circuit_parameters": 1,
+    "decider-combinator decider:jellynut=N->signal-V": 1,
+    "assembling-machine enable:landfill≠": 1,
+    "inserter enable:landfill<N": 1
+   }
+  },
+  "cannon-shell": {
+   "blueprints": 7,
+   "examples": [
+    "Layer 3",
+    "Layer 4",
+    "Layer 5"
+   ],
+   "patterns": {
+    "inserter enable:steel-chest<N": 6,
+    "inserter enable:cannon-shell<N": 1
+   }
+  },
+  "slowdown-capsule": {
+   "blueprints": 11,
+   "examples": [
+    "Layer 3",
+    "Layer 4",
+    "Layer 5"
+   ],
+   "patterns": {
+    "inserter enable:steel-chest<N": 6,
+    "inserter enable:slowdown-capsule<N": 3,
+    "inserter enable:signal-everything<N": 2,
+    "logistic-container read_contents": 2
+   }
+  },
+  "barrel": {
+   "blueprints": 6,
+   "examples": [
+    "Layer 3",
+    "Layer 4",
+    "Layer 5"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 13,
+    "inserter enable:low-density-structure<N": 4,
+    "inserter enable:processing-unit<N": 4,
+    "assembling-machine wired": 1
+   }
+  },
+  "cargo-landing-pad": {
+   "blueprints": 9,
+   "examples": [
+    "Layer 3",
+    "Layer 4",
+    "Layer 5"
+   ],
+   "patterns": {
+    "inserter enable:cargo-landing-pad<N": 18,
+    "inserter enable:cargo-landing-pad=N": 8,
+    "assembling-machine read_contents": 6,
+    "logistic-container read_contents": 2,
+    "inserter enable:?<N logistic_cond": 1
+   }
+  },
+  "poison-capsule": {
+   "blueprints": 12,
+   "examples": [
+    "Layer 3",
+    "Layer 4",
+    "Layer 5"
+   ],
+   "patterns": {
+    "inserter enable:passive-provider-chest<N": 6,
+    "logistic-container read_contents": 5,
+    "inserter enable:poison-capsule<N": 3,
+    "inserter enable:signal-everything<N": 2,
+    "inserter wired": 1
+   }
+  },
+  "hazard-concrete": {
+   "blueprints": 8,
+   "examples": [
+    "Layer 3",
+    "Layer 4",
+    "Layer 5"
+   ],
+   "patterns": {
+    "inserter enable:concrete=N": 15,
+    "furnace read_contents": 5,
+    "inserter enable:cargo-landing-pad<N": 4,
+    "decider-combinator decider:signal-each>N&signal-each>N->signal-each": 4,
+    "inserter wired": 3,
+    "constant-combinator constant": 3,
+    "logistic-container read_contents": 3,
+    "inserter set_filters": 2,
+    "container read_contents": 2,
+    "inserter enable:holmium-ore>N": 2,
+    "inserter enable:hazard-concrete<N": 2
+   }
+  },
+  "cargo-bay": {
+   "blueprints": 9,
+   "examples": [
+    "Layer 3",
+    "Layer 4",
+    "Layer 5"
+   ],
+   "patterns": {
+    "inserter enable:cargo-bay<N": 17,
+    "logistic-container read_contents": 8,
+    "inserter wired": 6,
+    "assembling-machine read_ingredients": 1
+   }
+  },
+  "rocket-silo": {
+   "blueprints": 9,
+   "examples": [
+    "Layer 3",
+    "Layer 4",
+    "Layer 5"
+   ],
+   "patterns": {
+    "inserter enable:rocket-silo<N": 42,
+    "logistic-container read_contents": 13,
+    "assembling-machine read_contents": 6,
+    "inserter set_filters": 3,
+    "decider-combinator decider:signal-each≥N->signal-each": 2
+   }
+  },
+  "personal-laser-defense-equipment": {
+   "blueprints": 13,
+   "examples": [
+    "Layer 3",
+    "Layer 4",
+    "Layer 5"
+   ],
+   "patterns": {
+    "inserter enable:personal-laser-defense-equipment<N": 21,
+    "logistic-container read_contents": 16,
+    "assembling-machine enable:personal-laser-defense-equipment<": 5,
+    "transport-belt read_belt:hold": 5,
+    "inserter enable:signal-everything<N": 4,
+    "assembling-machine read_ingredients": 1
+   }
+  },
+  "space-platform-starter-pack": {
+   "blueprints": 7,
+   "examples": [
+    "Layer 3",
+    "Layer 4",
+    "Layer 5"
+   ],
+   "patterns": {
+    "inserter enable:space-platform-starter-pack<N": 18,
+    "assembling-machine read_contents": 6,
+    "logistic-container read_contents": 5,
+    "inserter logistic_cond": 1
+   }
+  },
+  "asteroid-collector": {
+   "blueprints": 9,
+   "examples": [
+    "Layer 3",
+    "Layer 4",
+    "Layer 5"
+   ],
+   "patterns": {
+    "inserter enable:asteroid-collector<N": 11,
+    "logistic-container read_contents": 8,
+    "inserter wired": 4,
+    "assembling-machine wired": 2,
+    "inserter enable:rocket-silo<N": 2,
+    "inserter logistic_cond": 1
+   }
+  },
+  "storage-chest": {
+   "blueprints": 9,
+   "examples": [
+    "Layer 3",
+    "Layer 4",
+    "Layer 5"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 6,
+    "inserter enable:passive-provider-chest<N": 5,
+    "inserter enable:storage-chest<N": 2,
+    "assembling-machine enable:storage-chest≠": 1,
+    "assembling-machine wired": 1
+   }
+  },
+  "passive-provider-chest": {
+   "blueprints": 9,
+   "examples": [
+    "Layer 3",
+    "Layer 4",
+    "Layer 5"
+   ],
+   "patterns": {
+    "inserter enable:storage-chest<N": 5,
+    "inserter enable:passive-provider-chest<N": 2,
+    "assembling-machine enable:passive-provider-chest≠": 1,
+    "logistic-container read_contents": 1,
+    "assembling-machine wired": 1
+   }
+  },
+  "construction-robot": {
+   "blueprints": 18,
+   "examples": [
+    "Layer 3",
+    "Layer 4",
+    "Layer 5"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 14,
+    "inserter enable:construction-robot<N": 8,
+    "inserter enable:signal-X<N": 6,
+    "inserter enable:signal-everything<N": 4,
+    "inserter enable:signal-Z=N": 2,
+    "roboport roboport:read_robot_stats": 1,
+    "assembling-machine enable:construction-robot≠": 1,
+    "assembling-machine read_ingredients": 1
+   }
+  },
+  "logistic-robot": {
+   "blueprints": 18,
+   "examples": [
+    "Layer 3",
+    "Layer 4",
+    "Layer 5"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 11,
+    "inserter enable:logistic-robot<N": 8,
+    "inserter enable:signal-X=N": 7,
+    "inserter enable:signal-Z<N": 6,
+    "inserter enable:signal-everything<N": 2,
+    "assembling-machine enable:logistic-robot≠": 1,
+    "assembling-machine read_ingredients": 1
+   }
+  },
+  "space-platform-foundation": {
+   "blueprints": 7,
+   "examples": [
+    "Layer 3",
+    "Layer 4",
+    "Layer 5"
+   ],
+   "patterns": {
+    "inserter enable:centrifuge<N": 6,
+    "inserter enable:space-platform-starter-pack<N": 5,
+    "assembling-machine enable:space-platform-foundation<": 1,
+    "transport-belt read_belt:entire": 1
+   }
+  },
+  "nuclear-reactor": {
+   "blueprints": 12,
+   "examples": [
+    "Layer 3",
+    "Layer 4",
+    "Layer 5"
+   ],
+   "patterns": {
+    "inserter enable:nuclear-reactor<N": 32,
+    "inserter enable:centrifuge<N": 6,
+    "assembling-machine read_contents": 6,
+    "logistic-container read_contents": 4,
+    "inserter enable:signal-everything<N": 2,
+    "assembling-machine enable:nuclear-reactor≠": 1,
+    "assembling-machine wired": 1
+   }
+  },
+  "centrifuge": {
+   "blueprints": 13,
+   "examples": [
+    "Layer 3",
+    "Layer 4",
+    "Layer 5"
+   ],
+   "patterns": {
+    "inserter enable:centrifuge<N": 12,
+    "assembling-machine read_contents": 6,
+    "logistic-container read_contents": 5,
+    "inserter enable:signal-everything<N": 2,
+    "assembling-machine enable:centrifuge≠": 1,
+    "assembling-machine read_ingredients": 1,
+    "assembling-machine wired": 1
+   }
+  },
+  "roboport": {
+   "blueprints": 14,
+   "examples": [
+    "Layer 3",
+    "Layer 4",
+    "Layer 5"
+   ],
+   "patterns": {
+    "inserter enable:iron-gear-wheel>N": 8,
+    "logistic-container read_contents": 7,
+    "inserter enable:centrifuge<N": 6,
+    "inserter set_filters": 6,
+    "inserter enable:roboport<N": 5,
+    "assembling-machine read_contents": 2,
+    "transport-belt read_belt:entire": 2,
+    "assembling-machine enable:roboport≠": 1,
+    "assembling-machine read_ingredients": 1,
+    "assembling-machine wired": 1,
+    "constant-combinator constant": 1
+   }
+  },
+  "uranium-processing": {
+   "blueprints": 6,
+   "examples": [
+    "Layer 3",
+    "Legendary Uranium-235",
+    "铀矿处理及铀增值以及需要235的产品"
+   ],
+   "patterns": {
+    "inserter enable:uranium-238<N": 26,
+    "assembling-machine wired": 24,
+    "decider-combinator decider:uranium-235>N->signal-B": 12,
+    "arithmetic-combinator arith:uranium-235+N->uranium-235": 11,
+    "constant-combinator constant": 5,
+    "transport-belt enable:uranium-235<": 4,
+    "transport-belt enable:uranium-238<": 2,
+    "logistic-container read_contents": 1
+   }
+  },
+  "land-mine": {
+   "blueprints": 6,
+   "examples": [
+    "Layer 4",
+    "Layer 5",
+    "Layer 6"
+   ],
+   "patterns": {
+    "inserter enable:plastic-bar<N": 4,
+    "logistic-container read_contents": 4,
+    "assembling-machine enable:land-mine<": 1,
+    "inserter enable:land-mine<N": 1
+   }
+  },
+  "explosive-rocket": {
+   "blueprints": 12,
+   "examples": [
+    "Layer 4",
+    "Layer 5",
+    "Layer 6"
+   ],
+   "patterns": {
+    "inserter enable:explosive-rocket<N": 6,
+    "logistic-container read_contents": 5,
+    "accumulator accumulator:output_signal": 5,
+    "inserter enable:rocket<N": 4,
+    "inserter enable:signal-everything<N": 2,
+    "transport-belt read_belt:entire": 1,
+    "transport-belt wired": 1
+   }
+  },
+  "kovarex-enrichment-process": {
+   "blueprints": 11,
+   "examples": [
+    "Layer 4",
+    "Layer 5",
+    "Layer 6"
+   ],
+   "patterns": {
+    "inserter enable:uranium-235<N": 263,
+    "assembling-machine read_contents": 173,
+    "inserter set_filters": 148,
+    "container read_contents": 32,
+    "inserter enable:uranium-235=N": 32,
+    "inserter enable:uranium-235>N": 31,
+    "logistic-container read_contents": 24,
+    "inserter enable:uranium-238=N": 19,
+    "inserter enable:signal-B≠N read_hand": 13,
+    "transport-belt enable:signal-B=": 12,
+    "transport-belt enable:uranium-238<": 10,
+    "decider-combinator decider:uranium-235>N&uranium-235<N->signal-check": 4,
+    "transport-belt read_belt:pulse": 2,
+    "constant-combinator constant": 2
+   }
+  },
+  "uranium-cannon-shell": {
+   "blueprints": 6,
+   "examples": [
+    "Layer 4",
+    "Layer 5",
+    "Layer 6"
+   ],
+   "patterns": {
+    "inserter enable:passive-provider-chest<N": 5,
+    "inserter enable:explosives<N": 4,
+    "logistic-container read_contents": 4,
+    "inserter enable:uranium-cannon-shell<N": 1
+   }
+  },
+  "explosive-uranium-cannon-shell": {
+   "blueprints": 8,
+   "examples": [
+    "Layer 4",
+    "Layer 5",
+    "Layer 6"
+   ],
+   "patterns": {
+    "inserter enable:passive-provider-chest<N": 5,
+    "logistic-container read_contents": 3,
+    "inserter enable:explosive-uranium-cannon-shell<N": 3
+   }
+  },
+  "atomic-bomb": {
+   "blueprints": 8,
+   "examples": [
+    "Layer 4",
+    "Layer 5",
+    "Layer 6"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 7,
+    "inserter enable:atomic-bomb<N": 4,
+    "transport-belt read_belt:entire": 3,
+    "transport-belt enable:uranium-235<": 2,
+    "inserter enable:signal-R=N": 2,
+    "roboport roboport:": 1,
+    "inserter enable:uranium-235>N": 1
+   }
+  },
+  "fission-reactor-equipment": {
+   "blueprints": 7,
+   "examples": [
+    "Layer 4",
+    "Layer 5",
+    "Layer 6"
+   ],
+   "patterns": {
+    "inserter enable:fission-reactor-equipment<N": 8,
+    "assembling-machine enable:fission-reactor-equipment<": 4,
+    "logistic-container read_contents": 3,
+    "inserter enable:signal-everything<N": 2,
+    "assembling-machine read_ingredients": 1
+   }
+  },
+  "buffer-chest": {
+   "blueprints": 8,
+   "examples": [
+    "Layer 4",
+    "Layer 5",
+    "Layer 6"
+   ],
+   "patterns": {
+    "inserter enable:active-provider-chest<N": 4,
+    "inserter enable:buffer-chest<N": 2,
+    "assembling-machine enable:buffer-chest≠": 1,
+    "logistic-container read_contents": 1,
+    "assembling-machine wired": 1
+   }
+  },
+  "requester-chest": {
+   "blueprints": 8,
+   "examples": [
+    "Layer 4",
+    "Layer 5",
+    "Layer 6"
+   ],
+   "patterns": {
+    "inserter enable:buffer-chest<N": 4,
+    "inserter enable:requester-chest<N": 2,
+    "assembling-machine enable:requester-chest≠": 1,
+    "logistic-container read_contents": 1,
+    "assembling-machine wired": 1
+   }
+  },
+  "battery-mk2-equipment": {
+   "blueprints": 12,
+   "examples": [
+    "Layer 4",
+    "Layer 5",
+    "Layer 6"
+   ],
+   "patterns": {
+    "inserter enable:battery-mk2-equipment<N": 18,
+    "logistic-container read_contents": 9,
+    "inserter enable:battery-equipment<N": 2,
+    "inserter enable:signal-everything<N": 2,
+    "assembling-machine read_ingredients": 1
+   }
+  },
+  "thruster": {
+   "blueprints": 7,
+   "examples": [
+    "Layer 4",
+    "Layer 5",
+    "Layer 6"
+   ],
+   "patterns": {
+    "inserter enable:thruster<N": 18,
+    "inserter wired": 6,
+    "assembling-machine wired": 2,
+    "logistic-container read_contents": 2,
+    "inserter logistic_cond": 1
+   }
+  },
+  "distractor-capsule": {
+   "blueprints": 10,
+   "examples": [
+    "Layer 4",
+    "Layer 5",
+    "Layer 6"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 11,
+    "inserter enable:distractor-capsule<N": 5,
+    "inserter enable:signal-everything<N": 2
+   }
+  },
+  "defender-capsule": {
+   "blueprints": 10,
+   "examples": [
+    "Layer 4",
+    "Layer 5",
+    "Layer 6"
+   ],
+   "patterns": {
+    "inserter enable:defender-capsule<N": 11,
+    "logistic-container read_contents": 6,
+    "inserter enable:piercing-rounds-magazine>N": 3,
+    "inserter enable:signal-everything<N": 2
+   }
+  },
+  "crusher": {
+   "blueprints": 6,
+   "examples": [
+    "Layer 4",
+    "Layer 5",
+    "Layer 6"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 4,
+    "inserter wired": 4,
+    "inserter enable:crusher<N": 2,
+    "assembling-machine wired": 2
+   }
+  },
+  "active-provider-chest": {
+   "blueprints": 9,
+   "examples": [
+    "Layer 4",
+    "Layer 5",
+    "Layer 6"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 6,
+    "inserter enable:requester-chest<N": 4,
+    "inserter enable:active-provider-chest<N": 2,
+    "inserter enable:small-lamp<N": 1,
+    "assembling-machine set_recipe read_ingredients": 1,
+    "decider-combinator decider:signal-each<N->signal-each": 1,
+    "arithmetic-combinator arith:signal-each*N->signal-each": 1,
+    "assembling-machine enable:active-provider-chest≠": 1,
+    "assembling-machine wired": 1
+   }
+  },
+  "beacon": {
+   "blueprints": 8,
+   "examples": [
+    "Layer 4",
+    "Layer 5",
+    "Layer 6"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 7,
+    "inserter enable:beacon<N": 2,
+    "assembling-machine enable:beacon≠": 1,
+    "assembling-machine read_ingredients": 1
+   }
+  },
+  "rail-support": {
+   "blueprints": 6,
+   "examples": [
+    "Layer 4",
+    "Layer 5",
+    "Layer 6"
+   ],
+   "patterns": {
+    "transport-belt read_belt:hold": 5,
+    "assembling-machine enable:rail-support≠": 1
+   }
+  },
+  "assembling-machine-3": {
+   "blueprints": 10,
+   "examples": [
+    "Layer 4",
+    "Layer 5",
+    "Layer 6"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 9,
+    "inserter enable:assembling-machine-3<N": 5,
+    "inserter enable:iron-stick<N": 4,
+    "inserter enable:beacon<N": 2,
+    "container read_contents": 2,
+    "assembling-machine enable:assembling-machine-3≠": 1,
+    "inserter enable:assembling-machine-2>N": 1,
+    "assembling-machine read_ingredients": 1
+   }
+  },
+  "speed-module": {
+   "blueprints": 14,
+   "examples": [
+    "Layer 4",
+    "Layer 5",
+    "Layer 6"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 14,
+    "inserter enable:speed-module<N": 9,
+    "inserter enable:copper-cable<N": 3,
+    "assembling-machine read_ingredients": 3,
+    "constant-combinator constant": 3,
+    "inserter enable:distractor-capsule<N": 2,
+    "inserter enable:speed-module>N": 2,
+    "inserter enable:speed-module≤N": 2,
+    "assembling-machine enable:speed-module≠": 1,
+    "inserter logistic_cond": 1
+   }
+  },
+  "express-underground-belt": {
+   "blueprints": 9,
+   "examples": [
+    "Layer 4",
+    "Layer 5",
+    "Layer 6"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 9,
+    "inserter enable:signal-green=N": 6,
+    "transport-belt read_belt:hold": 4,
+    "inserter enable:express-underground-belt<N": 4,
+    "inserter enable:iron-gear-wheel=N": 3,
+    "decider-combinator decider:express-underground-belt<N->signal-green": 2,
+    "decider-combinator decider:fast-underground-belt<N->signal-green": 2,
+    "inserter enable:iron-gear-wheel>N": 1,
+    "assembling-machine enable:express-underground-belt≠": 1,
+    "inserter enable:fast-underground-belt<N": 1
+   }
+  },
+  "express-transport-belt": {
+   "blueprints": 8,
+   "examples": [
+    "Layer 4",
+    "Layer 5",
+    "Layer 6"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 6,
+    "constant-combinator constant": 4,
+    "inserter enable:iron-gear-wheel=N": 3,
+    "inserter enable:express-transport-belt<N": 2,
+    "decider-combinator decider:fast-transport-belt<N->signal-green": 2,
+    "decider-combinator decider:express-transport-belt<N->signal-green": 2,
+    "inserter enable:signal-green=N": 2,
+    "inserter enable:iron-gear-wheel>N": 1,
+    "assembling-machine enable:express-transport-belt≠": 1
+   }
+  },
+  "efficiency-module-2": {
+   "blueprints": 7,
+   "examples": [
+    "Layer 4",
+    "Layer 5",
+    "Layer 6"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 6,
+    "inserter enable:efficiency-module-2<N": 3,
+    "assembling-machine read_ingredients": 2,
+    "inserter enable:steel-plate<N": 1,
+    "inserter logistic_cond": 1
+   }
+  },
+  "efficiency-module": {
+   "blueprints": 7,
+   "examples": [
+    "Layer 4",
+    "Layer 5",
+    "Layer 6"
+   ],
+   "patterns": {
+    "inserter enable:efficiency-module<N": 7,
+    "logistic-container read_contents": 2,
+    "assembling-machine read_ingredients": 2,
+    "inserter logistic_cond": 2,
+    "assembling-machine enable:efficiency-module≠": 1
+   }
+  },
+  "speed-module-2": {
+   "blueprints": 12,
+   "examples": [
+    "Layer 4",
+    "Layer 5",
+    "Layer 6"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 9,
+    "inserter enable:speed-module-2<N": 5,
+    "assembling-machine read_ingredients": 3,
+    "inserter enable:speed-module-2≤N": 2,
+    "inserter enable:speed-module-2>N": 2,
+    "inserter set_filters": 1
+   }
+  },
+  "productivity-module-2": {
+   "blueprints": 7,
+   "examples": [
+    "Layer 4",
+    "Layer 5",
+    "Layer 6"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 11,
+    "transport-belt read_belt:hold": 3,
+    "inserter enable:productivity-module-2<N": 3,
+    "assembling-machine read_ingredients": 2,
+    "inserter enable:productivity-module-2≤N": 1,
+    "inserter enable:productivity-module-2>N": 1
+   }
+  },
+  "nuclear-fuel": {
+   "blueprints": 8,
+   "examples": [
+    "Layer 4",
+    "Layer 5",
+    "Layer 6"
+   ],
+   "patterns": {
+    "inserter enable:uranium-235>N": 6,
+    "inserter enable:uranium-238<N": 5,
+    "transport-belt enable:uranium-238<": 5,
+    "logistic-container read_contents": 5,
+    "inserter enable:uranium-235<N": 4,
+    "decider-combinator decider:uranium-235>N&uranium-238>N->signal-check": 2,
+    "container read_contents": 1
+   }
+  },
+  "quality-module": {
+   "blueprints": 6,
+   "examples": [
+    "Layer 4",
+    "Layer 5",
+    "Layer 6"
+   ],
+   "patterns": {
+    "inserter enable:quality-module<N": 5,
+    "assembling-machine read_ingredients": 2,
+    "assembling-machine enable:quality-module≠": 1
+   }
+  },
+  "quality-module-2": {
+   "blueprints": 7,
+   "examples": [
+    "Layer 4",
+    "Layer 5",
+    "Layer 6"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 5,
+    "transport-belt read_belt:entire": 4,
+    "transport-belt enable:signal-check=": 4,
+    "decider-combinator decider:processing-unit>N&advanced-circuit>N->signal-check": 4,
+    "inserter enable:quality-module-2<N": 3,
+    "assembling-machine read_ingredients": 2
+   }
+  },
+  "biolab": {
+   "blueprints": 3,
+   "examples": [
+    "Layer 6",
+    "Late Game (Layer 7)",
+    "传说生物研究中心"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 7,
+    "transport-belt read_belt:entire": 6,
+    "arithmetic-combinator arith:signal-each*signal-each->signal-each": 5,
+    "inserter set_filters": 5,
+    "assembling-machine set_recipe read_ingredients": 5,
+    "selector-combinator selector:quality-transfer": 5,
+    "inserter enable:biolab<N": 4,
+    "logistic-container wired": 4,
+    "inserter enable:signal-everything<N": 4,
+    "assembling-machine enable:biolab<": 2,
+    "constant-combinator constant": 1,
+    "inserter enable:signal-A<N": 1,
+    "arithmetic-combinator arith:signal-each*N->signal-A": 1
+   }
+  },
+  "capture-robot-rocket": {
+   "blueprints": 4,
+   "examples": [
+    "Layer 6",
+    "Late Game (Layer 7)",
+    "草星黑盒蓝图"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 6,
+    "transport-belt read_belt:entire": 6,
+    "arithmetic-combinator arith:signal-each*signal-each->signal-each": 5,
+    "inserter enable:signal-everything<N": 5,
+    "inserter set_filters": 5,
+    "assembling-machine set_recipe read_ingredients": 5,
+    "selector-combinator selector:quality-transfer": 5,
+    "inserter enable:capture-robot-rocket<N": 4,
+    "assembling-machine enable:capture-robot-rocket<": 2,
+    "assembling-machine read_ingredients": 1,
+    "arithmetic-combinator arith:signal-each*N->signal-each": 1,
+    "logistic-container wired": 1,
+    "constant-combinator constant": 1,
+    "inserter enable:signal-A<N": 1,
+    "arithmetic-combinator arith:signal-each*N->signal-A": 1
+   }
+  },
+  "nutrients-from-spoilage": {
+   "blueprints": 15,
+   "examples": [
+    "Layer 6",
+    "Late Game (Layer 7)",
+    "草星黑盒蓝图"
+   ],
+   "patterns": {
+    "constant-combinator constant": 29,
+    "assembling-machine read_contents": 25,
+    "inserter enable:nutrients=N": 22,
+    "inserter enable:spoilage<N": 17,
+    "decider-combinator decider:spoilage=N&spoilage≥N&spoilage≠N->signal-dot": 9,
+    "inserter enable:nutrients<N": 8,
+    "assembling-machine enable:signal-check>": 8,
+    "assembling-machine enable:nutrients=": 7,
+    "transport-belt read_belt:entire": 6,
+    "logistic-container read_contents": 4,
+    "inserter enable:spoilage>N": 4,
+    "transport-belt read_belt:hold enable:signal-dot=": 3,
+    "decider-combinator decider:spoilage=N&spoilage≥N->signal-dot": 3,
+    "decider-combinator decider:spoilage<N&spoilage<N&spoilage<N&spoilage<N->signal-check": 3,
+    "transport-belt enable:signal-check=": 3
+   }
+  },
+  "artillery-turret": {
+   "blueprints": 7,
+   "examples": [
+    "Layer 6",
+    "Late Game (Layer 7)",
+    "01 - Normal (Starter)"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 9,
+    "inserter enable:artillery-turret<N": 6,
+    "inserter enable:signal-everything<N": 2,
+    "inserter logistic_cond": 1
+   }
+  },
+  "artillery-wagon": {
+   "blueprints": 5,
+   "examples": [
+    "Layer 6",
+    "Late Game (Layer 7)",
+    "(x2,y-1) HUB, Productivity-, Efficiency- & Speed Modules"
+   ],
+   "patterns": {
+    "inserter enable:artillery-wagon<N": 6,
+    "logistic-container read_contents": 3,
+    "inserter logistic_cond": 1
+   }
+  },
+  "cliff-explosives": {
+   "blueprints": 3,
+   "examples": [
+    "Layer 6",
+    "Late Game (Layer 7)",
+    "BobAAAces Mega Mall - Logistics Based Mall with Filtered Storage v2.1"
+   ],
+   "patterns": {
+    "inserter enable:cliff-explosives<N": 3,
+    "assembling-machine enable:fusion-reactor-equipment<": 2,
+    "logistic-container read_contents": 2
+   }
+  },
+  "battery-mk3-equipment": {
+   "blueprints": 5,
+   "examples": [
+    "Layer 6",
+    "Late Game (Layer 7)",
+    "01 - Normal (Starter)"
+   ],
+   "patterns": {
+    "inserter enable:battery-mk3-equipment<N": 4,
+    "logistic-container read_contents": 4,
+    "assembling-machine enable:battery-mk3-equipment<": 2,
+    "inserter enable:signal-everything<N": 2,
+    "inserter enable:battery-mk2-equipment<N": 2,
+    "assembling-machine read_ingredients": 1
+   }
+  },
+  "toolbelt-equipment": {
+   "blueprints": 5,
+   "examples": [
+    "Layer 6",
+    "Late Game (Layer 7)",
+    "01 - Normal (Starter)"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 24,
+    "inserter enable:signal-check=N": 7,
+    "decider-combinator decider:carbon-fiber=N&carbon-fiber≥N&carbon-fiber≠N->signal-dot": 5,
+    "inserter enable:toolbelt-equipment<N": 4,
+    "decider-combinator decider:carbon-fiber≤carbon-fiber->signal-check": 3,
+    "decider-combinator decider:advanced-circuit≤advanced-circuit->signal-check": 3,
+    "assembling-machine enable:toolbelt-equipment<": 2,
+    "logistic-container wired": 2,
+    "inserter enable:signal-everything<N": 2,
+    "arithmetic-combinator arith:advanced-circuit/N->advanced-circuit": 1,
+    "arithmetic-combinator arith:carbon-fiber/N->carbon-fiber": 1,
+    "decider-combinator decider:carbon-fiber=N&carbon-fiber>N->signal-dot": 1,
+    "inserter enable:carbon-fiber<N": 1,
+    "transport-belt read_belt:hold enable:signal-dot=": 1
+   }
+  },
+  "heating-tower": {
+   "blueprints": 5,
+   "examples": [
+    "Layer 6",
+    "Late Game (Layer 7)",
+    "01 - Normal (Starter)"
+   ],
+   "patterns": {
+    "inserter enable:heating-tower<N": 4,
+    "inserter enable:signal-everything<N": 2,
+    "logistic-container read_contents": 2,
+    "assembling-machine wired": 1
+   }
+  },
+  "captive-biter-spawner": {
+   "blueprints": 1,
+   "examples": [
+    "Late Game (Layer 7)"
+   ],
+   "patterns": {
+    "assembling-machine read_contents enable:signal-check=": 1,
+    "inserter enable:signal-check=N": 1,
+    "logistic-container read_contents": 1
+   }
+  },
+  "sulfuric-acid": {
+   "blueprints": 6,
+   "examples": [
+    "Late Game (Layer 7)",
+    "草星黑盒蓝图",
+    "[item=carbon-fiber,quality=legendary] from Fruits"
+   ],
+   "patterns": {
+    "transport-belt read_belt:entire": 5,
+    "inserter enable:spoilage<N": 4,
+    "constant-combinator constant": 3,
+    "inserter enable:spoilage>N": 2,
+    "inserter enable:nutrients<N": 2,
+    "logistic-container read_contents": 1
+   }
+  },
+  "nutrients-from-biter-egg": {
+   "blueprints": 1,
+   "examples": [
+    "Late Game (Layer 7)"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 3
+   }
+  },
+  "flamethrower-ammo": {
+   "blueprints": 4,
+   "examples": [
+    "Late Game (Layer 7)",
+    "Ammunition & Vehicle Mall - from Plates - BobAAAces",
+    "The War Room v2.0 - Input Plates - BobAAAces"
+   ],
+   "patterns": {
+    "constant-combinator constant": 9,
+    "inserter enable:flamethrower-ammo<N": 3,
+    "inserter enable:concrete=N": 1
+   }
+  },
+  "quality-module-3": {
+   "blueprints": 4,
+   "examples": [
+    "Late Game (Layer 7)",
+    "01 - Normal (Starter)",
+    "02 - Legendary Upgrade"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 7,
+    "inserter enable:quality-module-3<N": 5,
+    "decider-combinator decider:advanced-circuit>N&processing-unit>N&superconductor>N&quality-module-2>N&quality-module-3>N&advanced-circuit>N&processing-unit>N&superconductor>N&quality-module-2>N->quality-module-3,quality-module-3": 3,
+    "transport-belt read_belt:hold": 2,
+    "assembling-machine read_ingredients": 2,
+    "constant-combinator constant": 1,
+    "inserter enable:?<N": 1,
+    "inserter enable:signal-anything>N": 1,
+    "assembling-machine set_recipe": 1,
+    "decider-combinator decider:advanced-circuit>N&processing-unit>N&superconductor>N&quality-module-2>N&quality-module-3>N&advanced-circuit>N&processing-unit>N&superconductor>N&quality-module-2>N&quality-module-3>N->quality-module-3,quality-module-3": 1
+   }
+  },
+  "casting-pipe": {
+   "blueprints": 2,
+   "examples": [
+    "Late Game (Layer 7)",
+    "火星初期黑盒"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 2,
+    "inserter enable:pipe<N": 1
+   }
+  },
+  "casting-pipe-to-ground": {
+   "blueprints": 1,
+   "examples": [
+    "Late Game (Layer 7)"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 1
+   }
+  },
+  "casting-iron-gear-wheel": {
+   "blueprints": 3,
+   "examples": [
+    "Late Game (Layer 7)",
+    "传说铸造厂",
+    "传说铸造机、三级矿机蓝图"
+   ],
+   "patterns": {
+    "inserter enable:iron-gear-wheel<N": 2,
+    "assembling-machine set_recipe": 2,
+    "constant-combinator constant": 2,
+    "container read_contents": 2,
+    "inserter set_filters enable:signal-deny=N": 2,
+    "inserter set_filters": 1,
+    "decider-combinator decider:signal-each=iron-gear-wheel&iron-gear-wheel<N&signal-each=iron-gear-wheel&iron-gear-wheel<N&iron-gear-wheel>N&signal-each=iron-plate&iron-plate<N&signal-each=iron-plate&iron-plate>N&iron-plate<N->signal-each": 1,
+    "assembling-machine set_recipe read_contents read_working": 1
+   }
+  },
+  "fish-breeding": {
+   "blueprints": 1,
+   "examples": [
+    "Late Game (Layer 7)"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 1,
+    "assembling-machine read_contents": 1,
+    "inserter enable:signal-T<N": 1,
+    "decider-combinator decider:signal-T<N->signal-T,signal-T": 1
+   }
+  },
+  "agricultural-tower": {
+   "blueprints": 1,
+   "examples": [
+    "草星黑盒蓝图"
+   ],
+   "patterns": {
+    "decider-combinator decider:yumako=N->signal-V": 1,
+    "assembling-machine read_ingredients": 1,
+    "arithmetic-combinator arith:signal-each*N->signal-each": 1,
+    "logistic-container read_contents": 1,
+    "logistic-container wired": 1
+   }
+  },
+  "burnt-spoilage": {
+   "blueprints": 3,
+   "examples": [
+    "草星黑盒蓝图",
+    "Spoilage to carbon energy upward",
+    "[item=carbon-fiber,quality=legendary] from Fruits"
+   ],
+   "patterns": {
+    "transport-belt read_belt:entire": 10,
+    "inserter enable:carbon<N": 9,
+    "transport-belt read_belt:hold enable:signal-dot=": 5,
+    "assembling-machine read_contents": 4,
+    "inserter enable:spoilage<N": 4,
+    "inserter enable:nutrients=N": 4,
+    "transport-belt wired": 2,
+    "inserter enable:spoilage≥N": 2,
+    "inserter enable:carbon-fiber<N": 2,
+    "inserter enable:nutrients≤N": 1,
+    "splitter splitter:set_filter": 1,
+    "decider-combinator decider:spoilage<N->spoilage": 1,
+    "decider-combinator decider:spoilage>N&spoilage>N&nutrients=N->signal-check": 1,
+    "transport-belt enable:nutrients<": 1
+   }
+  },
+  "biosulfur": {
+   "blueprints": 2,
+   "examples": [
+    "草星黑盒蓝图",
+    "[item=carbon-fiber,quality=legendary] from Fruits"
+   ],
+   "patterns": {
+    "inserter enable:bioflux=N": 3,
+    "assembling-machine read_contents": 2,
+    "transport-belt wired": 1,
+    "inserter enable:sulfur<N": 1
+   }
+  },
+  "artificial-yumako-soil": {
+   "blueprints": 2,
+   "examples": [
+    "草星黑盒蓝图",
+    "Fruit Processor"
+   ],
+   "patterns": {
+    "logistic-container wired": 2,
+    "transport-belt read_belt:pulse": 2,
+    "inserter logistic_cond": 1,
+    "transport-belt read_belt:entire": 1,
+    "inserter enable:landfill≥N": 1,
+    "assembling-machine read_contents": 1,
+    "transport-belt enable:signal-T≥": 1,
+    "logistic-container read_contents": 1
+   }
+  },
+  "artificial-jellynut-soil": {
+   "blueprints": 2,
+   "examples": [
+    "草星黑盒蓝图",
+    "Fruit Processor"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 2,
+    "inserter logistic_cond": 1,
+    "assembling-machine read_contents": 1,
+    "inserter enable:landfill≥N": 1
+   }
+  },
+  "rocket-launcher": {
+   "blueprints": 4,
+   "examples": [
+    "草星黑盒蓝图",
+    "01 - Normal (Starter)",
+    "02 - Legendary Upgrade"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 3,
+    "inserter enable:signal-everything<N": 2,
+    "assembling-machine read_ingredients enable:rocket-launcher<": 1,
+    "arithmetic-combinator arith:signal-each*N->signal-each": 1,
+    "logistic-container wired": 1,
+    "inserter enable:rocket-launcher<N": 1
+   }
+  },
+  "overgrowth-yumako-soil": {
+   "blueprints": 1,
+   "examples": [
+    "草星黑盒蓝图"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 1,
+    "roboport roboport:": 1,
+    "assembling-machine wired": 1
+   }
+  },
+  "overgrowth-jellynut-soil": {
+   "blueprints": 2,
+   "examples": [
+    "草星黑盒蓝图",
+    "人造土与沃土制造"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 14,
+    "assembling-machine set_recipe": 5,
+    "constant-combinator constant": 2,
+    "arithmetic-combinator arith:signal-each-signal-each->signal-each": 2,
+    "assembling-machine wired": 1,
+    "decider-combinator decider:jellynut-seed>yumako-seed&yumako-seed>N&overgrowth-jellynut-soil>N&overgrowth-yumako-soil>N->signal-N": 1,
+    "selector-combinator selector:select": 1,
+    "selector-combinator selector:random": 1,
+    "decider-combinator decider:artificial-yumako-soil>N&yumako-seed>N->artificial-yumako-soil": 1,
+    "inserter wired": 1,
+    "decider-combinator decider:artificial-jellynut-soil>N&jellynut-seed>N->artificial-jellynut-soil": 1,
+    "decider-combinator decider:overgrowth-yumako-soil>N&overgrowth-jellynut-soil>N->biter-egg": 1,
+    "decider-combinator decider:artificial-jellynut-soil>N&jellynut-seed>N&biter-egg>N&spoilage>N&overgrowth-jellynut-soil>N->overgrowth-jellynut-soil": 1,
+    "decider-combinator decider:artificial-yumako-soil>N&yumako-seed>N&biter-egg>N&spoilage>N&overgrowth-yumako-soil>N->overgrowth-yumako-soil": 1
+   }
+  },
+  "rocket-turret": {
+   "blueprints": 3,
+   "examples": [
+    "草星黑盒蓝图",
+    "01 - Normal (Starter)",
+    "02 - Legendary Upgrade"
+   ],
+   "patterns": {
+    "inserter enable:signal-everything<N": 2,
+    "assembling-machine read_ingredients": 1,
+    "arithmetic-combinator arith:signal-each*N->signal-each": 1,
+    "logistic-container read_contents": 1,
+    "logistic-container wired": 1
+   }
+  },
+  "biochamber": {
+   "blueprints": 1,
+   "examples": [
+    "草星黑盒蓝图"
+   ],
+   "patterns": {
+    "inserter enable:agricultural-science-pack<N": 2,
+    "assembling-machine wired": 1,
+    "roboport roboport:": 1,
+    "logistic-container wired": 1,
+    "transport-belt read_belt:entire": 1,
+    "transport-belt read_belt:entire enable:spoilage>": 1,
+    "inserter enable:spoilage>N": 1
+   }
+  },
+  "rocket-fuel-from-jelly": {
+   "blueprints": 3,
+   "examples": [
+    "草星黑盒蓝图",
+    "[item=carbon-fiber,quality=legendary] from Fruits",
+    "BioForge"
+   ],
+   "patterns": {
+    "inserter enable:rocket-fuel<N": 5,
+    "assembling-machine enable:rocket-fuel<": 3,
+    "inserter enable:plastic-bar<N": 2,
+    "inserter wired": 1,
+    "transport-belt read_belt:entire": 1,
+    "inserter enable:bioflux<N": 1,
+    "display-panel display-panel:parameters": 1,
+    "assembling-machine read_contents": 1
+   }
+  },
+  "bioplastic": {
+   "blueprints": 2,
+   "examples": [
+    "草星黑盒蓝图",
+    "[item=carbon-fiber,quality=legendary] from Fruits"
+   ],
+   "patterns": {
+    "inserter enable:bioflux>N": 3,
+    "transport-belt read_belt:entire": 3,
+    "inserter enable:plastic-bar<N": 2,
+    "inserter enable:bioflux<N": 1
+   }
+  },
+  "stack-inserter": {
+   "blueprints": 2,
+   "examples": [
+    "草星黑盒蓝图",
+    "BobAAAces Mega Mall - Logistics Based Mall with Filtered Storage v2.1"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 3,
+    "assembling-machine read_ingredients": 1,
+    "arithmetic-combinator arith:signal-each*N->signal-each": 1,
+    "logistic-container wired": 1,
+    "decider-combinator decider:processing-unit>N&carbon-fiber>N->signal-E": 1,
+    "inserter enable:stack-inserter<N": 1
+   }
+  },
+  "artillery-shell": {
+   "blueprints": 2,
+   "examples": [
+    "草星黑盒蓝图",
+    "BobAAAces Mega Mall - Logistics Based Mall with Filtered Storage v2.1"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 2,
+    "assembling-machine read_ingredients": 1,
+    "arithmetic-combinator arith:signal-each*N->signal-each": 1,
+    "logistic-container wired": 1
+   }
+  },
+  "copper-bacteria-cultivation": {
+   "blueprints": 5,
+   "examples": [
+    "草星黑盒蓝图",
+    "Launcher",
+    "Example"
+   ],
+   "patterns": {
+    "inserter enable:copper-bacteria>N": 8,
+    "inserter enable:signal-check=N": 7,
+    "transport-belt read_belt:entire": 7,
+    "assembling-machine read_contents": 3,
+    "transport-belt enable:signal-check=": 2,
+    "decider-combinator decider:nutrients>N&nutrients<N->signal-check": 1,
+    "transport-belt enable:bioflux<": 1,
+    "arithmetic-combinator arith:copper-ore+copper-bacteria->copper-ore": 1,
+    "decider-combinator decider:copper-ore<N->signal-check": 1,
+    "inserter enable:copper-ore>N": 1
+   }
+  },
+  "copper-ore-melting": {
+   "blueprints": 1,
+   "examples": [
+    "草星黑盒蓝图"
+   ],
+   "patterns": {
+    "inserter enable:copper-ore=N": 1,
+    "logistic-container read_contents": 1
+   }
+  },
+  "copper-bacteria": {
+   "blueprints": 5,
+   "examples": [
+    "草星黑盒蓝图",
+    "Launcher",
+    "Example"
+   ],
+   "patterns": {
+    "transport-belt read_belt:entire": 3,
+    "assembling-machine enable:copper-bacteria=": 3,
+    "assembling-machine enable:copper-bacteria<": 2,
+    "inserter enable:nutrients>N": 2,
+    "inserter enable:copper-bacteria>N": 1
+   }
+  },
+  "carbon-fiber": {
+   "blueprints": 2,
+   "examples": [
+    "草星黑盒蓝图",
+    "[item=carbon-fiber,quality=legendary] from Fruits"
+   ],
+   "patterns": {
+    "transport-belt read_belt:entire": 11,
+    "inserter enable:yumako-mash<N": 8,
+    "inserter enable:carbon<N": 6,
+    "assembling-machine read_working": 3,
+    "decider-combinator decider:nutrients<N&nutrients>N->signal-check": 1
+   }
+  },
+  "iron-bacteria-cultivation": {
+   "blueprints": 5,
+   "examples": [
+    "草星黑盒蓝图",
+    "Launcher",
+    "Example"
+   ],
+   "patterns": {
+    "inserter enable:iron-bacteria>N": 8,
+    "inserter enable:signal-check=N": 7,
+    "transport-belt read_belt:entire": 7,
+    "assembling-machine read_contents": 3,
+    "transport-belt enable:signal-check=": 2,
+    "decider-combinator decider:nutrients>N&nutrients<N->signal-check": 1,
+    "transport-belt enable:bioflux<": 1,
+    "arithmetic-combinator arith:iron-ore+iron-bacteria->iron-ore": 1,
+    "decider-combinator decider:iron-ore<N->signal-check": 1,
+    "inserter enable:iron-ore>N": 1
+   }
+  },
+  "iron-ore-melting": {
+   "blueprints": 1,
+   "examples": [
+    "草星黑盒蓝图"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 1,
+    "inserter enable:iron-ore=N": 1
+   }
+  },
+  "iron-bacteria": {
+   "blueprints": 5,
+   "examples": [
+    "草星黑盒蓝图",
+    "Launcher",
+    "Example"
+   ],
+   "patterns": {
+    "transport-belt read_belt:entire": 3,
+    "assembling-machine enable:iron-bacteria=": 3,
+    "assembling-machine enable:iron-bacteria<": 2,
+    "inserter enable:nutrients>N": 2,
+    "inserter enable:iron-bacteria>N": 1
+   }
+  },
+  "casting-copper": {
+   "blueprints": 2,
+   "examples": [
+    "黑屏飞船",
+    "祝融六色 10K V1.1"
+   ],
+   "patterns": {
+    "pump enable:signal-green>": 7,
+    "transport-belt read_belt:entire": 2,
+    "assembling-machine set_recipe": 2,
+    "inserter set_filters": 1,
+    "storage-tank read_contents": 1,
+    "decider-combinator decider:stone<N&molten-iron>N->signal-green": 1
+   }
+  },
+  "molten-copper": {
+   "blueprints": 2,
+   "examples": [
+    "黑屏飞船",
+    "传奇铁，铜，煤，塑料等飞船"
+   ],
+   "patterns": {
+    "transport-belt read_belt:entire": 2,
+    "constant-combinator constant": 1,
+    "arithmetic-combinator arith:signal-each*N->signal-each": 1,
+    "assembling-machine set_recipe": 1
+   }
+  },
+  "casting-copper-cable": {
+   "blueprints": 4,
+   "examples": [
+    "黑屏飞船",
+    "火星初期黑盒",
+    "传奇铁，铜，煤，塑料等飞船"
+   ],
+   "patterns": {
+    "transport-belt read_belt:entire": 2,
+    "constant-combinator constant": 2,
+    "inserter set_filters": 1,
+    "arithmetic-combinator arith:signal-each-N->signal-each": 1,
+    "logistic-container read_contents": 1,
+    "assembling-machine enable:copper-cable<": 1
+   }
+  },
+  "railgun-ammo": {
+   "blueprints": 5,
+   "examples": [
+    "黑屏飞船",
+    "传奇铁，铜，煤，塑料等飞船",
+    "01 - Normal (Starter)"
+   ],
+   "patterns": {
+    "constant-combinator constant": 6,
+    "arithmetic-combinator arith:signal-each*N->signal-each": 6,
+    "accumulator accumulator:output_signal": 3,
+    "logistic-container read_contents": 2,
+    "inserter enable:signal-everything<N": 2,
+    "decider-combinator decider:biter-egg≠N&quantum-processor≠N->signal-check": 1,
+    "inserter enable:oxide-asteroid-chunk<N": 1,
+    "inserter enable:carbonic-asteroid-chunk<N": 1,
+    "transport-belt wired": 1
+   }
+  },
+  "promethium-science-pack": {
+   "blueprints": 4,
+   "examples": [
+    "黑屏飞船",
+    "传奇铁，铜，煤，塑料等飞船",
+    "Bahamut Zero"
+   ],
+   "patterns": {
+    "assembling-machine read_contents": 6,
+    "inserter enable:promethium-asteroid-chunk=N": 6,
+    "transport-belt read_belt:entire": 4,
+    "decider-combinator decider:promethium-asteroid-chunk≥N&biter-egg≤N&quantum-processor≥N->signal-heart": 4,
+    "inserter enable:signal-heart>N": 4,
+    "inserter wired": 2,
+    "electric-turret electric-turret:circuit_condition,circuit_enabled": 2,
+    "inserter enable:promethium-asteroid-chunk>N": 2,
+    "inserter enable:signal-check=N": 1,
+    "inserter enable:nauvis≠N": 1,
+    "inserter enable:aquilo≠N": 1,
+    "decider-combinator decider:promethium-asteroid-chunk>N&promethium-science-pack≥N->signal-K": 1,
+    "transport-belt wired": 1,
+    "constant-combinator constant": 1,
+    "arithmetic-combinator arith:signal-T*N->signal-blue": 1
+   }
+  },
+  "oxide-asteroid-reprocessing": {
+   "blueprints": 13,
+   "examples": [
+    "传奇铁、铜矿飞船",
+    "传奇铁，铜，煤，塑料等飞船",
+    "[quality=legendary] The Klonk"
+   ],
+   "patterns": {
+    "decider-combinator decider:metallic-asteroid-chunk=N&metallic-asteroid-chunk=N&metallic-asteroid-chunk=N&metallic-asteroid-chunk=N&carbonic-asteroid-chunk=N&carbonic-asteroid-chunk=N&carbonic-asteroid-chunk=N&carbonic-asteroid-chunk=N&oxide-asteroid-chunk=N&oxide-asteroid-chunk=N&oxide-asteroid-chunk=N&oxide-asteroid-chunk=N->metallic-asteroid-reprocessing,metallic-asteroid-reprocessing,metallic-asteroid-reprocessing,metallic-asteroid-reprocessing,carbonic-asteroid-reprocessing,carbonic-asteroid-reprocessing,carbonic-asteroid-reprocessing,carbonic-asteroid-reprocessing,oxide-asteroid-reprocessing,oxide-asteroid-reprocessing,oxide-asteroid-reprocessing,oxide-asteroid-reprocessing": 182,
+    "decider-combinator decider:metallic-asteroid-chunk>N&metallic-asteroid-chunk>N&metallic-asteroid-chunk>N&metallic-asteroid-chunk>N&carbonic-asteroid-chunk>N&carbonic-asteroid-chunk>N&carbonic-asteroid-chunk>N&carbonic-asteroid-chunk>N&oxide-asteroid-chunk>N&oxide-asteroid-chunk>N&oxide-asteroid-chunk>N&oxide-asteroid-chunk>N->metallic-asteroid-reprocessing,metallic-asteroid-reprocessing,metallic-asteroid-reprocessing,metallic-asteroid-reprocessing,carbonic-asteroid-reprocessing,carbonic-asteroid-reprocessing,carbonic-asteroid-reprocessing,carbonic-asteroid-reprocessing,oxide-asteroid-reprocessing,oxide-asteroid-reprocessing,oxide-asteroid-reprocessing,oxide-asteroid-reprocessing": 171,
+    "inserter read_hand": 163,
+    "assembling-machine set_recipe read_contents": 162,
+    "assembling-machine read_working enable:signal-moon=": 40,
+    "assembling-machine read_working": 40,
+    "transport-belt read_belt:entire": 30,
+    "assembling-machine set_recipe": 29,
+    "selector-combinator selector:quality-transfer": 21,
+    "inserter enable:uncommon>N": 20,
+    "constant-combinator constant": 18,
+    "transport-belt wired": 18,
+    "inserter enable:rare>N": 12,
+    "decider-combinator decider:oxide-asteroid-chunk>N&oxide-asteroid-chunk>N&oxide-asteroid-chunk>N&oxide-asteroid-chunk>N&oxide-asteroid-chunk>N->oxide-asteroid-chunk,oxide-asteroid-chunk,oxide-asteroid-chunk,oxide-asteroid-chunk,oxide-asteroid-chunk": 10,
+    "decider-combinator decider:metallic-asteroid-chunk>N&metallic-asteroid-chunk>N&metallic-asteroid-chunk>N&metallic-asteroid-chunk>N&metallic-asteroid-chunk>N->metallic-asteroid-chunk,metallic-asteroid-chunk,metallic-asteroid-chunk,metallic-asteroid-chunk,metallic-asteroid-chunk": 10
+   }
+  },
+  "oxide-asteroid-crushing": {
+   "blueprints": 19,
+   "examples": [
+    "传奇铁、铜矿飞船",
+    "[quality=legendary] The Klonk",
+    "Alexander"
+   ],
+   "patterns": {
+    "transport-belt read_belt:entire": 95,
+    "inserter enable:ice<N": 70,
+    "inserter enable:oxide-asteroid-chunk<N": 36,
+    "inserter read_hand": 24,
+    "decider-combinator decider:signal-each<N->signal-each": 12,
+    "assembling-machine set_recipe read_contents": 12,
+    "decider-combinator decider:oxide-asteroid-chunk<N&metallic-asteroid-chunk>N->metallic-asteroid-reprocessing": 12,
+    "transport-belt read_belt:hold": 8,
+    "constant-combinator constant": 6,
+    "inserter set_filters": 5,
+    "assembling-machine set_recipe": 5,
+    "arithmetic-combinator arith:signal-each*N->signal-each": 4,
+    "ammo-turret ammo-turret:": 2,
+    "inserter enable:calcite<N": 2,
+    "decider-combinator decider:ice<N&calcite<N->advanced-oxide-asteroid-crushing": 1
+   }
+  },
+  "carbonic-asteroid-crushing": {
+   "blueprints": 16,
+   "examples": [
+    "传奇铁、铜矿飞船",
+    "[quality=legendary] The Klonk",
+    "Alexander"
+   ],
+   "patterns": {
+    "transport-belt read_belt:entire": 53,
+    "inserter enable:carbonic-asteroid-chunk<N": 35,
+    "inserter enable:carbon<N": 25,
+    "inserter set_filters": 4,
+    "ammo-turret ammo-turret:": 3,
+    "assembling-machine set_recipe": 2,
+    "accumulator accumulator:output_signal": 1,
+    "constant-combinator constant": 1,
+    "arithmetic-combinator arith:signal-each*N->signal-each": 1,
+    "decider-combinator decider:calcite<N&calcite<N&advanced-oxide-asteroid-crushing=N->oxide-asteroid-crushing,advanced-oxide-asteroid-crushing": 1,
+    "decider-combinator decider:sulfur<N&sulfur<N&advanced-carbonic-asteroid-crushing=N->carbonic-asteroid-crushing,advanced-carbonic-asteroid-crushing": 1,
+    "decider-combinator decider:ice<N&calcite<N->oxide-asteroid-chunk": 1,
+    "inserter enable:signal-check>N": 1
+   }
+  },
+  "metallic-asteroid-crushing": {
+   "blueprints": 17,
+   "examples": [
+    "传奇铁、铜矿飞船",
+    "[quality=legendary] The Klonk",
+    "Bahamut"
+   ],
+   "patterns": {
+    "inserter enable:metallic-asteroid-chunk<N": 34,
+    "transport-belt read_belt:entire": 20,
+    "constant-combinator constant": 19,
+    "inserter enable:iron-ore<N": 15,
+    "transport-belt wired": 13,
+    "ammo-turret ammo-turret:": 7,
+    "arithmetic-combinator arith:signal-each*N->signal-each": 4,
+    "transport-belt read_belt:pulse": 4,
+    "inserter enable:carbonic-asteroid-chunk>N": 3,
+    "inserter enable:oxide-asteroid-chunk>N": 3,
+    "inserter set_filters": 3,
+    "inserter enable:signal-check>N": 3,
+    "inserter enable:iron-plate>N": 2,
+    "inserter enable:metallic-asteroid-chunk>N": 2,
+    "assembling-machine enable:signal-0=": 2
+   }
+  },
+  "metallic-asteroid-reprocessing": {
+   "blueprints": 17,
+   "examples": [
+    "传奇铁、铜矿飞船",
+    "传奇铁，铜，煤，塑料等飞船",
+    "[quality=legendary] The Klonk"
+   ],
+   "patterns": {
+    "decider-combinator decider:metallic-asteroid-chunk>N&metallic-asteroid-chunk>N&metallic-asteroid-chunk>N&metallic-asteroid-chunk>N&carbonic-asteroid-chunk>N&carbonic-asteroid-chunk>N&carbonic-asteroid-chunk>N&carbonic-asteroid-chunk>N&oxide-asteroid-chunk>N&oxide-asteroid-chunk>N&oxide-asteroid-chunk>N&oxide-asteroid-chunk>N->metallic-asteroid-reprocessing,metallic-asteroid-reprocessing,metallic-asteroid-reprocessing,metallic-asteroid-reprocessing,carbonic-asteroid-reprocessing,carbonic-asteroid-reprocessing,carbonic-asteroid-reprocessing,carbonic-asteroid-reprocessing,oxide-asteroid-reprocessing,oxide-asteroid-reprocessing,oxide-asteroid-reprocessing,oxide-asteroid-reprocessing": 197,
+    "inserter read_hand": 196,
+    "assembling-machine set_recipe read_contents": 195,
+    "decider-combinator decider:metallic-asteroid-chunk=N&metallic-asteroid-chunk=N&metallic-asteroid-chunk=N&metallic-asteroid-chunk=N&carbonic-asteroid-chunk=N&carbonic-asteroid-chunk=N&carbonic-asteroid-chunk=N&carbonic-asteroid-chunk=N&oxide-asteroid-chunk=N&oxide-asteroid-chunk=N&oxide-asteroid-chunk=N&oxide-asteroid-chunk=N->metallic-asteroid-reprocessing,metallic-asteroid-reprocessing,metallic-asteroid-reprocessing,metallic-asteroid-reprocessing,carbonic-asteroid-reprocessing,carbonic-asteroid-reprocessing,carbonic-asteroid-reprocessing,carbonic-asteroid-reprocessing,oxide-asteroid-reprocessing,oxide-asteroid-reprocessing,oxide-asteroid-reprocessing,oxide-asteroid-reprocessing": 177,
+    "assembling-machine read_working enable:signal-moon=": 80,
+    "assembling-machine read_working": 76,
+    "assembling-machine set_recipe": 44,
+    "inserter enable:uncommon>N": 40,
+    "transport-belt read_belt:entire": 39,
+    "constant-combinator constant": 31,
+    "inserter enable:rare>N": 28,
+    "selector-combinator selector:quality-transfer": 17,
+    "transport-belt wired": 12,
+    "assembling-machine enable:signal-check>": 12,
+    "selector-combinator selector:select": 10
+   }
+  },
+  "carbonic-asteroid-reprocessing": {
+   "blueprints": 15,
+   "examples": [
+    "传奇铁、铜矿飞船",
+    "传奇铁，铜，煤，塑料等飞船",
+    "[quality=legendary] The Klonk"
+   ],
+   "patterns": {
+    "decider-combinator decider:metallic-asteroid-chunk>N&metallic-asteroid-chunk>N&metallic-asteroid-chunk>N&metallic-asteroid-chunk>N&carbonic-asteroid-chunk>N&carbonic-asteroid-chunk>N&carbonic-asteroid-chunk>N&carbonic-asteroid-chunk>N&oxide-asteroid-chunk>N&oxide-asteroid-chunk>N&oxide-asteroid-chunk>N&oxide-asteroid-chunk>N->metallic-asteroid-reprocessing,metallic-asteroid-reprocessing,metallic-asteroid-reprocessing,metallic-asteroid-reprocessing,carbonic-asteroid-reprocessing,carbonic-asteroid-reprocessing,carbonic-asteroid-reprocessing,carbonic-asteroid-reprocessing,oxide-asteroid-reprocessing,oxide-asteroid-reprocessing,oxide-asteroid-reprocessing,oxide-asteroid-reprocessing": 278,
+    "inserter read_hand": 252,
+    "assembling-machine set_recipe read_contents": 251,
+    "decider-combinator decider:metallic-asteroid-chunk=N&metallic-asteroid-chunk=N&metallic-asteroid-chunk=N&metallic-asteroid-chunk=N&carbonic-asteroid-chunk=N&carbonic-asteroid-chunk=N&carbonic-asteroid-chunk=N&carbonic-asteroid-chunk=N&oxide-asteroid-chunk=N&oxide-asteroid-chunk=N&oxide-asteroid-chunk=N&oxide-asteroid-chunk=N->metallic-asteroid-reprocessing,metallic-asteroid-reprocessing,metallic-asteroid-reprocessing,metallic-asteroid-reprocessing,carbonic-asteroid-reprocessing,carbonic-asteroid-reprocessing,carbonic-asteroid-reprocessing,carbonic-asteroid-reprocessing,oxide-asteroid-reprocessing,oxide-asteroid-reprocessing,oxide-asteroid-reprocessing,oxide-asteroid-reprocessing": 249,
+    "assembling-machine read_working enable:signal-moon=": 84,
+    "assembling-machine read_working": 78,
+    "assembling-machine set_recipe": 50,
+    "selector-combinator selector:quality-transfer": 48,
+    "inserter enable:uncommon>N": 44,
+    "transport-belt wired": 33,
+    "transport-belt read_belt:entire": 32,
+    "inserter enable:rare>N": 30,
+    "assembling-machine set_recipe read_contents read_working": 27,
+    "constant-combinator constant": 21,
+    "inserter enable:?=N read_hand": 21
+   }
+  },
+  "supercapacitor": {
+   "blueprints": 1,
+   "examples": [
+    "传奇钬板"
+   ],
+   "patterns": {
+    "inserter set_filters enable:supercapacitor>N": 1,
+    "assembling-machine set_recipe read_working": 1
+   }
+  },
+  "nutrients-from-yumako-mash": {
+   "blueprints": 6,
+   "examples": [
+    "V1",
+    "V2",
+    "Example"
+   ],
+   "patterns": {
+    "assembling-machine read_contents": 8,
+    "decider-combinator decider:nutrients=N&nutrients=N->signal-check": 7,
+    "inserter enable:signal-output=N": 2,
+    "reactor reactor:read_temperature,temperature_signal": 2,
+    "decider-combinator decider:nutrients>N&nutrients>N&signal-output>N->signal-output": 1,
+    "assembling-machine read_contents enable:nutrients<": 1,
+    "assembling-machine enable:nutrients<": 1,
+    "inserter enable:signal-output>N": 1,
+    "container read_contents": 1,
+    "inserter enable:yumako>N": 1
+   }
+  },
+  "big-mining-drill": {
+   "blueprints": 2,
+   "examples": [
+    "火星初期黑盒",
+    "传说铸造机、三级矿机蓝图"
+   ],
+   "patterns": {
+    "inserter enable:big-mining-drill<N": 4,
+    "logistic-container read_contents": 1,
+    "assembling-machine wired": 1
+   }
+  },
+  "simple-coal-liquefaction": {
+   "blueprints": 2,
+   "examples": [
+    "火星初期黑盒",
+    "Legendary Quality Module 2"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 2,
+    "inserter enable:refined-concrete<N": 1,
+    "pump enable:heavy-oil<": 1
+   }
+  },
+  "foundry": {
+   "blueprints": 3,
+   "examples": [
+    "火星初期黑盒",
+    "传说铸造厂",
+    "传说铸造机、三级矿机蓝图"
+   ],
+   "patterns": {
+    "inserter set_filters": 11,
+    "logistic-container read_contents": 9,
+    "constant-combinator constant": 7,
+    "inserter enable:signal-star≠N": 4,
+    "decider-combinator decider:signal-each≥N->signal-each": 4,
+    "container read_contents": 4,
+    "inserter enable:foundry<N": 2,
+    "assembling-machine read_contents read_working": 2,
+    "assembling-machine set_recipe read_contents read_working": 2,
+    "decider-combinator decider:signal-each=foundry&steel-plate≥N&electronic-circuit≥N&tungsten-carbide≥N&refined-concrete≥N&lubricant≥N&signal-green<N&foundry<N&signal-each=foundry&steel-plate≥N&electronic-circuit≥N&tungsten-carbide≥N&refined-concrete≥N&lubricant≥N&signal-green<N&foundry<N&foundry<N&foundry<N&signal-each=foundry&steel-plate≥N&electronic-circuit≥N&tungsten-carbide≥N&refined-concrete≥N&lubricant≥N&foundry<N&foundry<N&signal-green<N&signal-each=foundry&steel-plate≥N&electronic-circuit≥N&tungsten-carbide≥N&refined-concrete≥N&lubricant≥N&signal-green<N&foundry<N&signal-each=foundry&steel-plate≥N&electronic-circuit≥N&tungsten-carbide≥N&refined-concrete≥N&lubricant≥N&signal-green<N->signal-each": 2,
+    "decider-combinator decider:signal-check=N&signal-green=N&foundry>N&signal-green=N&foundry>N&signal-green=N&foundry>N&signal-green=N&foundry>N&signal-green=N&foundry>N->signal-everything": 2,
+    "assembling-machine wired": 1,
+    "assembling-machine enable:signal-star≠": 1,
+    "decider-combinator decider:signal-each>N&signal-T=N&foundry>N&signal-each>N&signal-green<N&foundry>N&signal-each>N&signal-green<N&foundry>N&signal-each>N&signal-green<N&foundry>N&signal-each>N&signal-green<N&foundry>N&signal-each>N&signal-green<N->signal-T,signal-anything,signal-each": 1,
+    "inserter enable:?<N": 1
+   }
+  },
+  "casting-steel": {
+   "blueprints": 6,
+   "examples": [
+    "火星初期黑盒",
+    "Aquilo Ship",
+    "传说铸造机、三级矿机蓝图"
+   ],
+   "patterns": {
+    "inserter set_filters read_hand": 30,
+    "assembling-machine set_recipe": 29,
+    "constant-combinator constant": 18,
+    "assembling-machine read_contents": 4,
+    "inserter enable:steel-plate>N": 2,
+    "inserter enable:steel-plate<N": 1,
+    "inserter logistic_cond": 1,
+    "furnace wired": 1
+   }
+  },
+  "advanced-thruster-oxidizer": {
+   "blueprints": 11,
+   "examples": [
+    "传奇铁，铜，煤，塑料等飞船",
+    "[quality=legendary] The Klonk",
+    "Titan"
+   ],
+   "patterns": {
+    "constant-combinator constant": 8,
+    "assembling-machine enable:signal-check>": 4,
+    "storage-tank read_contents": 3,
+    "pump enable:signal-T≤": 3,
+    "pump enable:signal-T=": 3,
+    "reactor reactor:read_burner_fuel,read_temperature,temperature_signal": 2,
+    "inserter enable:uranium-fuel-cell>N": 2,
+    "asteroid-collector set_filters": 2,
+    "inserter set_filters": 2,
+    "arithmetic-combinator arith:signal-each*N->signal-each": 2,
+    "ammo-turret ammo-turret:": 2,
+    "decider-combinator decider:signal-T<N&nauvis≠N&vulcanus≠N&gleba≠N&fulgora≠N&aquilo≠N&solar-system-edge≠N&shattered-planet≠N->signal-T": 1,
+    "electric-turret electric-turret:": 1,
+    "pump enable:signal-T<": 1,
+    "accumulator accumulator:output_signal": 1
+   }
+  },
+  "railgun-turret": {
+   "blueprints": 3,
+   "examples": [
+    "01 - Normal (Starter)",
+    "02 - Legendary Upgrade",
+    "传说磁轨炮塔"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 8,
+    "inserter enable:signal-everything<N": 2,
+    "inserter set_filters": 1,
+    "decider-combinator decider:signal-each>N->signal-each": 1,
+    "assembling-machine wired": 1
+   }
+  },
+  "cluster-grenade": {
+   "blueprints": 6,
+   "examples": [
+    "01 - Normal (Starter)",
+    "02 - Legendary Upgrade",
+    "Ultimo XII"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 7,
+    "inserter enable:cluster-grenade<N": 3,
+    "inserter enable:signal-everything<N": 2,
+    "inserter enable:grenade<N": 2,
+    "inserter enable:steel-chest<N": 1
+   }
+  },
+  "uranium-fuel-cell": {
+   "blueprints": 5,
+   "examples": [
+    "01 - Normal (Starter)",
+    "02 - Legendary Upgrade",
+    "(x-2,y2) Kovarex- & Military Hub"
+   ],
+   "patterns": {
+    "inserter enable:uranium-fuel-cell<N": 6,
+    "logistic-container read_contents": 3,
+    "roboport roboport:": 2,
+    "constant-combinator constant": 2,
+    "transport-belt enable:signal-B=": 1
+   }
+  },
+  "railgun": {
+   "blueprints": 2,
+   "examples": [
+    "01 - Normal (Starter)",
+    "02 - Legendary Upgrade"
+   ],
+   "patterns": {
+    "inserter enable:signal-everything<N": 2
+   }
+  },
+  "destroyer-capsule": {
+   "blueprints": 5,
+   "examples": [
+    "01 - Normal (Starter)",
+    "02 - Legendary Upgrade",
+    "Ammunition & Vehicle Mall - from Plates - BobAAAces"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 4,
+    "inserter enable:destroyer-capsule<N": 4,
+    "inserter enable:signal-everything<N": 2
+   }
+  },
+  "efficiency-module-3": {
+   "blueprints": 2,
+   "examples": [
+    "01 - Normal (Starter)",
+    "02 - Legendary Upgrade"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 4,
+    "assembling-machine read_ingredients": 2,
+    "inserter enable:efficiency-module-3<N": 2
+   }
+  },
+  "tesla-turret": {
+   "blueprints": 2,
+   "examples": [
+    "01 - Normal (Starter)",
+    "02 - Legendary Upgrade"
+   ],
+   "patterns": {
+    "inserter enable:signal-everything<N": 2
+   }
+  },
+  "casting-low-density-structure": {
+   "blueprints": 3,
+   "examples": [
+    "01 - Normal (Starter)",
+    "02 - Legendary Upgrade",
+    "传说轻质框架"
+   ],
+   "patterns": {
+    "transport-belt read_belt:entire": 3,
+    "inserter logistic_cond": 3,
+    "inserter enable:plastic-bar<N": 1
+   }
+  },
+  "submachine-gun": {
+   "blueprints": 4,
+   "examples": [
+    "01 - Normal (Starter)",
+    "02 - Legendary Upgrade",
+    "(x2,y-1) HUB, Productivity-, Efficiency- & Speed Modules"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 2,
+    "inserter enable:signal-everything<N": 2,
+    "transport-belt read_belt:entire": 2,
+    "inserter enable:submachine-gun<N": 2
+   }
+  },
+  "flamethrower": {
+   "blueprints": 4,
+   "examples": [
+    "01 - Normal (Starter)",
+    "02 - Legendary Upgrade",
+    "(x2,y-1) HUB, Productivity-, Efficiency- & Speed Modules"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 4,
+    "inserter enable:signal-everything<N": 2,
+    "inserter enable:flamethrower<N": 2
+   }
+  },
+  "discharge-defense-equipment": {
+   "blueprints": 8,
+   "examples": [
+    "01 - Normal (Starter)",
+    "02 - Legendary Upgrade",
+    "传说超市"
+   ],
+   "patterns": {
+    "inserter enable:discharge-defense-equipment<N": 5,
+    "logistic-container read_contents": 4,
+    "inserter enable:signal-everything<N": 2,
+    "assembling-machine wired": 1
+   }
+  },
+  "speed-module-3": {
+   "blueprints": 5,
+   "examples": [
+    "01 - Normal (Starter)",
+    "02 - Legendary Upgrade",
+    "传说超市"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 6,
+    "assembling-machine read_ingredients": 2,
+    "inserter enable:speed-module-3<N": 2,
+    "inserter enable:speed-module-3≤N": 2,
+    "inserter enable:tungsten-carbide>N": 1,
+    "decider-combinator decider:tungsten-carbide≥N&speed-module-2<N->speed-module-2": 1,
+    "inserter set_filters": 1,
+    "assembling-machine read_contents": 1
+   }
+  },
+  "mech-armor": {
+   "blueprints": 3,
+   "examples": [
+    "01 - Normal (Starter)",
+    "02 - Legendary Upgrade",
+    "传说超市"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 5,
+    "inserter enable:power-armor-mk2<N": 2,
+    "inserter enable:signal-everything<N": 2,
+    "assembling-machine read_ingredients": 1
+   }
+  },
+  "uranium-rounds-magazine": {
+   "blueprints": 6,
+   "examples": [
+    "Legendary Uranium-238 + Legendary Uranium Ammo",
+    "(x-2,y2) Kovarex- & Military Hub",
+    "Ammo 3/3 BUS BLOCK - BobAAAces"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 6,
+    "inserter enable:uranium-rounds-magazine>N": 6,
+    "inserter enable:uranium-rounds-magazine≤N": 3,
+    "display-panel display-panel:parameters": 1,
+    "transport-belt enable:piercing-rounds-magazine>": 1,
+    "roboport roboport:": 1,
+    "inserter enable:signal-check=N": 1,
+    "decider-combinator decider:signal-R=N&uranium-238<N&uranium-rounds-magazine>N&uranium-238<N->signal-check": 1,
+    "inserter set_filters": 1,
+    "transport-belt read_belt:entire": 1,
+    "decider-combinator decider:signal-each>N->signal-each": 1,
+    "assembling-machine enable:signal-S>": 1,
+    "inserter enable:uranium-rounds-magazine<N": 1
+   }
+  },
+  "electromagnetic-plant": {
+   "blueprints": 2,
+   "examples": [
+    "Legendary Electromagntic Planet",
+    "传说电磁工厂"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 15,
+    "inserter set_filters": 12,
+    "inserter enable:signal-everything<N logistic_cond": 9,
+    "transport-belt read_belt:entire enable:refined-concrete>": 5,
+    "transport-belt read_belt:entire enable:holmium-plate>": 4,
+    "transport-belt read_belt:entire enable:steel-plate>": 4,
+    "transport-belt read_belt:entire enable:processing-unit>": 4,
+    "inserter enable:signal-everything<N": 4,
+    "constant-combinator constant": 3,
+    "assembling-machine read_contents enable:electromagnetic-plant<": 2,
+    "decider-combinator decider:refined-concrete>N&steel-plate>N&processing-unit>N&holmium-plate>N&electromagnetic-plant=N&electromagnetic-plant=N&electromagnetic-plant>N&steel-plate>N&processing-unit>N&refined-concrete>N&holmium-plate>N&electromagnetic-plant=N&electromagnetic-plant=N->electromagnetic-plant": 2,
+    "decider-combinator decider:refined-concrete>N&steel-plate>N&processing-unit>N&holmium-plate>N&electromagnetic-plant=N&electromagnetic-plant>N&steel-plate>N&processing-unit>N&refined-concrete>N&holmium-plate>N->electromagnetic-plant": 2,
+    "decider-combinator decider:electromagnetic-plant=N&electromagnetic-plant=N&electromagnetic-plant=N&electromagnetic-plant=N&electromagnetic-plant<N->": 2,
+    "decider-combinator decider:refined-concrete>N&steel-plate>N&processing-unit>N&holmium-plate>N&electromagnetic-plant=N&electromagnetic-plant=N&electromagnetic-plant=N&electromagnetic-plant>N&steel-plate>N&processing-unit>N&refined-concrete>N&holmium-plate>N&electromagnetic-plant=N&electromagnetic-plant=N&electromagnetic-plant=N->electromagnetic-plant": 2,
+    "inserter enable:signal-anything>N": 2
+   }
+  },
+  "holmium-solution": {
+   "blueprints": 2,
+   "examples": [
+    "Legendary Electromagntic Planet",
+    "雷神回收蓝图"
+   ],
+   "patterns": {
+    "transport-belt read_belt:entire": 2,
+    "transport-belt read_belt:entire enable:stone>": 1,
+    "inserter enable:holmium-ore<N": 1,
+    "transport-belt enable:holmium-ore>": 1,
+    "transport-belt enable:signal-0<": 1,
+    "transport-belt read_belt:hold": 1
+   }
+  },
+  "space-science-pack": {
+   "blueprints": 3,
+   "examples": [
+    "Alexander",
+    "白瓶蓝图（中后期够用）",
+    "白瓶"
+   ],
+   "patterns": {
+    "transport-belt read_belt:entire": 47,
+    "transport-belt read_belt:hold": 41,
+    "inserter enable:space-science-pack<N": 38,
+    "inserter enable:iron-plate<N": 26,
+    "transport-belt wired": 19,
+    "decider-combinator decider:oxide-asteroid-chunk<N&carbonic-asteroid-chunk>N->carbonic-asteroid-reprocessing": 12,
+    "asteroid-collector set_filters": 8,
+    "constant-combinator constant": 3,
+    "inserter set_filters": 2,
+    "arithmetic-combinator arith:signal-each*N->signal-each": 2,
+    "space-platform-hub read_contents": 1,
+    "decider-combinator decider:signal-each<N->signal-each": 1,
+    "decider-combinator decider:signal-each>N->signal-each": 1,
+    "decider-combinator decider:space-science-pack≠N->signal-everything": 1
+   }
+  },
+  "thruster-fuel": {
+   "blueprints": 2,
+   "examples": [
+    "Bahamut",
+    "Ramuh"
+   ],
+   "patterns": {
+    "pump enable:signal-T≤": 1,
+    "transport-belt read_belt:entire": 1,
+    "arithmetic-combinator arith:signal-each*N->signal-each": 1,
+    "asteroid-collector set_filters": 1
+   }
+  },
+  "thruster-oxidizer": {
+   "blueprints": 1,
+   "examples": [
+    "Ramuh"
+   ],
+   "patterns": {
+    "arithmetic-combinator arith:signal-each*N->signal-each": 1,
+    "asteroid-collector set_filters": 1,
+    "constant-combinator constant": 1,
+    "inserter set_filters": 1,
+    "electric-turret electric-turret:": 1
+   }
+  },
+  "casting-iron": {
+   "blueprints": 4,
+   "examples": [
+    "Chocobo",
+    "Aquilo Ship",
+    "传说品质飞船"
+   ],
+   "patterns": {
+    "transport-belt read_belt:entire": 2,
+    "constant-combinator constant": 2,
+    "inserter set_filters": 2,
+    "assembling-machine enable:signal-green>": 2,
+    "inserter enable:iron-plate<N": 1,
+    "decider-combinator decider:oxide-asteroid-chunk<N->oxide-asteroid-chunk": 1,
+    "decider-combinator decider:iron-ore<N&copper-ore<N->signal-0": 1,
+    "decider-combinator decider:carbon<N&sulfur<N->signal-1": 1,
+    "decider-combinator decider:carbonic-asteroid-chunk<N->carbonic-asteroid-chunk": 1,
+    "decider-combinator decider:metallic-asteroid-chunk<N->metallic-asteroid-chunk": 1,
+    "storage-tank read_contents": 1
+   }
+  },
+  "molten-iron": {
+   "blueprints": 4,
+   "examples": [
+    "Chocobo",
+    "Fat Chocobo",
+    "Smartfish"
+   ],
+   "patterns": {
+    "constant-combinator constant": 4,
+    "inserter set_filters": 3,
+    "transport-belt read_belt:entire": 3,
+    "arithmetic-combinator arith:signal-each*N->signal-each": 3,
+    "inserter read_hand": 3,
+    "transport-belt enable:rocket<": 2,
+    "pump enable:signal-T≤": 1,
+    "decider-combinator decider:oxide-asteroid-chunk<N->oxide-asteroid-chunk": 1,
+    "decider-combinator decider:metallic-asteroid-chunk<N->metallic-asteroid-chunk": 1,
+    "decider-combinator decider:carbonic-asteroid-chunk<N->carbonic-asteroid-chunk": 1,
+    "selector-combinator selector:random": 1,
+    "decider-combinator decider:signal-each<signal-each->signal-each": 1,
+    "decider-combinator decider:carbonic-asteroid-chunk≥N->carbonic-asteroid-reprocessing": 1,
+    "decider-combinator decider:molten-iron<N->molten-iron": 1,
+    "assembling-machine set_recipe read_contents": 1
+   }
+  },
+  "fluoroketone-cooling": {
+   "blueprints": 2,
+   "examples": [
+    "Bahamut Zero",
+    "Smartfish"
+   ],
+   "patterns": {
+    "transport-belt read_belt:entire": 2,
+    "decider-combinator decider:metallic-asteroid-chunk≥N->metallic-asteroid-reprocessing": 1,
+    "decider-combinator decider:oxide-asteroid-chunk≥N->oxide-asteroid-reprocessing": 1
+   }
+  },
+  "express-splitter": {
+   "blueprints": 4,
+   "examples": [
+    "Mall with central storage",
+    "BobAAAces Mega Mall - Logistics Based Mall with Filtered Storage v2.1",
+    "Belts BUS BLOCK with Filtered Storage Chests + Controls and Indicators - BobAAAces"
+   ],
+   "patterns": {
+    "inserter enable:signal-green=N": 6,
+    "constant-combinator constant": 4,
+    "logistic-container read_contents": 4,
+    "inserter enable:express-splitter<N": 2,
+    "decider-combinator decider:express-splitter<N->signal-green": 2,
+    "decider-combinator decider:fast-splitter<N->signal-green": 2,
+    "assembling-machine enable:express-splitter≠": 1
+   }
+  },
+  "burner-inserter": {
+   "blueprints": 1,
+   "examples": [
+    "Mall with central storage"
+   ],
+   "patterns": {
+    "assembling-machine enable:burner-inserter≠": 1
+   }
+  },
+  "burner-mining-drill": {
+   "blueprints": 1,
+   "examples": [
+    "Mall with central storage"
+   ],
+   "patterns": {
+    "assembling-machine enable:burner-mining-drill≠": 1
+   }
+  },
+  "rail-ramp": {
+   "blueprints": 1,
+   "examples": [
+    "Mall with central storage"
+   ],
+   "patterns": {
+    "assembling-machine enable:rail-ramp≠": 1
+   }
+  },
+  "night-vision-equipment": {
+   "blueprints": 6,
+   "examples": [
+    "(x2,y-1) HUB, Productivity-, Efficiency- & Speed Modules",
+    "Armor & Combat Gear Mall - from Plates – BobAAAces ",
+    "The War Room v2.0 - Input Plates - BobAAAces"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 9,
+    "inserter enable:night-vision-equipment<N": 6
+   }
+  },
+  "tungsten-carbide": {
+   "blueprints": 2,
+   "examples": [
+    "传说超市",
+    "传说铸造机、三级矿机蓝图"
+   ],
+   "patterns": {
+    "inserter logistic_cond": 1,
+    "decider-combinator decider:signal-each=transport-belt&transport-belt<N&signal-each=transport-belt&transport-belt>N&transport-belt<N&signal-each=underground-belt&transport-belt>N&underground-belt<N&signal-each=underground-belt&underground-belt<N&underground-belt>N&transport-belt>N&signal-each=fast-underground-belt&fast-underground-belt<N&underground-belt>N&signal-each=fast-underground-belt&fast-underground-belt>N&fast-underground-belt<N&underground-belt>N&signal-each=express-underground-belt&express-underground-belt<N&fast-underground-belt>N&signal-each=express-underground-belt&express-underground-belt<N&express-underground-belt>N&fast-underground-belt>N->signal-each": 1
+   }
+  },
+  "carbon": {
+   "blueprints": 1,
+   "examples": [
+    "传说铸造机、三级矿机蓝图"
+   ],
+   "patterns": {
+    "selector-combinator selector:select": 1,
+    "assembling-machine set_recipe read_contents": 1
+   }
+  },
+  "tungsten-plate": {
+   "blueprints": 1,
+   "examples": [
+    "传说铸造机、三级矿机蓝图"
+   ],
+   "patterns": {
+    "constant-combinator constant": 2,
+    "inserter set_filters enable:signal-deny=N": 1
+   }
+  },
+  "turbo-underground-belt": {
+   "blueprints": 1,
+   "examples": [
+    "传说铸造机、三级矿机蓝图"
+   ],
+   "patterns": {
+    "constant-combinator constant": 3,
+    "container read_contents": 2,
+    "inserter set_filters": 2,
+    "logistic-container read_contents": 2,
+    "inserter set_filters enable:signal-deny=N": 1,
+    "inserter enable:tungsten-plate<N": 1,
+    "assembling-machine read_contents": 1,
+    "decider-combinator decider:signal-each=turbo-underground-belt&tungsten-plate≥N&express-underground-belt≥N&turbo-underground-belt<N&turbo-underground-belt<N&turbo-underground-belt<N&signal-each=turbo-underground-belt&tungsten-plate≥N&express-underground-belt≥N&turbo-underground-belt<N&turbo-underground-belt<N&signal-each=turbo-underground-belt&tungsten-plate≥N&express-underground-belt≥N&turbo-underground-belt<N&signal-each=turbo-underground-belt&tungsten-plate≥N&express-underground-belt≥N->signal-each": 1,
+    "decider-combinator decider:signal-each>N&signal-T=N&turbo-underground-belt>N&signal-each>N&signal-green<N&turbo-underground-belt>N&signal-each>N&signal-green<N&turbo-underground-belt>N&signal-each>N&signal-green<N&turbo-underground-belt>N&signal-each>N&signal-green<N->signal-T,signal-anything,signal-each": 1
+   }
+  },
+  "ice-platform": {
+   "blueprints": 1,
+   "examples": [
+    "冰星覆冰平台蓝图"
+   ],
+   "patterns": {
+    "assembling-machine set_recipe": 2,
+    "decider-combinator decider:ammonia<N->ammonia-rocket-fuel": 2
+   }
+  },
+  "empty-heavy-oil-barrel": {
+   "blueprints": 2,
+   "examples": [
+    "祝融六色 10K V1.1",
+    "基础六色  母星万瓶"
+   ],
+   "patterns": {
+    "storage-tank read_contents": 2,
+    "assembling-machine read_contents enable:barrel=": 2
+   }
+  },
+  "ammoniacal-solution-separation": {
+   "blueprints": 1,
+   "examples": [
+    "14.4k/m"
+   ],
+   "patterns": {
+    "inserter enable:ammonia<N": 1,
+    "inserter wired": 1
+   }
+  },
+  "ammonia-rocket-fuel": {
+   "blueprints": 1,
+   "examples": [
+    "14.4k/m"
+   ],
+   "patterns": {
+    "inserter enable:signal-T<N": 2
+   }
+  },
+  "rocket-part": {
+   "blueprints": 8,
+   "examples": [
+    "14.4k/m",
+    "White SCI - 87.48 SPM from Raw Ore - 3-8 Trains - BobAAAces",
+    "7. Space Science 90/min - BobAAAces"
+   ],
+   "patterns": {
+    "inserter enable:space-science-pack<N": 12,
+    "inserter set_filters": 6,
+    "rocket-silo rocket-silo:": 2,
+    "inserter enable:steel-plate>N": 2,
+    "rocket-silo rocket-silo:read_items_mode": 1,
+    "decider-combinator decider:signal-T>N->agricultural-science-pack": 1,
+    "decider-combinator decider:agricultural-science-pack>N->signal-T,signal-T": 1,
+    "decider-combinator decider:agricultural-science-pack=N->signal-T,signal-T": 1,
+    "decider-combinator decider:signal-T>N&signal-T<N->pentapod-egg": 1,
+    "arithmetic-combinator arith:signal-T%N->signal-T": 1
+   }
+  },
+  "metallurgic-science-pack": {
+   "blueprints": 1,
+   "examples": [
+    "14.4k/m"
+   ],
+   "patterns": {
+    "assembling-machine read_contents": 1,
+    "inserter enable:metallurgic-science-pack>N": 1
+   }
+  },
+  "molten-copper-from-lava": {
+   "blueprints": 1,
+   "examples": [
+    "14.4k/m"
+   ],
+   "patterns": {
+    "constant-combinator constant": 4
+   }
+  },
+  "electromagnetic-science-pack": {
+   "blueprints": 1,
+   "examples": [
+    "14.4k/m"
+   ],
+   "patterns": {
+    "transport-belt read_belt:entire": 1,
+    "constant-combinator constant": 1
+   }
+  },
+  "casting-iron-stick": {
+   "blueprints": 1,
+   "examples": [
+    "基础六色  母星十万瓶"
+   ],
+   "patterns": {
+    "inserter set_filters read_hand": 11,
+    "assembling-machine set_recipe": 11,
+    "constant-combinator constant": 6
+   }
+  },
+  "biter-egg": {
+   "blueprints": 2,
+   "examples": [
+    "传说鱼蓝图",
+    "传说虫卵"
+   ],
+   "patterns": {
+    "inserter enable:signal-T=N": 24,
+    "inserter enable:signal-output=N": 24,
+    "inserter enable:signal-check=N": 20,
+    "logistic-container read_contents": 15,
+    "transport-belt enable:signal-P<": 9,
+    "constant-combinator constant": 3,
+    "inserter enable:signal-red≥N": 2,
+    "inserter enable:signal-P<N": 2,
+    "ammo-turret ammo-turret:circuit_condition,circuit_enabled": 2,
+    "decider-combinator decider:signal-dot<N->signal-dot": 1,
+    "decider-combinator decider:signal-dot≥N->signal-check": 1,
+    "decider-combinator decider:signal-T<N&signal-green<N&signal-blue<N&signal-red<N&signal-T<N&signal-green<N&signal-blue≥N&signal-red<N->signal-T,signal-T": 1,
+    "transport-belt read_belt:entire": 1,
+    "decider-combinator decider:signal-red<N->bioflux": 1,
+    "arithmetic-combinator arith:signal-eachORN->signal-N": 1
+   }
+  },
+  "modular-armor": {
+   "blueprints": 3,
+   "examples": [
+    "Armor & Combat Gear Mall - from Plates – BobAAAces ",
+    "The War Room v2.0 - Input Plates - BobAAAces",
+    "BobAAAces Mega Mall - Logistics Based Mall with Filtered Storage v2.1"
+   ],
+   "patterns": {
+    "inserter enable:modular-armor<N": 3
+   }
+  },
+  "power-armor": {
+   "blueprints": 3,
+   "examples": [
+    "Armor & Combat Gear Mall - from Plates – BobAAAces ",
+    "The War Room v2.0 - Input Plates - BobAAAces",
+    "BobAAAces Mega Mall - Logistics Based Mall with Filtered Storage v2.1"
+   ],
+   "patterns": {
+    "inserter enable:power-armor<N": 3,
+    "logistic-container read_contents": 1
+   }
+  },
+  "discharge-defense-remote": {
+   "blueprints": 4,
+   "examples": [
+    "Armor & Combat Gear Mall - from Plates – BobAAAces ",
+    "The War Room v2.0 - Input Plates - BobAAAces",
+    "Spidertron Grid Equipment - BobAAAces"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 8,
+    "inserter enable:discharge-defense-remote<N": 4
+   }
+  },
+  "belt-immunity-equipment": {
+   "blueprints": 2,
+   "examples": [
+    "Armor & Combat Gear Mall - from Plates – BobAAAces ",
+    "The War Room v2.0 - Input Plates - BobAAAces"
+   ],
+   "patterns": {
+    "inserter enable:belt-immunity-equipment<N": 2,
+    "logistic-container read_contents": 2
+   }
+  },
+  "spidertron-remote": {
+   "blueprints": 3,
+   "examples": [
+    "Spidertron Factory v1.1 - Makes 1 Spidertron Every 2 Minutes - BobAAAces",
+    "Spidertron Factory v1.1 - 3-8 Train Stations - Makes 1 Spidertron Every 2 Minutes - BobAAAces",
+    "BobAAAces Mega Mall - Logistics Based Mall with Filtered Storage v2.1"
+   ],
+   "patterns": {
+    "inserter enable:spidertron-remote<N": 3,
+    "logistic-container read_contents": 1
+   }
+  },
+  "green-wire": {
+   "blueprints": 1,
+   "examples": [
+    "BobAAAces Mega Mall - Logistics Based Mall with Filtered Storage v2.1"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 1,
+    "inserter enable:green-wire<N": 1
+   }
+  },
+  "red-wire": {
+   "blueprints": 1,
+   "examples": [
+    "BobAAAces Mega Mall - Logistics Based Mall with Filtered Storage v2.1"
+   ],
+   "patterns": {
+    "inserter enable:red-wire<N": 1,
+    "logistic-container read_contents": 1
+   }
+  },
+  "filter-inserter": {
+   "blueprints": 1,
+   "examples": [
+    "BobAAAces Mega Mall - Logistics Based Mall with Filtered Storage v2.1"
+   ],
+   "patterns": {
+    "inserter enable:filter-inserter<N": 1,
+    "logistic-container read_contents": 1
+   }
+  },
+  "logistic-chest-active-provider": {
+   "blueprints": 1,
+   "examples": [
+    "BobAAAces Mega Mall - Logistics Based Mall with Filtered Storage v2.1"
+   ],
+   "patterns": {
+    "inserter enable:logistic-chest-active-provider<N": 1,
+    "logistic-container read_contents": 1
+   }
+  },
+  "stack-filter-inserter": {
+   "blueprints": 1,
+   "examples": [
+    "BobAAAces Mega Mall - Logistics Based Mall with Filtered Storage v2.1"
+   ],
+   "patterns": {
+    "inserter enable:stack-filter-inserter<N": 1,
+    "logistic-container read_contents": 1
+   }
+  },
+  "combat-shotgun": {
+   "blueprints": 1,
+   "examples": [
+    "BobAAAces Mega Mall - Logistics Based Mall with Filtered Storage v2.1"
+   ],
+   "patterns": {
+    "inserter enable:combat-shotgun<N": 1
+   }
+  },
+  "logistic-chest-passive-provider": {
+   "blueprints": 1,
+   "examples": [
+    "BobAAAces Mega Mall - Logistics Based Mall with Filtered Storage v2.1"
+   ],
+   "patterns": {
+    "inserter enable:logistic-chest-passive-provider<N": 1,
+    "logistic-container read_contents": 1
+   }
+  },
+  "empty-barrel": {
+   "blueprints": 1,
+   "examples": [
+    "BobAAAces Mega Mall - Logistics Based Mall with Filtered Storage v2.1"
+   ],
+   "patterns": {
+    "inserter enable:empty-barrel<N": 1
+   }
+  },
+  "shotgun": {
+   "blueprints": 1,
+   "examples": [
+    "BobAAAces Mega Mall - Logistics Based Mall with Filtered Storage v2.1"
+   ],
+   "patterns": {
+    "inserter enable:shotgun<N": 1
+   }
+  },
+  "logistic-chest-storage": {
+   "blueprints": 1,
+   "examples": [
+    "BobAAAces Mega Mall - Logistics Based Mall with Filtered Storage v2.1"
+   ],
+   "patterns": {
+    "inserter enable:logistic-chest-storage<N": 1
+   }
+  },
+  "logistic-chest-buffer": {
+   "blueprints": 1,
+   "examples": [
+    "BobAAAces Mega Mall - Logistics Based Mall with Filtered Storage v2.1"
+   ],
+   "patterns": {
+    "inserter enable:logistic-chest-buffer<N": 1,
+    "logistic-container read_contents": 1
+   }
+  },
+  "logistic-chest-requester": {
+   "blueprints": 1,
+   "examples": [
+    "BobAAAces Mega Mall - Logistics Based Mall with Filtered Storage v2.1"
+   ],
+   "patterns": {
+    "inserter enable:logistic-chest-requester<N": 1,
+    "logistic-container read_contents": 1
+   }
+  },
+  "effectivity-module-3": {
+   "blueprints": 2,
+   "examples": [
+    "BobAAAces Mega Mall - Logistics Based Mall with Filtered Storage v2.1",
+    "LVL3 Starter Modules (5.7/Min) + lvl2&3 Efficiency Modules + lvl1 and lvl2 Speed Modules - BobAAAces"
+   ],
+   "patterns": {
+    "logistic-container read_contents": 3,
+    "inserter enable:effectivity-module-3<N": 2,
+    "inserter enable:electric-furnace<N": 1,
+    "inserter enable:effectivity-module-2≥N": 1,
+    "inserter enable:processing-unit<N": 1
+   }
+  },
+  "productivity-module-3": {
+   "blueprints": 2,
+   "examples": [
+    "Modules 1 Each at Full Speed 11.25/min - 3-8 Trains - BobAAAces",
+    "LVL3 Starter Modules (5.7/Min) + lvl2&3 Efficiency Modules + lvl1 and lvl2 Speed Modules - BobAAAces"
+   ],
+   "patterns": {
+    "inserter enable:productivity-module-3≤N": 2,
+    "logistic-container read_contents": 2
+   }
+  },
+  "effectivity-module": {
+   "blueprints": 1,
+   "examples": [
+    "LVL3 Starter Modules (5.7/Min) + lvl2&3 Efficiency Modules + lvl1 and lvl2 Speed Modules - BobAAAces"
+   ],
+   "patterns": {
+    "constant-combinator constant": 3
+   }
+  },
+  "nuclear-fuel-reprocessing": {
+   "blueprints": 1,
+   "examples": [
+    "Uranium Processing, Kovarex Enrichment, Nuclear Fuel, Uranium Fuel Cell, Nuclear Fuel Reprocessing - BobAAAces"
+   ],
+   "patterns": {
+    "inserter enable:uranium-235>N": 1
+   }
+  }
+ }
+}

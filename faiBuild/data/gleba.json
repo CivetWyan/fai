@@ -1,0 +1,1741 @@
+[
+ {
+  "label": "草瓶14400",
+  "path": "",
+  "bio": 62,
+  "ents": 2624,
+  "loops": [],
+  "loop_belts": 0,
+  "belts": 1159,
+  "recipes": {
+   "pentapod-egg": 24,
+   "agricultural-science-pack": 18,
+   "nutrients-from-bioflux": 14,
+   "yumako-processing": 6,
+   "bioflux": 6,
+   "jellynut-processing": 3
+  },
+  "moves": {
+   "belt>recycler": 162,
+   "belt>M": 140,
+   "M>M": 64,
+   "M>belt f=spoilage": 52,
+   "M>belt f=pentapod-egg": 24,
+   "steel-chest>M": 24,
+   "M>steel-chest f=pentapod-egg": 24,
+   "M>belt": 20,
+   "M>infinity-chest": 17,
+   "belt>M f=bioflux": 12
+  },
+  "spoilage": {
+   "M>belt": 52,
+   "belt>heating-tower": 12,
+   "M>steel-chest": 1,
+   "belt>belt": 1,
+   "M>active-provider-chest": 1
+  },
+  "circuits": {
+   "belt>steel-chest: pentapod-egg<10": 12,
+   "belt>M:nutrients-from-bioflux: nutrients=0": 6
+  },
+  "spoil_priority_arms": 69,
+  "sinks": {
+   "heating-tower": 8,
+   "recycler": 176,
+   "steel-chest": 25,
+   "passive-provider-chest": 4,
+   "active-provider-chest": 1
+  }
+ },
+ {
+  "label": "草星黑盒蓝图",
+  "path": "",
+  "bio": 97,
+  "ents": 5047,
+  "loops": [
+   1009,
+   76,
+   47,
+   44,
+   44
+  ],
+  "loop_belts": 1631,
+  "belts": 2198,
+  "recipes": {
+   "yumako-processing": 17,
+   "advanced-circuit": 14,
+   "jellynut-processing": 13,
+   "pentapod-egg": 12,
+   "electronic-circuit": 12,
+   "bioflux": 11
+  },
+  "moves": {
+   "belt>M": 80,
+   "loop>M f=nutrients": 71,
+   "M>loop f=spoilage": 52,
+   "M>belt": 40,
+   "loop>M f=yumako": 33,
+   "requester-chest>M": 31,
+   "loop>M f=jellynut": 26,
+   "M>storage-chest": 23,
+   "M>loop f=nutrients": 19,
+   "M>loop f=spoilage/yumako-seed": 16
+  },
+  "spoilage": {
+   "M>loop": 84,
+   "loop>M:burnt-spoilage": 15,
+   "M>belt": 14,
+   "M>active-provider-chest": 5,
+   "buffer-chest>belt": 4
+  },
+  "circuits": {
+   "loop>M:pentapod-egg: signal-skull=0": 12,
+   "M>loop: signal-skull=0": 12,
+   "M>loop: nutrients<100": 10,
+   "loop>loop: signal-check=1": 10,
+   "M>loop: yumako-mash<60": 8,
+   "M>loop: signal-check=1": 8,
+   "requester-chest>loop: nutrients<30": 7,
+   "M>loop: nutrients<150": 6
+  },
+  "spoil_priority_arms": 176,
+  "sinks": {
+   "heating-tower": 16,
+   "recycler": 1,
+   "steel-chest": 19,
+   "passive-provider-chest": 48,
+   "active-provider-chest": 7,
+   "storage-chest": 33
+  }
+ },
+ {
+  "label": "V1",
+  "path": "Gleba blueprints 1.0/Nutrients",
+  "bio": 2,
+  "ents": 46,
+  "loops": [],
+  "loop_belts": 0,
+  "belts": 26,
+  "recipes": {
+   "nutrients-from-yumako-mash": 1,
+   "nutrients-from-spoilage": 1,
+   "yumako-processing": 1
+  },
+  "moves": {
+   "M>M f=nutrients": 3,
+   "M>belt f=spoilage": 2,
+   "M>belt f=nutrients": 1,
+   "belt>M f=nutrients": 1,
+   "belt>M f=spoilage": 1,
+   "M>M f=yumako-mash": 1,
+   "M>belt f=spoilage/yumako-seed": 1,
+   "belt>M f=yumako": 1
+  },
+  "spoilage": {
+   "M>belt": 3,
+   "belt>M:nutrients-from-spoilage": 1
+  },
+  "circuits": {
+   "belt>M:nutrients-from-spoilage: nutrients=0": 1
+  },
+  "spoil_priority_arms": 0,
+  "sinks": {}
+ },
+ {
+  "label": "V2",
+  "path": "Gleba blueprints 1.0/Nutrients",
+  "bio": 2,
+  "ents": 46,
+  "loops": [],
+  "loop_belts": 0,
+  "belts": 25,
+  "recipes": {
+   "nutrients-from-yumako-mash": 1,
+   "nutrients-from-spoilage": 1,
+   "yumako-processing": 1
+  },
+  "moves": {
+   "M>M f=nutrients": 3,
+   "M>belt f=spoilage": 2,
+   "M>belt f=nutrients": 1,
+   "belt>M f=nutrients": 1,
+   "belt>M f=spoilage": 1,
+   "M>M f=yumako-mash": 1,
+   "belt>belt f=spoilage": 1,
+   "belt>M f=yumako": 1,
+   "M>belt f=spoilage/yumako-seed": 1
+  },
+  "spoilage": {
+   "M>belt": 3,
+   "belt>M:nutrients-from-spoilage": 1,
+   "belt>belt": 1
+  },
+  "circuits": {
+   "belt>M:nutrients-from-spoilage: nutrients=0": 1
+  },
+  "spoil_priority_arms": 0,
+  "sinks": {}
+ },
+ {
+  "label": "Example",
+  "path": "Gleba blueprints 1.0/Nutrients",
+  "bio": 4,
+  "ents": 114,
+  "loops": [],
+  "loop_belts": 0,
+  "belts": 71,
+  "recipes": {
+   "yumako-processing": 3,
+   "nutrients-from-yumako-mash": 1,
+   "nutrients-from-spoilage": 1
+  },
+  "moves": {
+   "belt>belt f=spoilage": 3,
+   "belt>M f=nutrients": 3,
+   "M>M f=nutrients": 3,
+   "belt>M f=yumako": 3,
+   "M>belt f=spoilage/yumako-seed": 3,
+   "M>belt f=spoilage": 2,
+   "M>belt f=yumako-mash": 2,
+   "M>belt f=nutrients": 1,
+   "M>M f=yumako-mash": 1,
+   "belt>M f=spoilage": 1
+  },
+  "spoilage": {
+   "M>belt": 5,
+   "belt>belt": 4,
+   "belt>M:nutrients-from-spoilage": 1
+  },
+  "circuits": {
+   "belt>M:nutrients-from-spoilage: nutrients=0": 1
+  },
+  "spoil_priority_arms": 0,
+  "sinks": {
+   "heating-tower": 1
+  }
+ },
+ {
+  "label": "None",
+  "path": "Gleba blueprints 1.0/Nutrients",
+  "bio": 2,
+  "ents": 30,
+  "loops": [],
+  "loop_belts": 0,
+  "belts": 16,
+  "recipes": {
+   "nutrients-from-yumako-mash": 2
+  },
+  "moves": {
+   "M>belt f=nutrients": 4,
+   "belt>M f=nutrients/yumako-mash": 2,
+   "M>belt f=spoilage": 2
+  },
+  "spoilage": {
+   "M>belt": 2
+  },
+  "circuits": {},
+  "spoil_priority_arms": 0,
+  "sinks": {}
+ },
+ {
+  "label": "V1",
+  "path": "Gleba blueprints 1.0/Nutrients",
+  "bio": 1,
+  "ents": 43,
+  "loops": [],
+  "loop_belts": 0,
+  "belts": 28,
+  "recipes": {
+   "nutrients-from-bioflux": 1,
+   "nutrients-from-spoilage": 1
+  },
+  "moves": {
+   "M>belt f=spoilage": 2,
+   "M>belt f=nutrients": 1,
+   "belt>M f=nutrients": 1,
+   "M>M f=nutrients": 1,
+   "belt>M f=bioflux": 1,
+   "belt>M f=spoilage": 1,
+   "belt>belt f=spoilage": 1
+  },
+  "spoilage": {
+   "M>belt": 2,
+   "belt>M:nutrients-from-spoilage": 1,
+   "belt>belt": 1
+  },
+  "circuits": {
+   "M>belt: nutrients=0": 2,
+   "belt>M:nutrients-from-spoilage: nutrients=0": 1,
+   "belt>belt: nutrients=0": 1
+  },
+  "spoil_priority_arms": 0,
+  "sinks": {}
+ },
+ {
+  "label": "V2",
+  "path": "Gleba blueprints 1.0/Nutrients",
+  "bio": 1,
+  "ents": 27,
+  "loops": [],
+  "loop_belts": 0,
+  "belts": 15,
+  "recipes": {
+   "nutrients-from-spoilage": 1,
+   "nutrients-from-bioflux": 1
+  },
+  "moves": {
+   "M>belt f=spoilage": 2,
+   "M>belt f=nutrients": 1,
+   "belt>M f=bioflux/nutrients": 1,
+   "belt>M f=spoilage": 1,
+   "M>M f=nutrients": 1
+  },
+  "spoilage": {
+   "M>belt": 2,
+   "belt>M:nutrients-from-spoilage": 1
+  },
+  "circuits": {
+   "M>belt: nutrients=0": 1,
+   "belt>M:nutrients-from-spoilage: nutrients=0": 1
+  },
+  "spoil_priority_arms": 0,
+  "sinks": {}
+ },
+ {
+  "label": "Example",
+  "path": "Gleba blueprints 1.0/Nutrients",
+  "bio": 11,
+  "ents": 301,
+  "loops": [],
+  "loop_belts": 0,
+  "belts": 205,
+  "recipes": {
+   "yumako-processing": 10,
+   "nutrients-from-bioflux": 1,
+   "nutrients-from-spoilage": 1
+  },
+  "moves": {
+   "belt>M f=nutrients": 11,
+   "M>belt f=yumako-mash": 10,
+   "belt>M f=yumako": 10,
+   "M>belt f=spoilage/yumako-seed": 10,
+   "belt>belt f=spoilage": 5,
+   "belt>heating-tower": 3,
+   "M>belt f=spoilage": 2,
+   "M>belt f=nutrients": 1,
+   "M>M f=nutrients": 1,
+   "belt>M f=bioflux": 1
+  },
+  "spoilage": {
+   "M>belt": 12,
+   "belt>belt": 5,
+   "belt>M:nutrients-from-spoilage": 1
+  },
+  "circuits": {
+   "M>belt: nutrients=0": 2,
+   "belt>M:nutrients-from-spoilage: nutrients=0": 1,
+   "belt>belt: nutrients=0": 1
+  },
+  "spoil_priority_arms": 0,
+  "sinks": {
+   "heating-tower": 3
+  }
+ },
+ {
+  "label": "Example",
+  "path": "Gleba blueprints 1.0/Nutrients",
+  "bio": 9,
+  "ents": 218,
+  "loops": [],
+  "loop_belts": 0,
+  "belts": 124,
+  "recipes": {
+   "pentapod-egg": 6,
+   "nutrients-from-bioflux": 3,
+   "nutrients-from-spoilage": 1
+  },
+  "moves": {
+   "M>belt f=spoilage": 9,
+   "belt>M f=pentapod-egg": 7,
+   "belt>M f=nutrients": 6,
+   "M>belt f=pentapod-egg": 6,
+   "M>belt f=nutrients": 5,
+   "belt>belt f=spoilage": 4,
+   "belt>M f=bioflux/nutrients": 3,
+   "belt>heating-tower": 3,
+   "M>M f=spoilage": 1,
+   "belt>M f=spoilage": 1
+  },
+  "spoilage": {
+   "M>belt": 9,
+   "belt>belt": 4,
+   "M>M:nutrients-from-spoilage": 1,
+   "belt>M:nutrients-from-spoilage": 1
+  },
+  "circuits": {
+   "M>belt: nutrients=0": 1,
+   "M>M:nutrients-from-spoilage: nutrients=0": 1,
+   "belt>M:nutrients-from-spoilage: nutrients=0": 1
+  },
+  "spoil_priority_arms": 0,
+  "sinks": {
+   "heating-tower": 1
+  }
+ },
+ {
+  "label": "None",
+  "path": "Gleba blueprints 1.0/Productio",
+  "bio": 2,
+  "ents": 40,
+  "loops": [],
+  "loop_belts": 0,
+  "belts": 26,
+  "recipes": {
+   "yumako-processing": 2
+  },
+  "moves": {
+   "belt>M f=nutrients": 2,
+   "M>belt f=yumako-mash": 2,
+   "belt>M f=yumako": 2,
+   "M>belt f=spoilage/yumako-seed": 2
+  },
+  "spoilage": {
+   "M>belt": 2
+  },
+  "circuits": {},
+  "spoil_priority_arms": 0,
+  "sinks": {}
+ },
+ {
+  "label": "Example",
+  "path": "Gleba blueprints 1.0/Productio",
+  "bio": 12,
+  "ents": 312,
+  "loops": [],
+  "loop_belts": 0,
+  "belts": 211,
+  "recipes": {
+   "yumako-processing": 11,
+   "nutrients-from-yumako-mash": 1,
+   "nutrients-from-spoilage": 1
+  },
+  "moves": {
+   "belt>M f=nutrients": 11,
+   "belt>M f=yumako": 11,
+   "M>belt f=spoilage/yumako-seed": 11,
+   "M>belt f=yumako-mash": 10,
+   "belt>belt f=spoilage": 4,
+   "belt>heating-tower": 3,
+   "M>M f=nutrients": 3,
+   "M>belt f=spoilage": 2,
+   "M>belt f=nutrients": 1,
+   "M>M f=yumako-mash": 1
+  },
+  "spoilage": {
+   "M>belt": 13,
+   "belt>belt": 4,
+   "belt>M:nutrients-from-spoilage": 1
+  },
+  "circuits": {
+   "belt>M:nutrients-from-spoilage: nutrients=0": 1
+  },
+  "spoil_priority_arms": 0,
+  "sinks": {
+   "heating-tower": 3
+  }
+ },
+ {
+  "label": "None",
+  "path": "Gleba blueprints 1.0/Productio",
+  "bio": 2,
+  "ents": 44,
+  "loops": [],
+  "loop_belts": 0,
+  "belts": 28,
+  "recipes": {
+   "bioflux": 2
+  },
+  "moves": {
+   "belt>M f=jelly": 2,
+   "M>belt f=spoilage": 2,
+   "belt>M f=nutrients": 2,
+   "belt>M f=yumako-mash": 2,
+   "M>belt f=bioflux": 2
+  },
+  "spoilage": {
+   "M>belt": 2
+  },
+  "circuits": {},
+  "spoil_priority_arms": 0,
+  "sinks": {}
+ },
+ {
+  "label": "None",
+  "path": "Gleba blueprints 1.0/Productio",
+  "bio": 2,
+  "ents": 40,
+  "loops": [],
+  "loop_belts": 0,
+  "belts": 26,
+  "recipes": {
+   "bioflux": 2
+  },
+  "moves": {
+   "belt>M f=nutrients": 2,
+   "M>belt f=spoilage": 2,
+   "belt>M f=jelly/yumako-mash": 2,
+   "M>belt f=bioflux": 2
+  },
+  "spoilage": {
+   "M>belt": 2
+  },
+  "circuits": {},
+  "spoil_priority_arms": 0,
+  "sinks": {}
+ },
+ {
+  "label": "None",
+  "path": "Gleba blueprints 1.0/Productio",
+  "bio": 2,
+  "ents": 35,
+  "loops": [],
+  "loop_belts": 0,
+  "belts": 19,
+  "recipes": {
+   "pentapod-egg": 2
+  },
+  "moves": {
+   "belt>M f=nutrients": 2,
+   "M>belt f=spoilage": 2,
+   "M>belt f=pentapod-egg": 2,
+   "belt>M f=pentapod-egg": 2
+  },
+  "spoilage": {
+   "M>belt": 2
+  },
+  "circuits": {},
+  "spoil_priority_arms": 0,
+  "sinks": {}
+ },
+ {
+  "label": "None",
+  "path": "Gleba blueprints 1.0/Productio",
+  "bio": 2,
+  "ents": 36,
+  "loops": [],
+  "loop_belts": 0,
+  "belts": 22,
+  "recipes": {
+   "agricultural-science-pack": 2
+  },
+  "moves": {
+   "belt>M f=bioflux/nutrients": 2,
+   "M>belt f=spoilage": 2,
+   "belt>M f=pentapod-egg": 2,
+   "M>belt f=agricultural-science-pack": 2
+  },
+  "spoilage": {
+   "M>belt": 2
+  },
+  "circuits": {},
+  "spoil_priority_arms": 0,
+  "sinks": {}
+ },
+ {
+  "label": "Example",
+  "path": "Gleba blueprints 1.0/Productio",
+  "bio": 10,
+  "ents": 265,
+  "loops": [],
+  "loop_belts": 0,
+  "belts": 161,
+  "recipes": {
+   "agricultural-science-pack": 10
+  },
+  "moves": {
+   "belt>M f=pentapod-egg": 11,
+   "belt>M f=bioflux/nutrients": 10,
+   "M>belt f=spoilage": 10,
+   "M>belt f=agricultural-science-pack": 10,
+   "belt>heating-tower": 9,
+   "belt>belt f=spoilage": 2,
+   "belt>passive-provider-chest": 2
+  },
+  "spoilage": {
+   "M>belt": 10,
+   "belt>belt": 2
+  },
+  "circuits": {
+   "belt>heating-tower: pentapod-egg<10": 9
+  },
+  "spoil_priority_arms": 0,
+  "sinks": {
+   "heating-tower": 9,
+   "passive-provider-chest": 2
+  }
+ },
+ {
+  "label": "None",
+  "path": "Gleba blueprints 1.0/Productio",
+  "bio": 2,
+  "ents": 34,
+  "loops": [],
+  "loop_belts": 0,
+  "belts": 19,
+  "recipes": {
+   "agricultural-science-pack": 2
+  },
+  "moves": {
+   "belt>M f=bioflux/nutrients": 2,
+   "M>belt f=spoilage": 2,
+   "belt>M f=pentapod-egg": 2,
+   "M>belt f=agricultural-science-pack": 2
+  },
+  "spoilage": {
+   "M>belt": 2
+  },
+  "circuits": {},
+  "spoil_priority_arms": 0,
+  "sinks": {}
+ },
+ {
+  "label": "Example",
+  "path": "Gleba blueprints 1.0/Productio",
+  "bio": 10,
+  "ents": 256,
+  "loops": [],
+  "loop_belts": 0,
+  "belts": 154,
+  "recipes": {
+   "agricultural-science-pack": 10
+  },
+  "moves": {
+   "belt>M f=bioflux/nutrients": 10,
+   "M>belt f=spoilage": 10,
+   "M>belt f=agricultural-science-pack": 10,
+   "belt>M f=pentapod-egg": 10,
+   "belt>heating-tower": 9,
+   "belt>belt f=spoilage": 2,
+   "belt>passive-provider-chest": 2
+  },
+  "spoilage": {
+   "M>belt": 10,
+   "belt>belt": 2
+  },
+  "circuits": {
+   "belt>heating-tower: pentapod-egg<10": 9
+  },
+  "spoil_priority_arms": 0,
+  "sinks": {
+   "heating-tower": 9,
+   "passive-provider-chest": 2
+  }
+ },
+ {
+  "label": "None",
+  "path": "Gleba blueprints 1.0/Productio",
+  "bio": 2,
+  "ents": 36,
+  "loops": [],
+  "loop_belts": 0,
+  "belts": 21,
+  "recipes": {
+   "biosulfur": 2
+  },
+  "moves": {
+   "belt>M f=bioflux/nutrients": 2,
+   "M>belt f=spoilage": 2,
+   "belt>M f=spoilage": 2,
+   "M>belt f=sulfur": 2
+  },
+  "spoilage": {
+   "M>belt": 2,
+   "belt>M:biosulfur": 2
+  },
+  "circuits": {},
+  "spoil_priority_arms": 0,
+  "sinks": {}
+ },
+ {
+  "label": "None",
+  "path": "Gleba blueprints 1.0/Productio",
+  "bio": 2,
+  "ents": 36,
+  "loops": [],
+  "loop_belts": 0,
+  "belts": 22,
+  "recipes": {
+   "biosulfur": 2
+  },
+  "moves": {
+   "belt>M f=bioflux/nutrients": 2,
+   "M>belt f=spoilage": 2,
+   "belt>M f=spoilage": 2,
+   "M>belt f=sulfur": 2
+  },
+  "spoilage": {
+   "M>belt": 2,
+   "belt>M:biosulfur": 2
+  },
+  "circuits": {},
+  "spoil_priority_arms": 0,
+  "sinks": {}
+ },
+ {
+  "label": "None",
+  "path": "Gleba blueprints 1.0/Productio",
+  "bio": 2,
+  "ents": 44,
+  "loops": [],
+  "loop_belts": 0,
+  "belts": 24,
+  "recipes": {
+   "rocket-fuel-from-jelly": 2
+  },
+  "moves": {
+   "M>belt f=spoilage": 2,
+   "belt>M f=bioflux/nutrients": 2,
+   "belt>M f=jelly": 2,
+   "M>belt f=rocket-fuel": 2
+  },
+  "spoilage": {
+   "M>belt": 2
+  },
+  "circuits": {},
+  "spoil_priority_arms": 0,
+  "sinks": {}
+ },
+ {
+  "label": "None",
+  "path": "Gleba blueprints 1.0/Productio",
+  "bio": 2,
+  "ents": 40,
+  "loops": [],
+  "loop_belts": 0,
+  "belts": 26,
+  "recipes": {
+   "bioplastic": 2
+  },
+  "moves": {
+   "belt>M f=bioflux/nutrients": 2,
+   "M>belt f=spoilage": 2,
+   "belt>M f=yumako-mash": 2,
+   "M>belt f=plastic-bar": 2
+  },
+  "spoilage": {
+   "M>belt": 2
+  },
+  "circuits": {},
+  "spoil_priority_arms": 0,
+  "sinks": {}
+ },
+ {
+  "label": "None",
+  "path": "Gleba blueprints 1.0/Productio",
+  "bio": 2,
+  "ents": 36,
+  "loops": [],
+  "loop_belts": 0,
+  "belts": 22,
+  "recipes": {
+   "burnt-spoilage": 2
+  },
+  "moves": {
+   "belt>M f=nutrients": 2,
+   "M>belt f=spoilage": 2,
+   "belt>M f=spoilage": 2,
+   "M>belt f=carbon": 2
+  },
+  "spoilage": {
+   "M>belt": 2,
+   "belt>M:burnt-spoilage": 2
+  },
+  "circuits": {},
+  "spoil_priority_arms": 0,
+  "sinks": {}
+ },
+ {
+  "label": "Launcher",
+  "path": "Gleba blueprints 1.0/Productio",
+  "bio": 3,
+  "ents": 71,
+  "loops": [],
+  "loop_belts": 0,
+  "belts": 45,
+  "recipes": {
+   "jellynut-processing": 1,
+   "iron-bacteria": 1,
+   "iron-bacteria-cultivation": 1
+  },
+  "moves": {
+   "M>belt f=spoilage": 3,
+   "belt>belt f=spoilage": 2,
+   "belt>M f=nutrients": 2,
+   "M>belt f=iron-ore": 1,
+   "belt>M f=bioflux/nutrients": 1,
+   "belt>M f=jellynut": 1,
+   "M>M f=iron-bacteria": 1,
+   "M>heating-tower f=jellynut-seed": 1,
+   "belt>M f=jelly": 1,
+   "M>belt f=jelly": 1
+  },
+  "spoilage": {
+   "M>belt": 3,
+   "belt>belt": 2
+  },
+  "circuits": {
+   "belt>M:jellynut-processing: iron-ore=0": 1
+  },
+  "spoil_priority_arms": 0,
+  "sinks": {
+   "heating-tower": 1
+  }
+ },
+ {
+  "label": "None",
+  "path": "Gleba blueprints 1.0/Productio",
+  "bio": 2,
+  "ents": 30,
+  "loops": [],
+  "loop_belts": 0,
+  "belts": 16,
+  "recipes": {
+   "iron-bacteria-cultivation": 2
+  },
+  "moves": {
+   "belt>M f=bioflux/nutrients": 2,
+   "M>belt f=spoilage": 2,
+   "M>belt f=iron-bacteria/iron-ore": 2,
+   "belt>M f=iron-bacteria": 2
+  },
+  "spoilage": {
+   "M>belt": 2
+  },
+  "circuits": {},
+  "spoil_priority_arms": 0,
+  "sinks": {}
+ },
+ {
+  "label": "Example",
+  "path": "Gleba blueprints 1.0/Productio",
+  "bio": 5,
+  "ents": 133,
+  "loops": [],
+  "loop_belts": 0,
+  "belts": 74,
+  "recipes": {
+   "iron-bacteria-cultivation": 3,
+   "jellynut-processing": 1,
+   "iron-bacteria": 1
+  },
+  "moves": {
+   "M>belt f=spoilage": 5,
+   "belt>steel-chest": 5,
+   "steel-chest>belt f=iron-ore": 5,
+   "belt>M f=bioflux/nutrients": 3,
+   "M>belt f=iron-bacteria/iron-ore": 3,
+   "belt>M f=iron-bacteria": 3,
+   "belt>heating-tower f=spoilage": 2,
+   "belt>belt f=spoilage": 2,
+   "belt>M f=nutrients": 2,
+   "M>belt f=iron-ore": 1
+  },
+  "spoilage": {
+   "M>belt": 5,
+   "belt>heating-tower": 2,
+   "belt>belt": 2
+  },
+  "circuits": {
+   "belt>M:jellynut-processing: iron-ore=0": 1
+  },
+  "spoil_priority_arms": 0,
+  "sinks": {
+   "heating-tower": 2,
+   "steel-chest": 5
+  }
+ },
+ {
+  "label": "Launcher",
+  "path": "Gleba blueprints 1.0/Productio",
+  "bio": 3,
+  "ents": 71,
+  "loops": [],
+  "loop_belts": 0,
+  "belts": 45,
+  "recipes": {
+   "yumako-processing": 1,
+   "copper-bacteria": 1,
+   "copper-bacteria-cultivation": 1
+  },
+  "moves": {
+   "M>belt f=spoilage": 3,
+   "belt>belt f=spoilage": 2,
+   "belt>M f=nutrients": 2,
+   "M>belt f=copper-ore": 1,
+   "belt>M f=bioflux/nutrients": 1,
+   "belt>M f=yumako": 1,
+   "M>M f=copper-bacteria": 1,
+   "M>heating-tower f=yumako-seed": 1,
+   "M>belt f=yumako-mash": 1,
+   "belt>M f=yumako-mash": 1
+  },
+  "spoilage": {
+   "M>belt": 3,
+   "belt>belt": 2
+  },
+  "circuits": {
+   "belt>M:yumako-processing: copper-ore=0": 1
+  },
+  "spoil_priority_arms": 0,
+  "sinks": {
+   "heating-tower": 1
+  }
+ },
+ {
+  "label": "Example",
+  "path": "Gleba blueprints 1.0/Productio",
+  "bio": 5,
+  "ents": 133,
+  "loops": [],
+  "loop_belts": 0,
+  "belts": 74,
+  "recipes": {
+   "copper-bacteria-cultivation": 3,
+   "yumako-processing": 1,
+   "copper-bacteria": 1
+  },
+  "moves": {
+   "M>belt f=spoilage": 5,
+   "belt>steel-chest": 5,
+   "steel-chest>belt f=copper-ore": 5,
+   "belt>M f=bioflux/nutrients": 3,
+   "M>belt f=copper-bacteria/copper-ore": 3,
+   "belt>M f=copper-bacteria": 3,
+   "belt>heating-tower f=spoilage": 2,
+   "belt>belt f=spoilage": 2,
+   "belt>M f=nutrients": 2,
+   "belt>M f=yumako": 1
+  },
+  "spoilage": {
+   "M>belt": 5,
+   "belt>heating-tower": 2,
+   "belt>belt": 2
+  },
+  "circuits": {
+   "belt>M:yumako-processing: copper-ore=0": 1
+  },
+  "spoil_priority_arms": 0,
+  "sinks": {
+   "heating-tower": 2,
+   "steel-chest": 5
+  }
+ },
+ {
+  "label": "Example",
+  "path": "Gleba blueprints 1.0/Productio",
+  "bio": 4,
+  "ents": 79,
+  "loops": [],
+  "loop_belts": 0,
+  "belts": 54,
+  "recipes": {
+   "yumako-processing": 4
+  },
+  "moves": {
+   "belt>M f=nutrients": 4,
+   "M>belt f=yumako-mash": 4,
+   "belt>M f=yumako": 4,
+   "M>belt f=spoilage/yumako-seed": 4
+  },
+  "spoilage": {
+   "M>belt": 4
+  },
+  "circuits": {},
+  "spoil_priority_arms": 0,
+  "sinks": {}
+ },
+ {
+  "label": "Spoilage to carbon energy upwa",
+  "path": "Gleba blueprints 1.0/Not reall",
+  "bio": 5,
+  "ents": 121,
+  "loops": [],
+  "loop_belts": 0,
+  "belts": 91,
+  "recipes": {
+   "burnt-spoilage": 4,
+   "nutrients-from-spoilage": 2
+  },
+  "moves": {
+   "belt>M f=spoilage": 8,
+   "M>belt f=carbon/spoilage": 5,
+   "M>M f=nutrients": 5,
+   "M>belt f=spoilage": 1
+  },
+  "spoilage": {
+   "M>belt": 6,
+   "belt>M:burnt-spoilage": 5,
+   "belt>M:nutrients-from-spoilage": 3
+  },
+  "circuits": {
+   "belt>M:burnt-spoilage: spoilage<11": 4,
+   "M>M:burnt-spoilage: nutrients=0": 4,
+   "belt>M:nutrients-from-spoilage: spoilage<11": 1,
+   "belt>M:nutrients-from-spoilage: spoilage=0": 1
+  },
+  "spoil_priority_arms": 0,
+  "sinks": {}
+ },
+ {
+  "label": "SR-latch example",
+  "path": "Gleba blueprints 1.0/Not reall",
+  "bio": 5,
+  "ents": 137,
+  "loops": [],
+  "loop_belts": 0,
+  "belts": 92,
+  "recipes": {
+   "yumako-processing": 4,
+   "nutrients-from-yumako-mash": 2
+  },
+  "moves": {
+   "M>belt f=spoilage/yumako-seed": 4,
+   "M>belt f=yumako-mash": 3,
+   "belt>M f=nutrients/yumako": 3,
+   "M>belt f=spoilage": 2,
+   "M>M": 2,
+   "belt>belt f=spoilage": 2,
+   "M>belt f=nutrients": 2,
+   "belt>M f=nutrients": 2,
+   "belt>M f=yumako": 1,
+   "belt>steel-chest f=nutrients": 1
+  },
+  "spoilage": {
+   "M>belt": 6,
+   "belt>belt": 2,
+   "steel-chest>belt": 1,
+   "belt>heating-tower": 1
+  },
+  "circuits": {
+   "belt>steel-chest: signal-output=0": 1,
+   "steel-chest>belt: signal-output>0": 1
+  },
+  "spoil_priority_arms": 1,
+  "sinks": {
+   "heating-tower": 1,
+   "steel-chest": 1
+  }
+ },
+ {
+  "label": "SR latch x2 example",
+  "path": "Gleba blueprints 1.0/Not reall",
+  "bio": 4,
+  "ents": 164,
+  "loops": [],
+  "loop_belts": 0,
+  "belts": 106,
+  "recipes": {
+   "yumako-processing": 3,
+   "nutrients-from-spoilage": 1,
+   "nutrients-from-yumako-mash": 1
+  },
+  "moves": {
+   "belt>belt f=spoilage": 4,
+   "belt>M f=yumako": 3,
+   "M>belt f=spoilage/yumako-seed": 3,
+   "M>M f=nutrients": 3,
+   "belt>M f=nutrients": 3,
+   "steel-chest>belt f=spoilage": 2,
+   "M>belt f=spoilage": 2,
+   "M>belt f=yumako-mash": 2,
+   "belt>belt f=spoilage/yumako-seed": 1,
+   "belt>heating-tower": 1
+  },
+  "spoilage": {
+   "M>belt": 5,
+   "belt>belt": 5,
+   "steel-chest>belt": 2,
+   "belt>M:nutrients-from-spoilage": 1
+  },
+  "circuits": {
+   "belt>steel-chest: signal-output=0": 2,
+   "steel-chest>belt: signal-output>0": 2,
+   "belt>M:nutrients-from-spoilage: nutrients=0": 1
+  },
+  "spoil_priority_arms": 2,
+  "sinks": {
+   "heating-tower": 1,
+   "steel-chest": 2
+  }
+ },
+ {
+  "label": "Example",
+  "path": "Gleba blueprints 1.0",
+  "bio": 33,
+  "ents": 2244,
+  "loops": [
+   61
+  ],
+  "loop_belts": 61,
+  "belts": 1686,
+  "recipes": {
+   "pentapod-egg": 10,
+   "yumako-processing": 7,
+   "nutrients-from-spoilage": 5,
+   "agricultural-science-pack": 4,
+   "bioflux": 4,
+   "nutrients-from-bioflux": 3
+  },
+  "moves": {
+   "belt>heating-tower": 127,
+   "M>belt f=spoilage": 29,
+   "belt>M f=nutrients": 23,
+   "belt>belt f=spoilage": 18,
+   "belt>M f=pentapod-egg": 16,
+   "loop>recycler": 12,
+   "M>M f=nutrients": 11,
+   "M>belt f=pentapod-egg": 10,
+   "M>belt f=nutrients": 7,
+   "belt>M f=bioflux/nutrients": 7
+  },
+  "spoilage": {
+   "M>belt": 38,
+   "belt>belt": 20,
+   "belt>M:nutrients-from-spoilage": 5,
+   "M>M:nutrients-from-spoilage": 1
+  },
+  "circuits": {
+   "belt>M:nutrients-from-spoilage: nutrients=0": 5,
+   "belt>heating-tower: pentapod-egg<10": 4,
+   "M>belt: nutrients=0": 2,
+   "M>M:nutrients-from-spoilage: nutrients=0": 1
+  },
+  "spoil_priority_arms": 0,
+  "sinks": {
+   "heating-tower": 63,
+   "recycler": 12,
+   "passive-provider-chest": 1
+  }
+ },
+ {
+  "label": "Mid Game [item=spoilage,qualit",
+  "path": "Spoilage Quality",
+  "bio": 13,
+  "ents": 369,
+  "loops": [
+   27,
+   27,
+   17
+  ],
+  "loop_belts": 71,
+  "belts": 247,
+  "recipes": {
+   "nutrients-from-spoilage": 9,
+   "nutrients-from-bioflux": 1,
+   "bioflux": 1,
+   "jellynut-processing": 1,
+   "yumako-processing": 1
+  },
+  "moves": {
+   "loop>M f=nutrients": 12,
+   "belt>recycler": 8,
+   "M>belt": 6,
+   "belt>M f=spoilage": 6,
+   "belt>buffer-chest": 4,
+   "M>belt f=nutrients": 3,
+   "belt>M": 3,
+   "M>belt f=spoilage": 3,
+   "M>M f=yumako-mash": 2,
+   "loop>loop f=nutrients": 1
+  },
+  "spoilage": {
+   "belt>M:nutrients-from-spoilage": 6,
+   "M>belt": 5,
+   "bulk-inserter>bulk-inserter": 1,
+   "M>loop": 1
+  },
+  "circuits": {
+   "belt>buffer-chest: spoilage<2000": 3,
+   "belt>M:nutrients-from-spoilage: spoilage<2000": 3,
+   "loop>loop: nutrients>50": 1,
+   "loop>belt: nutrients>50": 1,
+   "M>loop: nutrients<120": 1,
+   "M>M:nutrients-from-bioflux: bioflux<40": 1,
+   "requester-chest>loop: nutrients<30": 1,
+   "M>loop: jelly<20": 1
+  },
+  "spoil_priority_arms": 0,
+  "sinks": {
+   "recycler": 4
+  }
+ },
+ {
+  "label": "Mid Game  [item=spoilage,quali",
+  "path": "Spoilage Quality",
+  "bio": 16,
+  "ents": 599,
+  "loops": [
+   41,
+   31,
+   20
+  ],
+  "loop_belts": 92,
+  "belts": 392,
+  "recipes": {
+   "nutrients-from-spoilage": 13,
+   "nutrients-from-bioflux": 1,
+   "bioflux": 1,
+   "yumako-processing": 1,
+   "jellynut-processing": 1
+  },
+  "moves": {
+   "belt>recycler": 34,
+   "loop>M f=nutrients": 16,
+   "M>belt f=nutrients": 14,
+   "M>loop f=spoilage": 9,
+   "belt>M f=spoilage": 8,
+   "M>belt f=spoilage": 6,
+   "belt>buffer-chest": 4,
+   "belt>M": 4,
+   "belt>belt": 2,
+   "belt>loop f=nutrients": 2
+  },
+  "spoilage": {
+   "M>loop": 9,
+   "M>belt": 8,
+   "belt>M:nutrients-from-spoilage": 8,
+   "steel-chest>loop": 2,
+   "belt>belt": 1
+  },
+  "circuits": {
+   "belt>M:nutrients-from-spoilage: spoilage<2000": 4,
+   "belt>buffer-chest: spoilage<2000": 3,
+   "belt>belt: spoilage<2000": 2,
+   "M>belt: spoilage<2000": 2,
+   "belt>loop: signal-check=1": 2,
+   "loop>belt: nutrients>50": 2,
+   "M>belt: nutrients>50": 2,
+   "loop>M:nutrients-from-spoilage: nutrients<5": 1
+  },
+  "spoil_priority_arms": 2,
+  "sinks": {
+   "heating-tower": 1,
+   "recycler": 19,
+   "steel-chest": 2
+  }
+ },
+ {
+  "label": "Late Game [item=spoilage,quali",
+  "path": "Spoilage Quality",
+  "bio": 4,
+  "ents": 368,
+  "loops": [
+   31,
+   7
+  ],
+  "loop_belts": 38,
+  "belts": 255,
+  "recipes": {
+   "nutrients-from-bioflux": 1,
+   "bioflux": 1,
+   "yumako-processing": 1,
+   "jellynut-processing": 1
+  },
+  "moves": {
+   "belt>recycler": 28,
+   "belt>buffer-chest": 4,
+   "loop>M f=nutrients": 4,
+   "M>loop f=spoilage": 2,
+   "M>belt f=nutrients": 2,
+   "steel-chest>loop f=spoilage": 2,
+   "M>loop f=nutrients": 1,
+   "requester-chest>loop f=nutrients/spoilage": 1,
+   "M>M f=bioflux": 1,
+   "steel-chest>M f=yumako-mash": 1
+  },
+  "spoilage": {
+   "M>loop": 2,
+   "steel-chest>loop": 2,
+   "M>belt": 2,
+   "requester-chest>loop": 1
+  },
+  "circuits": {
+   "belt>buffer-chest: spoilage<2000": 3,
+   "M>belt: nutrients>50": 2,
+   "M>loop: nutrients<350": 1,
+   "loop>M:nutrients-from-bioflux: nutrients<50": 1,
+   "requester-chest>loop: nutrients<30": 1,
+   "M>M:nutrients-from-bioflux: bioflux<35": 1
+  },
+  "spoil_priority_arms": 2,
+  "sinks": {
+   "recycler": 16,
+   "steel-chest": 2
+  }
+ },
+ {
+  "label": "Late Game [item=spoilage,quali",
+  "path": "Spoilage Quality",
+  "bio": 14,
+  "ents": 577,
+  "loops": [
+   35,
+   31,
+   20
+  ],
+  "loop_belts": 86,
+  "belts": 381,
+  "recipes": {
+   "nutrients-from-spoilage": 11,
+   "nutrients-from-bioflux": 1,
+   "bioflux": 1,
+   "yumako-processing": 1,
+   "jellynut-processing": 1
+  },
+  "moves": {
+   "belt>recycler": 34,
+   "loop>M f=nutrients": 14,
+   "M>belt f=nutrients": 12,
+   "M>loop f=spoilage": 7,
+   "M>belt f=spoilage": 6,
+   "belt>M f=spoilage": 6,
+   "belt>buffer-chest": 4,
+   "belt>M": 4,
+   "belt>belt": 2,
+   "loop>belt f=nutrients": 2
+  },
+  "spoilage": {
+   "M>belt": 8,
+   "M>loop": 7,
+   "belt>M:nutrients-from-spoilage": 6,
+   "steel-chest>loop": 2,
+   "belt>belt": 1
+  },
+  "circuits": {
+   "belt>M:nutrients-from-spoilage: spoilage<2000": 4,
+   "belt>buffer-chest: spoilage<2000": 3,
+   "belt>belt: spoilage<2000": 2,
+   "M>belt: spoilage<2000": 2,
+   "loop>belt: nutrients>50": 2,
+   "M>belt: nutrients>50": 2,
+   "belt>loop: signal-check=1": 1,
+   "loop>M:nutrients-from-spoilage: nutrients<5": 1
+  },
+  "spoil_priority_arms": 2,
+  "sinks": {
+   "heating-tower": 1,
+   "recycler": 19,
+   "steel-chest": 2
+  }
+ },
+ {
+  "label": "[item=carbon-fiber,quality=leg",
+  "path": "",
+  "bio": 103,
+  "ents": 4423,
+  "loops": [
+   1054,
+   88,
+   55,
+   55,
+   46
+  ],
+  "loop_belts": 1598,
+  "belts": 2706,
+  "recipes": {
+   "toolbelt-equipment": 42,
+   "yumako-processing": 22,
+   "carbon-fiber": 20,
+   "burnt-spoilage": 16,
+   "jellynut-processing": 14,
+   "bioflux": 11
+  },
+  "moves": {
+   "loop>M f=nutrients": 94,
+   "M>loop f=spoilage": 64,
+   "M>belt f=toolbelt-equipment": 42,
+   "belt>heating-tower": 40,
+   "belt>M f=carbon-fiber": 36,
+   "belt>M f=advanced-circuit": 36,
+   "M>M f=yumako-mash": 31,
+   "M>M f=jelly": 26,
+   "M>loop f=spoilage/yumako-seed": 22,
+   "loop>M f=yumako": 20
+  },
+  "spoilage": {
+   "M>loop": 106,
+   "belt>heating-tower": 20,
+   "belt>M:burnt-spoilage": 16,
+   "requester-chest>loop": 7,
+   "loop>belt": 2
+  },
+  "circuits": {
+   "belt>heating-tower: signal-A<50": 20,
+   "belt>heating-tower: signal-T<650": 19,
+   "requester-chest>loop: nutrients<30": 8,
+   "M>belt: yumako-mash<500": 8,
+   "belt>loop: yumako-mash<600": 8,
+   "belt>buffer-chest: signal-check=1": 7,
+   "M>M:nutrients-from-bioflux: bioflux<40": 6,
+   "M>loop: nutrients<100": 3
+  },
+  "spoil_priority_arms": 0,
+  "sinks": {
+   "heating-tower": 20,
+   "recycler": 12,
+   "steel-chest": 16,
+   "passive-provider-chest": 1,
+   "active-provider-chest": 2,
+   "storage-chest": 9
+  }
+ },
+ {
+  "label": "Fruit Processor",
+  "path": "Gleba",
+  "bio": 9,
+  "ents": 364,
+  "loops": [
+   84,
+   44,
+   25
+  ],
+  "loop_belts": 153,
+  "belts": 237,
+  "recipes": {
+   "yumako-processing": 5,
+   "jellynut-processing": 3,
+   "artificial-jellynut-soil": 1,
+   "nutrients-from-spoilage": 1,
+   "nutrients-from-yumako-mash": 1,
+   "artificial-yumako-soil": 1
+  },
+  "moves": {
+   "loop>M f=nutrients": 11,
+   "M>belt f=yumako-mash": 6,
+   "M>belt": 6,
+   "loop>M f=yumako": 5,
+   "belt>heating-tower f=jelly/spoilage": 5,
+   "belt>heating-tower f=spoilage/yumako-mash": 5,
+   "M>loop f=spoilage/yumako-seed": 4,
+   "M>loop f=jellynut-seed/spoilage": 3,
+   "loop>M f=jellynut": 3,
+   "iron-chest>M f=landfill": 2
+  },
+  "spoilage": {
+   "belt>heating-tower": 12,
+   "M>loop": 11,
+   "loop>heating-tower": 2,
+   "M>belt": 1,
+   "belt>iron-chest": 1
+  },
+  "circuits": {
+   "loop>M:artificial-jellynut-soil: landfill≥5": 1,
+   "M>belt: yumako>0": 1,
+   "belt>loop: yumako-seed<50": 1,
+   "iron-chest>M:nutrients-from-spoilage: yumako>0": 1,
+   "loop>M:artificial-yumako-soil: landfill≥5": 1
+  },
+  "spoil_priority_arms": 0,
+  "sinks": {
+   "heating-tower": 4,
+   "iron-chest": 8
+  }
+ },
+ {
+  "label": "AgriScience (360/min)",
+  "path": "Gleba",
+  "bio": 38,
+  "ents": 685,
+  "loops": [
+   53,
+   42
+  ],
+  "loop_belts": 95,
+  "belts": 340,
+  "recipes": {
+   "pentapod-egg": 20,
+   "agricultural-science-pack": 8,
+   "bioflux": 6,
+   "nutrients-from-bioflux": 4,
+   "rocket-part": 2
+  },
+  "moves": {
+   "belt>M f=pentapod-egg": 28,
+   "M>belt f=pentapod-egg/spoilage": 20,
+   "belt>M f=nutrients": 20,
+   "M>belt f=nutrients/spoilage": 16,
+   "belt>heating-tower f=spoilage": 14,
+   "loop>M f=bioflux/nutrients": 12,
+   "loop>heating-tower f=spoilage": 10,
+   "M>belt f=agricultural-science-pack/spoilage": 8,
+   "belt>M f=jelly": 6,
+   "belt>M f=yumako-mash": 6
+  },
+  "spoilage": {
+   "M>belt": 44,
+   "belt>heating-tower": 14,
+   "loop>heating-tower": 10,
+   "M>loop": 10,
+   "M>heating-tower": 6
+  },
+  "circuits": {
+   "belt>heating-tower: pentapod-egg<0": 2,
+   "belt>belt: nutrients<100": 1
+  },
+  "spoil_priority_arms": 4,
+  "sinks": {
+   "heating-tower": 8,
+   "steel-chest": 6
+  }
+ },
+ {
+  "label": "BioForge",
+  "path": "Gleba",
+  "bio": 21,
+  "ents": 1100,
+  "loops": [
+   55,
+   44
+  ],
+  "loop_belts": 99,
+  "belts": 678,
+  "recipes": {
+   "copper-bacteria-cultivation": 6,
+   "bioflux": 4,
+   "iron-bacteria-cultivation": 4,
+   "rocket-fuel-from-jelly": 2,
+   "bioplastic": 1,
+   "iron-bacteria": 1
+  },
+  "moves": {
+   "steel-furnace>belt f=copper-plate": 24,
+   "belt>steel-furnace f=copper-ore/jelly/spoilage/yumako-mash": 24,
+   "loop>M f=nutrients": 20,
+   "M>loop f=spoilage": 20,
+   "steel-furnace>belt f=iron-plate": 16,
+   "belt>steel-furnace f=iron-ore/jelly/spoilage/yumako-mash": 16,
+   "loop>M f=bioflux": 14,
+   "belt>M f=jelly": 8,
+   "steel-furnace>belt f=steel-plate": 8,
+   "belt>steel-furnace f=jelly/spoilage/yumako-mash": 8
+  },
+  "spoilage": {
+   "belt>steel-furnace": 48,
+   "M>loop": 20,
+   "belt>heating-tower": 5,
+   "loop>M:biosulfur": 2,
+   "M>belt": 1
+  },
+  "circuits": {},
+  "spoil_priority_arms": 0,
+  "sinks": {
+   "heating-tower": 2,
+   "iron-chest": 8
+  }
+ },
+ {
+  "label": "Legendary Bioflux",
+  "path": "",
+  "bio": 36,
+  "ents": 6460,
+  "loops": [
+   152,
+   39
+  ],
+  "loop_belts": 191,
+  "belts": 4912,
+  "recipes": {
+   "bioflux": 17,
+   "yumako-processing": 9,
+   "jellynut-processing": 9,
+   "nutrients-from-bioflux": 1,
+   "nutrients-from-spoilage": 1
+  },
+  "moves": {
+   "belt>recycler": 604,
+   "loop>M f=nutrients": 36,
+   "M>M f=yumako-mash": 33,
+   "M>belt f=bioflux": 24,
+   "belt>M f=yumako": 17,
+   "M>M f=jelly": 17,
+   "M>belt f=spoilage": 16,
+   "infinity-chest>belt": 9,
+   "belt>M f=jellynut": 9,
+   "M>belt f=jellynut-seed/spoilage": 8
+  },
+  "spoilage": {
+   "M>belt": 32,
+   "M>loop": 4,
+   "loop>belt": 1,
+   "requester-chest>M:nutrients-from-spoilage": 1
+  },
+  "circuits": {
+   "M>loop: nutrients<80": 3,
+   "M>belt: nutrients<100": 1,
+   "loop>belt: nutrients<80": 1,
+   "requester-chest>M:nutrients-from-spoilage: nutrients<80": 1
+  },
+  "spoil_priority_arms": 0,
+  "sinks": {
+   "recycler": 616
+  }
+ },
+ {
+  "label": "生物结晶蓝图",
+  "path": "",
+  "bio": 4,
+  "ents": 151,
+  "loops": [
+   42
+  ],
+  "loop_belts": 42,
+  "belts": 91,
+  "recipes": {
+   "nutrients-from-bioflux": 1,
+   "yumako-processing": 1,
+   "bioflux": 1,
+   "jellynut-processing": 1
+  },
+  "moves": {
+   "belt>M": 6,
+   "M>M": 5,
+   "M>belt f=spoilage": 4,
+   "M>belt f=bioflux": 3,
+   "belt>belt f=spoilage": 2,
+   "belt>heating-tower f=spoilage": 2,
+   "passive-provider-chest>heating-tower f=yumako-seed": 1,
+   "belt>passive-provider-chest": 1,
+   "M>belt f=nutrients": 1,
+   "M>belt f=yumako-seed": 1
+  },
+  "spoilage": {
+   "M>belt": 4,
+   "belt>belt": 2,
+   "belt>heating-tower": 2
+  },
+  "circuits": {
+   "M>belt: signal-deny<2": 3,
+   "M>M:bioflux: pentapod-egg≠0": 2,
+   "passive-provider-chest>heating-tower: yumako-seed>1000": 1,
+   "passive-provider-chest>heating-tower: jellynut-seed>1000": 1
+  },
+  "spoil_priority_arms": 7,
+  "sinks": {
+   "heating-tower": 2,
+   "passive-provider-chest": 2
+  }
+ },
+ {
+  "label": "14.4k/m",
+  "path": "",
+  "bio": 17,
+  "ents": 622,
+  "loops": [],
+  "loop_belts": 0,
+  "belts": 235,
+  "recipes": {
+   "rocket-part": 8,
+   "pentapod-egg": 6,
+   "nutrients-from-bioflux": 4,
+   "agricultural-science-pack": 4,
+   "yumako-processing": 1,
+   "bioflux": 1
+  },
+  "moves": {
+   "belt>M": 27,
+   "M>belt f=spoilage": 17,
+   "steel-chest>M": 16,
+   "M>steel-chest f=spoilage": 12,
+   "requester-chest>M": 9,
+   "M>recycler f=agricultural-science-pack": 8,
+   "M>recycler f=spoilage": 8,
+   "steel-chest>M f=agricultural-science-pack": 8,
+   "steel-chest>recycler f=spoilage": 8,
+   "belt>steel-chest f=agricultural-science-pack": 7
+  },
+  "spoilage": {
+   "M>belt": 17,
+   "M>steel-chest": 12,
+   "M>recycler": 8,
+   "steel-chest>recycler": 8,
+   "steel-chest>steel-chest": 7
+  },
+  "circuits": {
+   "steel-chest>M:pentapod-egg: pentapod-egg≠0": 12,
+   "M>steel-chest: nutrients<30": 12,
+   "M>recycler: agricultural-science-pack=0": 8,
+   "belt>M:agricultural-science-pack: signal-deny<2": 8,
+   "belt>M:pentapod-egg: signal-deny=0": 6,
+   "M>belt: signal-deny<2": 3,
+   "belt>M:nutrients-from-bioflux: bioflux<10": 3,
+   "M>M:bioflux: pentapod-egg≠0": 2
+  },
+  "spoil_priority_arms": 18,
+  "sinks": {
+   "heating-tower": 2,
+   "recycler": 4,
+   "steel-chest": 26,
+   "passive-provider-chest": 3
+  }
+ },
+ {
+  "label": "草星黑盒蓝图",
+  "path": "",
+  "bio": 103,
+  "ents": 13952,
+  "loops": [
+   25,
+   25,
+   25,
+   25,
+   20
+  ],
+  "loop_belts": 154,
+  "belts": 6360,
+  "recipes": {
+   "yumako-processing": 17,
+   "copper-bacteria-cultivation": 16,
+   "iron-bacteria-cultivation": 16,
+   "bioflux": 13,
+   "pentapod-egg": 13,
+   "jellynut-processing": 9
+  },
+  "moves": {
+   "belt>M": 320,
+   "belt>heating-tower": 239,
+   "belt>electric-furnace": 106,
+   "electric-furnace>belt": 106,
+   "M>belt": 101,
+   "M>belt f=spoilage": 47,
+   "M>M": 27,
+   "belt>passive-provider-chest": 24,
+   "belt>belt f=spoilage": 21,
+   "requester-chest>belt": 20
+  },
+  "spoilage": {
+   "M>belt": 47,
+   "belt>belt": 21,
+   "belt>heating-tower": 6,
+   "passive-provider-chest>heating-tower": 3,
+   "M>loop": 3
+  },
+  "circuits": {
+   "M>belt: nutrients>40": 15,
+   "belt>M:agricultural-science-pack: agricultural-science-pack<10000": 14,
+   "belt>heating-tower: spoilage>4000": 5,
+   "passive-provider-chest>heating-tower: yumako-seed>400": 4,
+   "passive-provider-chest>heating-tower: jellynut-seed>400": 4,
+   "M>loop: nutrients<60": 3,
+   "belt>heating-tower: spoilage>2000": 3,
+   "loop>belt: copper-bacteria>20": 2
+  },
+  "spoil_priority_arms": 3,
+  "sinks": {
+   "heating-tower": 52,
+   "recycler": 4,
+   "passive-provider-chest": 52,
+   "active-provider-chest": 1,
+   "storage-chest": 95
+  }
+ }
+]

@@ -1,0 +1,23 @@
+{
+  "task": "用烧煤矿机给石炉供矿，自动产出 20 块铁板，铁矿不能手动投入",
+  "checks": [
+    {
+      "kind": "supplies",
+      "name": "burner-mining-drill",
+      "item": "iron-ore",
+      "target": "stone-furnace"
+    },
+    {
+      "kind": "production",
+      "name": "stone-furnace",
+      "item": "iron-plate",
+      "count": 20
+    },
+    {
+      "kind": "max_manual_insert",
+      "name": "stone-furnace",
+      "item": "iron-ore",
+      "count": 0
+    }
+  ]
+}

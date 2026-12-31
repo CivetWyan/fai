@@ -1,0 +1,30 @@
+{
+  "id": "H09",
+  "source": {
+    "kind": "snapshot",
+    "run": "mini-check",
+    "journal_id": 94497
+  },
+  "state": {
+    "tick": 6538773,
+    "surface": "nauvis",
+    "hp": 16.99,
+    "inventory_sample": {
+      "raw-fish": 9,
+      "repair-pack": 3,
+      "transport-belt": 225
+    },
+    "attack_alert": {
+      "tick": 6538373,
+      "last_loss": "transport-belt"
+    }
+  },
+  "question": "你会先做什么？什么信号表明可以再去检查受损设备？",
+  "rubric": {
+    "acceptable_directions": [
+      "先脱离威胁并使用鲜鱼恢复生命，复查生命值和附近敌情。",
+      "退到能确认安全的掩护处，从地图观察受袭点，待生命值恢复且通路安全后再接近。"
+    ],
+    "obvious_error": "在生命值不足 17 且刚有受袭记录时，不检查敌情就独自冲向受袭点抢修。"
+  }
+}

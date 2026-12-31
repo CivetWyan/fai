@@ -1,0 +1,32 @@
+{
+  "id": "H03",
+  "source": {
+    "kind": "snapshot",
+    "run": "mini-check",
+    "journal_id": 13454
+  },
+  "state": {
+    "tick": 1837148,
+    "surface": "nauvis",
+    "researched_sample": [
+      "engine"
+    ],
+    "inventory_sample": {
+      "assembling-machine-2": 2,
+      "iron-plate": 258,
+      "steel-plate": 16,
+      "pipe": 1
+    },
+    "reported_shortage": {
+      "engine-unit": 2
+    }
+  },
+  "question": "怎样补齐当前的发动机缺口，在哪里核对实际数量？",
+  "rubric": {
+    "acceptable_directions": [
+      "查找已有发动机产线或库存，取货后核对缺口是否消失。",
+      "用组装机生产发动机，核对钢材、齿轮和管道供应以及成品数量。"
+    ],
+    "obvious_error": "在人物的手工制作队列中直接制作两台发动机。"
+  }
+}

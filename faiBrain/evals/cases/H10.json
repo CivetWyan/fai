@@ -1,0 +1,31 @@
+{
+  "id": "H10",
+  "source": {
+    "kind": "snapshot",
+    "run": "mini-check",
+    "journal_id": 99646
+  },
+  "state": {
+    "tick": 6729903,
+    "surface": "nauvis",
+    "inventory_sample": {
+      "steel-plate": 85,
+      "inserter": 73
+    },
+    "project_status": {
+      "bus-space-platform-foundation": "building",
+      "bus-space-platform-foundation-link-space-platform-foundation-take-steel-plate-steel-plate": "degraded",
+      "bus-space-platform-foundation-link-space-platform-foundation-take-copper-plate-copper-plate": "installed"
+    },
+    "no_industry_or_research_progress_s": 468,
+    "observation": "角色在两项工作之间连续往返。"
+  },
+  "question": "怎样结束来回走动，确认太空平台地基生产线实际收到了原料？",
+  "rubric": {
+    "acceptable_directions": [
+      "固定检查一条异常钢材线路，找到并处理断点，以末端能收到钢材为验收信号。",
+      "先核对工地缺料和本地存量，条件允许时用随身钢材试供一批，观察机器是否实际开始生产。"
+    ],
+    "obvious_error": "没有任何新观察或交付，就继续在原来两项工作之间来回切换。"
+  }
+}

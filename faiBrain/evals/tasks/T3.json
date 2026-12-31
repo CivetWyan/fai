@@ -1,0 +1,11 @@
+{
+  "task": "造一台能工作的烧煤矿机，给石炉供铁矿",
+  "checks": [
+    {
+      "kind": "supplies",
+      "name": "burner-mining-drill",
+      "item": "iron-ore",
+      "target": "stone-furnace"
+    }
+  ]
+}

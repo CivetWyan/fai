@@ -1,0 +1,10 @@
+{
+  "task": "准备 5 座石炉",
+  "checks": [
+    {
+      "kind": "has_item",
+      "name": "stone-furnace",
+      "count": 5
+    }
+  ]
+}

@@ -1,0 +1,625 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 视野验证</title>
+<style>
+:root {
+  --bg: #f6f5f2; --panel: #ffffff; --ink: #1d1d1b; --muted: #6b6a66; --line: #e2e0da;
+  --accent: #c2611f; --ok: #2f7d4f; --bad: #b3362b; --warn: #a77a10;
+  --unseen-a: #d9d6cf; --unseen-b: #cbc7be; --gridline: rgba(0,0,0,.10);
+  --label: #1d1d1b; --label-bg: rgba(255,255,255,.78);
+  --live-free: #a9c48a; --live-block: #4b4842; --live-water: #3f7fb5; --live-bld: #d0782e; --mem-bld: #c9a27a;
+  --mem-free: #efe3bf; --mem-block: #a39d90; --mem-water: #b3c7d6; --charted: #a7a49d; --charted-b: #96938b; --fog: #121210;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #161614; --panel: #1f1f1d; --ink: #ecebe6; --muted: #9c9a93; --line: #33322f;
+    --accent: #e2884a; --ok: #5cbf86; --bad: #e0675b; --warn: #d6a842;
+    --unseen-a: #2a2927; --unseen-b: #24231f; --gridline: rgba(255,255,255,.08);
+    --label: #f4f3ee; --label-bg: rgba(20,20,18,.72);
+  --live-free: #51703c; --live-block: #c9c4b6; --live-water: #3b7bb0; --live-bld: #e2884a; --mem-bld: #8a6a4a;
+  --mem-free: #3d3a33; --mem-block: #77726a; --mem-water: #2e4354; --charted: #262521; --charted-b: #312f2a; --fog: #000000;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #161614; --panel: #1f1f1d; --ink: #ecebe6; --muted: #9c9a93; --line: #33322f;
+  --accent: #e2884a; --ok: #5cbf86; --bad: #e0675b; --warn: #d6a842;
+  --unseen-a: #2a2927; --unseen-b: #24231f; --gridline: rgba(255,255,255,.08);
+  --label: #f4f3ee; --label-bg: rgba(20,20,18,.72);
+  --live-free: #51703c; --live-block: #c9c4b6; --live-water: #3b7bb0; --live-bld: #e2884a; --mem-bld: #8a6a4a;
+  --mem-free: #3d3a33; --mem-block: #77726a; --mem-water: #2e4354; --charted: #262521; --charted-b: #312f2a; --fog: #000000;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink);
+  font: 14px/1.45 system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; }
+header { padding: 14px 16px 10px; border-bottom: 1px solid var(--line); display: flex; flex-wrap: wrap;
+  gap: 8px 20px; align-items: baseline; }
+h1 { font-size: 17px; margin: 0; font-weight: 650; }
+.stat { color: var(--muted); font-variant-numeric: tabular-nums; }
+.stat b { color: var(--ink); font-weight: 600; }
+.dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; vertical-align: 1px; }
+main { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 16px; padding: 16px; }
+@media (max-width: 900px) { main { grid-template-columns: 1fr; } }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px; min-width: 0; }
+.card h2 { font-size: 13px; margin: 0 0 8px; color: var(--muted); font-weight: 600; letter-spacing: .02em; }
+#wrap { position: relative; width: 100%; }
+canvas { display: block; width: 100%; height: auto; image-rendering: pixelated; border-radius: 6px; }
+#tip { position: absolute; pointer-events: none; background: var(--panel); border: 1px solid var(--line);
+  border-radius: 8px; padding: 8px 10px; font-size: 12px; box-shadow: 0 4px 16px rgba(0,0,0,.18);
+  display: none; max-width: 320px; white-space: pre-wrap; z-index: 2; }
+.controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 10px; color: var(--muted); }
+.controls input { width: 64px; padding: 4px 6px; border: 1px solid var(--line); border-radius: 6px;
+  background: var(--bg); color: var(--ink); font: inherit; }
+button { padding: 4px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg);
+  color: var(--ink); font: inherit; cursor: pointer; }
+button:hover { border-color: var(--accent); }
+.legend { display: grid; grid-template-columns: 16px 1fr auto; gap: 4px 8px; align-items: center; font-size: 13px; }
+.sw { width: 14px; height: 14px; border-radius: 3px; border: 1px solid var(--line); }
+.list { font-size: 13px; max-height: 52vh; overflow: auto; }
+.row { padding: 6px 0; border-top: 1px solid var(--line); }
+.row:first-child { border-top: 0; }
+.row .n { font-weight: 600; }
+.row .d { color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; word-break: break-all; }
+.side { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+.err { color: var(--bad); }
+.mapcard { margin: 0 16px 16px; }
+.maprow { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 16px; }
+@media (max-width: 900px) { .maprow { grid-template-columns: 1fr; } }
+#mwrap { position: relative; width: 100%; max-width: 820px; }
+.maprow > .legend { align-self: start; }
+#mtip { position: absolute; pointer-events: none; background: var(--panel); border: 1px solid var(--line);
+  border-radius: 8px; padding: 6px 8px; font-size: 12px; display: none; white-space: pre; z-index: 2; }
+.note { color: var(--muted); font-size: 12px; margin-top: 8px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>AI 视野验证</h1>
+  <span class="stat"><span class="dot" id="live"></span><span id="conn">连接中…</span></span>
+  <span class="stat">tick <b id="tick">–</b></span>
+  <span class="stat">数据延迟 <b id="age">–</b></span>
+  <span class="stat">区域 <b id="area">–</b> <span id="src"></span></span>
+  <span class="stat">实时看清 <b id="cov">–</b></span>
+  <span class="stat">AI 位置 <b id="me">–</b></span>
+</header>
+<main>
+  <section class="card">
+    <div id="wrap"><canvas id="cv"></canvas><div id="tip"></div></div>
+    <div class="controls">
+      区域 x0 <input id="ix" type="number"> y0 <input id="iy" type="number">
+      宽 <input id="iw" type="number" value="21"> 高 <input id="ih" type="number" value="21">
+      <button id="apply">固定这个区域</button><button id="auto">自动识别（混凝土）</button>
+      <span>所有内容只来自 AI 的感知。实时区域按真实地面画；不实时的部分是 AI 的记忆（淡色 + 虚线框 = 上次看到时的样子），灰斜纹 = 地图上探索过但 AI 没看过，黑 = 从未探索</span>
+    </div>
+  </section>
+  <aside class="side">
+    <section class="card"><h2>地面</h2><div class="legend" id="legend"></div></section>
+    <section class="card"><h2>区域内的东西 <span id="cnt"></span></h2><div class="list" id="list"></div></section>
+  </aside>
+</main>
+<section class="card mapcard">
+  <h2>大地图：实时 / 记忆 / 探索过但内容未知 / 黑雾（以 AI 为中心）</h2>
+  <div class="maprow">
+    <div><div id="mwrap"><canvas id="mcv"></canvas><div id="mtip"></div></div>
+      <div class="controls">半径 <select id="mr"><option>80</option><option selected>160</option><option>320</option></select>
+        <span id="mstat" class="stat"></span></div></div>
+    <div class="legend" id="mlegend"></div>
+  </div>
+</section>
+<script>
+const $ = id => document.getElementById(id);
+const cv = $("cv"), ctx = cv.getContext("2d"), tip = $("tip");
+const CELL = 40, PAD = 28;
+let manual = null, last = null, lastOk = 0;
+try { const s = localStorage.getItem("faiview-area"); if (s) manual = JSON.parse(s); } catch (e) {}
+
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+function tileColor(n) {
+  if (!n) return null;
+  const t = [
+    [/refined-hazard-concrete/, "#5a5348"], [/hazard-concrete/, "#7d6f52"],
+    [/refined-concrete/, "#4c4d4e"], [/concrete/, "#8a8a86"], [/stone-path/, "#9b9285"],
+    [/deepwater/, "#1f4d7a"], [/water/, "#2f6ea5"], [/landfill/, "#7a6a4f"],
+    [/sand/, "#c9b27e"], [/dry-dirt/, "#a98a5e"], [/dirt/, "#8b6c45"], [/grass/, "#6b8a3e"],
+    [/red-desert/, "#a5683f"], [/lava/, "#d1521d"], [/space-platform/, "#6d7078"], [/empty-space/, "#0c0d12"],
+  ];
+  for (const [re, c] of t) if (re.test(n)) return c;
+  let h = 0; for (const ch of n) h = (h * 31 + ch.charCodeAt(0)) % 360;
+  return `hsl(${h} 30% 50%)`;
+}
+const MEMVAR = { mem_building: "--mem-bld", mem_free: "--mem-free", mem_block: "--mem-block", mem_water: "--mem-water", charted: "--charted", fog: "--fog" };
+const MEMZH = { mem_building: "视野外：有建筑（铁轨/传送带等，可走过）", mem_free: "视野外：空地", mem_block: "视野外：有东西挡路（建筑/树/石头等）", mem_water: "视野外：水",
+  charted: "地图上探索过，AI 没实时看过（内容未知）", fog: "从未探索（黑雾）" };
+const ago = t => last && last.t && t ? `${Math.max(0, Math.round((last.t - t) / 60))} 秒前` : "?";
+function entColor(it) {
+  if (it.kind === "memory") return "#8a857a";
+  if (it.kind === "enemy") return "#c0392b";
+  if (it.kind === "tree") return "#3d7a2f";
+  if (it.kind === "rock") return "#8d8170";
+  if (it.type === "character") return "#e2884a";
+  if (it.type === "item-entity") return "#d4b03a";
+  if (it.type === "entity-ghost" || it.type === "tile-ghost") return "#6fa8dc";
+  return "#5a8fc4";
+}
+const ZH = { "refined-concrete": "钢筋混凝土", "concrete": "混凝土", "stone-path": "石砖", "sand-1": "沙地1",
+  "sand-2": "沙地2", "sand-3": "沙地3", "dirt-1": "泥土1", "dry-dirt": "干泥土", "water": "水", "deepwater": "深水",
+  "landfill": "填海料", "hazard-concrete-left": "警示混凝土", "refined-hazard-concrete-left": "钢筋警示混凝土" };
+const zh = n => ZH[n] ? `${ZH[n]} (${n})` : n;
+const fmt = v => Array.isArray(v) ? v.map(x => Array.isArray(x) ? x.join("×") : x).join(", ") : (typeof v === "object" && v ? JSON.stringify(v) : v);
+const DIRS = { 0: "北", 2: "东北偏北", 4: "东", 6: "东南", 8: "南", 10: "西南", 12: "西", 14: "西北" };
+
+const QZ = { uncommon: "罕见", rare: "稀有", epic: "史诗", legendary: "传说" };
+function itemName(n) { const [b, q] = n.split("@"); return q ? `${b}（${QZ[q] || q}）` : b; }
+const dirVec = d => { const a = (d || 0) / 16 * Math.PI * 2; return [Math.sin(a), -Math.cos(a)]; };
+function laneSides(d) {        // which compass side each lane is on, relative to the belt's direction
+  const [vx, vy] = dirVec(d), lx = vy, ly = -vx;
+  const nm = (x, y) => Math.abs(x) > Math.abs(y) ? (x > 0 ? "东" : "西") : (y > 0 ? "南" : "北");
+  return { left: nm(lx, ly), right: nm(-lx, -ly) };
+}
+let ITEMS = [], NETS = new Map(), HOVER = null;
+const NET_COLORS = ["#f2c14e", "#7fd1b9", "#e98fd0", "#9fb4ff", "#ff9f6b", "#b5e07a"];
+function groupNets(items) {
+  const poles = items.filter(i => i.wire_reach !== undefined), by = new Map(poles.map(p => [p.unit, p]));
+  NETS = new Map(); let k = 0;
+  for (const p of poles) {
+    if (NETS.has(p.unit)) continue;
+    const comp = [], q = [p.unit], seen = new Set([p.unit]); let outside = 0;
+    while (q.length) {
+      const u = q.shift(); comp.push(u);
+      for (const w of by.get(u).wires || []) {
+        if (!by.has(w.unit)) { outside++; continue; }
+        if (!seen.has(w.unit)) { seen.add(w.unit); q.push(w.unit); }
+      }
+    }
+    const net = { label: "电网 " + String.fromCharCode(65 + k), color: NET_COLORS[k % NET_COLORS.length], size: comp.length, outside };
+    k++;
+    for (const u of comp) NETS.set(u, net);
+  }
+}
+function beltAt(x, y) {
+  const BELTS = ["transport-belt", "underground-belt", "splitter"];
+  return ITEMS.find(b => BELTS.includes(b.type) && x >= b.box[0] && x <= b.box[2] && y >= b.box[1] && y <= b.box[3]);
+}
+function laneAt(b, x, y) {     // which lane of belt b a point falls on
+  const [vx, vy] = dirVec(b.dir), lx = vy, ly = -vx;
+  const s = (x - b.pos[0]) * lx + (y - b.pos[1]) * ly;
+  return s >= 0 ? "left" : "right";
+}
+function inserterInfo(it) {
+  const out = [];
+  if (!it.pickup || !it.drop) return out;
+  for (const [what, p] of [["抓取点", it.pickup], ["放置点", it.drop]]) {
+    const b = beltAt(p[0], p[1]);
+    let s = `${what} [${p.join(", ")}]`;
+    if (b) {
+      const ln = laneAt(b, p[0], p[1]), side = laneSides(b.dir)[ln];
+      const c = (b.belt && b.belt[ln]) || [];
+      s += ` → 传送带 @${b.pos.join(",")} 的${ln === "left" ? "左道" : "右道"}（${side}侧，现有：${c.length ? c.map(([n, x]) => itemName(n) + "×" + x).join("，") : "空"}）`;
+    } else {
+      const e = ITEMS.find(o => o !== it && o.kind === "entity" && o.type !== "item-entity" && o.type !== "character"
+        && p[0] >= o.box[0] && p[0] <= o.box[2] && p[1] >= o.box[1] && p[1] <= o.box[3]);
+      s += e ? ` → ${e.name}` : " → 地面";
+    }
+    out.push(s);
+  }
+  return out;
+}
+// out of sight: the thing is still there as far as the AI knows; say so, and how old the picture is
+function memNote(it) {
+  const o = [`视野外（${ago(it.last_seen)}看到它还在，tick ${it.last_seen}）`];
+  if (it.details_as_of) o.push(`细节是 ${ago(it.details_as_of)}近看时的`);
+  if (it.details) o.push("只从雷达/地图远看过：只知道名字、位置、朝向");
+  if (it.may_have_moved) o.push("载具：可能已经开走");
+  for (const [k, z] of [["recipe", "配方"], ["status", "状态"]]) if (it[k]) o.push(`${z}: ${typeof it[k] === "string" ? it[k] : JSON.stringify(it[k])}`);
+  return o;
+}
+function describe(it) {
+  const out = inserterInfo(it);
+  const dirName = (a, b) => { const dx = b[0] - a[0], dy = b[1] - a[1]; return Math.abs(dx) > Math.abs(dy) ? (dx > 0 ? "东" : "西") : (dy > 0 ? "南" : "北"); };
+  for (const pt of it.ports || [])
+    out.push(`液体接口 [${pt.at.join(", ")}] 朝${dirName(pt.at, pt.to)} → [${pt.to.join(", ")}]：${pt.connected ? "已接 " + pt.connected.name + " @" + pt.connected.pos.join(",") : "空着"}${pt.flow !== "input-output" ? "（" + (pt.flow === "input" ? "只进" : "只出") + "）" : ""}`);
+  if (it.wire_reach !== undefined) {
+    out.push(`接线范围: ${it.wire_reach} 格（到另一根杆中心的距离）`);
+    out.push(`供电范围: ${it.supply * 2}×${it.supply * 2} 格（中心 ±${it.supply}）`);
+    out.push(`已接线 ${(it.wires || []).length} 根: ` + ((it.wires || []).map(w => `${w.name} [${w.pos.join(", ")}]`).join("，") || "无"));
+    const net = NETS.get(it.unit); if (net) out.push(`所在电网: ${net.label}（${net.size} 根杆）`);
+  }
+  for (const pt of it.heat_ports || [])
+    out.push(`热力接口 [${pt.at.join(", ")}] 朝${dirName(pt.at, pt.to)} → [${pt.to.join(", ")}]：${pt.connected ? "已接 " + pt.connected.name + " @" + pt.connected.pos.join(",") : "空着"}`);
+  if (it.heat_links) out.push("热管连着: " + (it.heat_links.map(n => `${n.name} [${n.pos.join(", ")}]`).join("，") || "无"));
+  if (it.temp !== undefined) out.push(`温度: ${it.temp}°C`);
+  if (it.type === "spider-vehicle" || it.type === "car") {
+    if (it.label) out.push(`名字: ${it.label}`);
+    if (it.max_health) out.push(`血量: ${it.health}/${it.max_health}`);
+    out.push(`驾驶: ${it.driver || "无人"}${it.passenger ? "，乘客 " + it.passenger : ""}`);
+    if (it.color) out.push(`颜色: rgb(${it.color.map(c => Math.round(c * 255)).join(",")})`);
+    out.push("（装备网格、物品栏要打开界面才看得到：do open_gui）");
+  }
+  if (it.quality) out.push(`品质: ${QZ[it.quality] || it.quality}（${it.quality}）`);
+  if (it.attack) {
+    const a = it.attack, KIND = { projectile: "弹丸", beam: "光束", stream: "喷射" };
+    if (a.quality_range_multiplier) out.push(`品质射程倍率: ×${a.quality_range_multiplier}${it.type === "artillery-turret" ? "（已算进射程）" : "（未算进射程）"}`);
+    if (a.max_health) out.push(`最大血量: ${a.max_health}`);
+    out.push(`射程: ${a.min_range ? a.min_range + " ～ " : ""}${a.range} 格${a.min_range ? `（${a.min_range} 格内打不到）` : ""}${a.range_bonus ? `，含科技加成 +${Math.round(a.range_bonus * 100)}%` : ""}`);
+    out.push(`开火扇区: ${a.arc >= 1 ? "360°（全向）" : `${Math.round(a.arc * 360)}°，以朝向为中心`}`);
+    out.push(`射速: ${a.shots_per_s} 发/秒（冷却 ${a.cooldown} tick，科技射速加成 +${Math.round(a.speed_bonus * 100)}%）`);
+    out.push(`伤害加成: 科技 +${Math.round(a.damage_bonus * 100)}%${a.damage_modifier !== 1 ? `，炮台自身 ×${a.damage_modifier}` : ""}`);
+    out.push(`攻击方式: ${KIND[a.kind] || a.kind}；弹药类别: ${a.ammo.join("，")}`);
+    if (a.energy_per_shot) out.push(`每发耗电: ${a.energy_per_shot >= 1e6 ? a.energy_per_shot / 1e6 + " MJ" : a.energy_per_shot / 1e3 + " kJ"}`);
+    if (a.fluid_per_shot) out.push(`每发耗液: ${a.fluid_per_shot}；可用: ${(a.fluids || []).map(([n, m]) => `${n}（伤害×${m}）`).join("，")}`);
+    out.push(`炮管朝向: ${Math.round(a.aim * 360)}°（0=北，90=东）${a.target ? `；正在打 ${a.target.name} @${a.target.pos.join(",")}` : ""}`);
+  }
+  if (it.io) out.push(it.io === "input" ? "入口（往地下送）" : "出口（从地下出来）");
+  if (it.pair !== undefined) out.push(it.pair ? `配对的另一端: [${it.pair.pos.join(", ")}]（相隔 ${Math.round(Math.hypot(it.pair.pos[0] - it.pos[0], it.pair.pos[1] - it.pos[1]))} 格）` : "没有配对（另一端没接上）");
+  if (it.above) out.push("地面一侧接着: " + it.above.map(a => `${a.name} [${a.pos.join(", ")}]`).join("，"));
+  const skip = new Set(["name", "type", "pos", "box", "kind", "unit", "pickup", "drop", "io", "pair", "above", "ports", "wire_reach", "supply", "wires", "heat_ports", "heat_links", "temp", "attack", "quality", "label", "driver", "passenger", "color", "max_health", "sel", "health"]);
+  if (it.belt) {
+    const side = laneSides(it.dir);
+    for (const k of ["left", "right"]) {
+      const c = it.belt[k] || [];
+      out.push(`${k === "left" ? "左道" : "右道"}（${side[k]}侧）: ${c.length ? c.map(([n, x]) => itemName(n) + " ×" + x).join("，") : "空"}`);
+    }
+  }
+  for (const [k, v] of Object.entries(it)) {
+    if (skip.has(k) || k === "belt" || v === null || v === undefined) continue;
+    out.push(`${k === "dir" ? "朝向" : k}: ${k === "dir" ? (DIRS[v] ?? v) : fmt(v)}`);
+  }
+  return out;
+}
+
+function draw(d) {
+  const [ax, ay, aw, ah] = d.area;
+  const W = PAD + aw * CELL + 4, H = PAD + ah * CELL + 4;
+  const dpr = window.devicePixelRatio || 1;
+  if (cv.width !== W * dpr || cv.height !== H * dpr) { cv.width = W * dpr; cv.height = H * dpr; }
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  ctx.clearRect(0, 0, W, H);
+  const X = x => PAD + (x - ax) * CELL, Y = y => PAD + (y - ay) * CELL;
+  // ground
+  for (let j = 0; j < ah; j++) for (let i = 0; i < aw; i++) {
+    const n = d.ground[j][i], x = PAD + i * CELL, y = PAD + j * CELL;
+    if (!n) {
+      const m = (d.mem && d.mem[j] && d.mem[j][i]) || "charted";
+      ctx.fillStyle = css(MEMVAR[m]); ctx.fillRect(x, y, CELL, CELL);
+      if (m === "charted") {
+        ctx.strokeStyle = css("--charted-b"); ctx.lineWidth = 3; ctx.beginPath();
+        for (let k = -CELL; k < CELL; k += 10) { ctx.moveTo(x + k, y + CELL); ctx.lineTo(x + k + CELL, y); }
+        ctx.save(); ctx.rect(x, y, CELL, CELL); ctx.clip(); ctx.stroke(); ctx.restore();
+      }
+    } else { ctx.fillStyle = tileColor(n); ctx.fillRect(x, y, CELL, CELL); }
+  }
+  // fluid & resources
+  for (const [x, y] of d.fluid) { ctx.fillStyle = "rgba(47,110,165,.55)"; ctx.fillRect(X(x), Y(y), CELL, CELL); }
+  for (const [n, x, y, a] of d.resources) {
+    ctx.fillStyle = /iron/.test(n) ? "#6d8fb0" : /copper/.test(n) ? "#c77a4a" : /coal/.test(n) ? "#222" :
+      /stone/.test(n) ? "#b09a72" : /uranium/.test(n) ? "#5fd35a" : "#9a6fc4";
+    for (const [dx, dy] of [[.25, .3], [.65, .25], [.45, .65], [.75, .7], [.2, .75]]) {
+      ctx.beginPath(); ctx.arc(X(x) + dx * CELL, Y(y) + dy * CELL, CELL * .09, 0, 7); ctx.fill();
+    }
+  }
+  // grid lines + axes
+  ctx.strokeStyle = css("--gridline"); ctx.lineWidth = 1; ctx.beginPath();
+  for (let i = 0; i <= aw; i++) { ctx.moveTo(PAD + i * CELL + .5, PAD); ctx.lineTo(PAD + i * CELL + .5, PAD + ah * CELL); }
+  for (let j = 0; j <= ah; j++) { ctx.moveTo(PAD, PAD + j * CELL + .5); ctx.lineTo(PAD + aw * CELL, PAD + j * CELL + .5); }
+  ctx.stroke();
+  ctx.fillStyle = css("--muted"); ctx.font = "11px system-ui"; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+  for (let i = 0; i < aw; i++) if ((ax + i) % 2 === 0 || aw <= 25) ctx.fillText(ax + i, PAD + (i + .5) * CELL, PAD / 2);
+  ctx.textAlign = "right";
+  for (let j = 0; j < ah; j++) if ((ay + j) % 2 === 0 || ah <= 25) ctx.fillText(ay + j, PAD - 4, PAD + (j + .5) * CELL);
+  // pole supply areas (under everything)
+  for (const it of d.items) if (it.supply) {
+    const net = NETS.get(it.unit), c = net ? net.color : "#ffffff";
+    ctx.fillStyle = c + "22"; ctx.strokeStyle = c + "88"; ctx.lineWidth = 1;
+    const s2 = it.supply;
+    ctx.fillRect(X(it.pos[0] - s2), Y(it.pos[1] - s2), s2 * 2 * CELL, s2 * 2 * CELL);
+    ctx.strokeRect(X(it.pos[0] - s2) + .5, Y(it.pos[1] - s2) + .5, s2 * 2 * CELL - 1, s2 * 2 * CELL - 1);
+  }
+  // entities (big first so small ones stay on top)
+  const items = [...d.items].sort((a, b) => (b.box[2] - b.box[0]) * (b.box[3] - b.box[1]) - (a.box[2] - a.box[0]) * (a.box[3] - a.box[1]));
+  ctx.save(); ctx.beginPath(); ctx.rect(PAD, PAD, aw * CELL, ah * CELL); ctx.clip();
+  for (const it of items) {
+    const [l, t, r, b] = it.box, c = entColor(it);
+    if (it.type === "character") {
+      const [x, y] = it.pos;
+      ctx.fillStyle = c; ctx.strokeStyle = "#fff"; ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.arc(X(x), Y(y), CELL * .32, 0, 7); ctx.fill(); ctx.stroke();
+      label(it.player || "角色", X(x), Y(y) - CELL * .55, true);
+      continue;
+    }
+    ctx.fillStyle = c + (it.kind === "memory" ? "44" : "cc"); ctx.strokeStyle = c; ctx.lineWidth = 2;
+    ctx.setLineDash(it.kind === "memory" ? [5, 4] : []);
+    const rx = X(l), ry = Y(t), rw = (r - l) * CELL, rh = (b - t) * CELL;
+    if (it.kind === "tree" || it.kind === "rock") { ctx.beginPath(); ctx.ellipse(rx + rw / 2, ry + rh / 2, rw / 2, rh / 2, 0, 0, 7); ctx.fill(); }
+    else { ctx.fillRect(rx, ry, rw, rh); ctx.strokeRect(rx + 1, ry + 1, rw - 2, rh - 2); }
+    ctx.setLineDash([]);
+    if (it.kind === "memory" && rw >= CELL * .8) label("记忆", rx + rw / 2, ry + rh / 2, false);
+    if (it.dir !== undefined && it.kind === "entity") {     // direction tick
+      const cx = rx + rw / 2, cy = ry + rh / 2, a = it.dir / 16 * Math.PI * 2;
+      ctx.strokeStyle = "#fff"; ctx.beginPath(); ctx.moveTo(cx, cy);
+      ctx.lineTo(cx + Math.sin(a) * Math.min(rw, rh) * .4, cy - Math.cos(a) * Math.min(rw, rh) * .4); ctx.stroke();
+    }
+    if (it.belt) {                 // items on each lane, drawn on that half of the belt
+      const [vx, vy] = dirVec(it.dir), lx = vy, ly = -vx, cx = rx + rw / 2, cy = ry + rh / 2;
+      for (const [k, s] of [["left", 1], ["right", -1]]) {
+        const c = it.belt[k] || [];
+        if (!c.length) continue;
+        const px = cx + lx * s * CELL * .25, py = cy + ly * s * CELL * .25;
+        ctx.fillStyle = k === "left" ? "#f2c14e" : "#7fd1b9";
+        ctx.beginPath(); ctx.arc(px, py, CELL * .16, 0, 7); ctx.fill();
+        ctx.fillStyle = "#111"; ctx.font = "600 10px system-ui"; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+        ctx.fillText(c.reduce((a, [, x]) => a + x, 0), px, py);
+      }
+      continue;
+    }
+    if (it.kind === "entity") label(it.type === "item-entity" && it.item ? itemName(it.item.name) + (it.item.count > 1 ? " ×" + it.item.count : "") : it.name + (it.quality ? `（${QZ[it.quality] || it.quality}）` : ""), rx + rw / 2, ry + rh / 2, false);
+  }
+  // copper wires between poles (each drawn once), coloured by network
+  for (const it of items) for (const w of it.wires || []) if (it.unit < w.unit || !ITEMS.some(o => o.unit === w.unit)) {
+    const net = NETS.get(it.unit);
+    ctx.strokeStyle = net ? net.color : "#c77a4a"; ctx.lineWidth = 2.5;
+    ctx.beginPath(); ctx.moveTo(X(it.pos[0]), Y(it.pos[1])); ctx.lineTo(X(w.pos[0]), Y(w.pos[1])); ctx.stroke();
+  }
+  // range overlay of the hovered turret: firing sector (arc around its facing), dead zone inside min_range
+  if (HOVER && HOVER.attack) {
+    const a = HOVER.attack, cx = X(HOVER.pos[0]), cy = Y(HOVER.pos[1]), R = a.range * CELL, r0 = a.min_range * CELL;
+    const face = (HOVER.dir || 0) / 16 * Math.PI * 2 - Math.PI / 2, half = Math.min(a.arc, 1) * Math.PI;
+    ctx.save();
+    ctx.fillStyle = "rgba(224,103,91,.16)"; ctx.strokeStyle = "#e0675b"; ctx.lineWidth = 2;
+    ctx.beginPath();
+    if (a.arc >= 1) { ctx.arc(cx, cy, R, 0, 7); if (r0) ctx.arc(cx, cy, r0, 7, 0, true); }
+    else { ctx.arc(cx, cy, R, face - half, face + half); ctx.arc(cx, cy, r0, face + half, face - half, true); ctx.closePath(); }
+    ctx.fill("evenodd"); ctx.stroke();
+    if (r0) { ctx.setLineDash([4, 4]); ctx.beginPath(); ctx.arc(cx, cy, r0, 0, 7); ctx.stroke(); }
+    ctx.setLineDash([]); ctx.strokeStyle = "#fff"; ctx.lineWidth = 2;      // barrel direction
+    const g = a.aim * Math.PI * 2 - Math.PI / 2;
+    ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(cx + Math.cos(g) * CELL * 1.6, cy + Math.sin(g) * CELL * 1.6); ctx.stroke();
+    ctx.restore();
+  }
+  // wire reach of the hovered pole
+  if (HOVER && HOVER.wire_reach) {
+    ctx.save(); ctx.setLineDash([6, 5]); ctx.strokeStyle = css("--accent"); ctx.lineWidth = 2;
+    ctx.beginPath(); ctx.arc(X(HOVER.pos[0]), Y(HOVER.pos[1]), HOVER.wire_reach * CELL, 0, 7); ctx.stroke(); ctx.restore();
+  }
+  // heat: links between heat pipes and what they touch (orange), heat ports as orange stubs
+  for (const it of items) for (const n of it.heat_links || []) {
+    ctx.strokeStyle = "#ff8a3d"; ctx.lineWidth = 3;
+    ctx.beginPath(); ctx.moveTo(X(it.pos[0]), Y(it.pos[1]));
+    ctx.lineTo((X(it.pos[0]) + X(n.pos[0])) / 2, (Y(it.pos[1]) + Y(n.pos[1])) / 2); ctx.stroke();
+  }
+  for (const it of items) for (const pt of it.heat_ports || []) {
+    const ex = (pt.at[0] + pt.to[0]) / 2, ey = (pt.at[1] + pt.to[1]) / 2;
+    const ux = pt.to[0] - pt.at[0], uy = pt.to[1] - pt.at[1];
+    const x0 = X(ex - ux * .3), y0 = Y(ey - uy * .3), x1 = X(ex + ux * .2), y1 = Y(ey + uy * .2);
+    ctx.strokeStyle = pt.connected ? "#ff8a3d" : "#ffd7b8"; ctx.lineWidth = 7;
+    ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(x1, y1); ctx.stroke();
+    ctx.lineWidth = 1.5; ctx.strokeStyle = "#222"; ctx.fillStyle = pt.connected ? "#ff8a3d" : "#ffd7b8";
+    ctx.beginPath(); ctx.rect(x1 - 4, y1 - 4, 8, 8); ctx.fill(); ctx.stroke();
+  }
+  // fluid ports: a stub from the inside tile edge to the outside tile; green = attached, white = open
+  for (const it of items) for (const pt of it.ports || []) {
+    const ex = (pt.at[0] + pt.to[0]) / 2, ey = (pt.at[1] + pt.to[1]) / 2;     // the shared edge
+    const ux = pt.to[0] - pt.at[0], uy = pt.to[1] - pt.at[1];
+    const x0 = X(ex - ux * .3), y0 = Y(ey - uy * .3), x1 = X(ex + ux * .25), y1 = Y(ey + uy * .25);
+    ctx.strokeStyle = pt.connected ? "#5cbf86" : "#ffffff"; ctx.fillStyle = ctx.strokeStyle; ctx.lineWidth = 5;
+    ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(x1, y1); ctx.stroke();
+    ctx.lineWidth = 1.5; ctx.strokeStyle = "#222"; ctx.beginPath(); ctx.arc(x1, y1, 4, 0, 7); ctx.fill(); ctx.stroke();
+  }
+  // underground pairs: dashed line between the two ends (drawn once per pair)
+  for (const it of items) if (it.pair && (it.pos[0] + it.pos[1] * 1e4) < (it.pair.pos[0] + it.pair.pos[1] * 1e4)) {
+    const pipe = it.type === "pipe-to-ground";
+    ctx.save(); ctx.setLineDash(pipe ? [3, 4] : [8, 5]); ctx.lineWidth = 3;
+    ctx.strokeStyle = pipe ? "#4fb3d9" : "#f2c14e";
+    const o = pipe ? -CELL * .12 : CELL * .12;     // pipes and belts on the same tiles stay apart
+    const h = Math.abs(it.pair.pos[0] - it.pos[0]) > Math.abs(it.pair.pos[1] - it.pos[1]);
+    ctx.beginPath();
+    ctx.moveTo(X(it.pos[0]) + (h ? 0 : o), Y(it.pos[1]) + (h ? o : 0));
+    ctx.lineTo(X(it.pair.pos[0]) + (h ? 0 : o), Y(it.pair.pos[1]) + (h ? o : 0));
+    ctx.stroke(); ctx.restore();
+  }
+  for (const it of items) if (it.pair === false) {      // unpaired end: red ring
+    ctx.strokeStyle = "#e0675b"; ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(X(it.pos[0]), Y(it.pos[1]), CELL * .38, 0, 7); ctx.stroke();
+  }
+  // inserter pickup -> drop arrows
+  for (const it of items) if (it.pickup && it.drop) {
+    const [x0, y0] = [X(it.pickup[0]), Y(it.pickup[1])], [x1, y1] = [X(it.drop[0]), Y(it.drop[1])];
+    ctx.strokeStyle = "#e0675b"; ctx.fillStyle = "#e0675b"; ctx.lineWidth = 2.5;
+    ctx.beginPath(); ctx.arc(x0, y0, 4, 0, 7); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(x1, y1); ctx.stroke();
+    const a = Math.atan2(y1 - y0, x1 - x0);
+    ctx.beginPath(); ctx.moveTo(x1, y1);
+    ctx.lineTo(x1 - 9 * Math.cos(a - .45), y1 - 9 * Math.sin(a - .45));
+    ctx.lineTo(x1 - 9 * Math.cos(a + .45), y1 - 9 * Math.sin(a + .45)); ctx.fill();
+  }
+  ctx.restore();
+  // AI itself (outside the area: arrow on the border)
+  if (d.me && d.me.pos) {
+    const [mx, my] = d.me.pos;
+    if (mx < ax || mx > ax + aw || my < ay || my > ay + ah) {
+      const cx = Math.min(Math.max(X(mx), PAD + 8), PAD + aw * CELL - 8), cy = Math.min(Math.max(Y(my), PAD + 8), PAD + ah * CELL - 8);
+      ctx.fillStyle = css("--accent"); ctx.beginPath(); ctx.arc(cx, cy, 6, 0, 7); ctx.fill();
+      label(`AI 在 ${mx.toFixed(1)}, ${my.toFixed(1)}`, cx, cy + 16, true);
+    }
+  }
+}
+function label(s, x, y, strong) {
+  ctx.font = (strong ? "600 " : "") + "11px system-ui";
+  ctx.textAlign = "center"; ctx.textBaseline = "middle";
+  const w = ctx.measureText(s).width + 8;
+  ctx.fillStyle = css("--label-bg"); ctx.fillRect(x - w / 2, y - 8, w, 16);
+  ctx.fillStyle = css("--label"); ctx.fillText(s, x, y);
+}
+
+function side(d) {
+  const cnt = {}, mc = {}; let unseen = 0;
+  d.ground.forEach((r, j) => r.forEach((n, i) => {
+    if (!n) { unseen++; const m = (d.mem && d.mem[j][i]) || "charted"; mc[m] = (mc[m] || 0) + 1; }
+    else cnt[n] = (cnt[n] || 0) + 1;
+  }));
+  const L = $("legend"); L.innerHTML = "";
+  for (const [n, c] of Object.entries(cnt).sort((a, b) => b[1] - a[1]))
+    L.insertAdjacentHTML("beforeend", `<span class="sw" style="background:${tileColor(n)}"></span><span>${zh(n)}</span><span class="stat">${c}</span>`);
+  for (const m of ["mem_free", "mem_block", "mem_building", "mem_water", "charted", "fog"]) if (mc[m])
+    L.insertAdjacentHTML("beforeend", `<span class="sw" style="background:var(${MEMVAR[m]})"></span><span>${MEMZH[m]}</span><span class="stat">${mc[m]}</span>`);
+  const list = $("list"); list.innerHTML = "";
+  const lanes = {};
+  for (const it of d.items) if (it.belt) {
+    const s = laneSides(it.dir);
+    for (const k of ["left", "right"]) for (const [n, x] of it.belt[k] || []) {
+      const key = `${k === "left" ? "左道" : "右道"}（${s[k]}侧）`;
+      lanes[key] = lanes[key] || {}; lanes[key][n] = (lanes[key][n] || 0) + x;
+    }
+  }
+  const nets = new Map(); for (const it of d.items) if (NETS.get(it.unit)) { const n = NETS.get(it.unit); (nets.get(n) || nets.set(n, []).get(n)).push(it); }
+  for (const [n, ps] of nets)
+    list.insertAdjacentHTML("beforeend", `<div class="row"><div class="n"><span class="dot" style="background:${n.color}"></span>${n.label}：${ps.length} 根杆${n.outside ? `，另有 ${n.outside} 根线连到区域外` : ""}</div><div class="d">${ps.map(p => p.name + " [" + p.pos.join(", ") + "]").join("<br>")}</div></div>`);
+  if (Object.keys(lanes).length)
+    list.insertAdjacentHTML("beforeend", `<div class="row"><div class="n">传送带上合计</div><div class="d">${
+      Object.entries(lanes).map(([k, m]) => k + ": " + Object.entries(m).map(([n, x]) => itemName(n) + " ×" + x).join("，")).join("<br>")}</div></div>`);
+  const all = [...d.items].filter(i => i.type !== "spider-leg").sort((a, b) => a.pos[1] - b.pos[1] || a.pos[0] - b.pos[0]);
+  for (const it of all) {
+    const extra = it.kind === "memory" ? [...memNote(it), ...describe({ ...it, type: it.etype })] : describe(it);
+    list.insertAdjacentHTML("beforeend", `<div class="row"><div class="n">${it.type === "character" ? "玩家 " + (it.player || "?") : it.name + (it.quality ? `（${QZ[it.quality] || it.quality}）` : "")}</div>
+      <div class="d">${it.type} @ ${it.pos[0]}, ${it.pos[1]}${extra.length ? "<br>" + extra.join("<br>") : ""}</div></div>`);
+  }
+  if (d.resources.length) {
+    const by = {}; for (const [n, , , a] of d.resources) { by[n] = by[n] || [0, 0]; by[n][0]++; by[n][1] += a; }
+    for (const [n, [c, a]] of Object.entries(by))
+      list.insertAdjacentHTML("beforeend", `<div class="row"><div class="n">${n}</div><div class="d">矿 ${c} 格，共 ${a}</div></div>`);
+  }
+  if (!list.innerHTML) list.innerHTML = `<div class="d stat">（空）</div>`;
+  $("cnt").textContent = `(${d.items.length})`;
+  const tot = d.area[2] * d.area[3];
+  $("cov").textContent = `${tot - unseen}/${tot} 格`;
+  $("cov").style.color = unseen ? "var(--warn)" : "var(--ok)";
+}
+
+async function tick() {
+  try {
+    const q = manual ? `?area=${manual.join(",")}` : "";
+    const r = await fetch("/data" + q, { cache: "no-store" });
+    const d = await r.json();
+    if (!d.ok) throw new Error(d.error || "error");
+    last = d; lastOk = Date.now(); ITEMS = d.items; groupNets(d.items);
+    draw(d); side(d);
+    $("conn").textContent = d.demo ? "离线样本 · 固定画面" : "实时"; $("live").style.background = "var(--ok)";
+    $("tick").textContent = d.t;
+    $("area").textContent = `x ${d.area[0]}…${d.area[0] + d.area[2] - 1}, y ${d.area[1]}…${d.area[1] + d.area[3] - 1}`;
+    $("src").textContent = { auto: "（自动：混凝土）", manual: "（手动）", "around-me": "（AI 周围）" }[d.area_src] || "";
+    $("me").textContent = d.me.pos ? `${d.me.pos[0].toFixed(1)}, ${d.me.pos[1].toFixed(1)}` : "–";
+    if (document.activeElement.tagName !== "INPUT") {
+      $("ix").value = d.area[0]; $("iy").value = d.area[1]; $("iw").value = d.area[2]; $("ih").value = d.area[3];
+    }
+  } catch (e) {
+    $("conn").textContent = "断开：" + e.message; $("live").style.background = "var(--bad)";
+  }
+  $("age").textContent = lastOk ? ((Date.now() - lastOk) / 1000).toFixed(1) + " s" : "–";
+  setTimeout(tick, 400);
+}
+$("apply").onclick = () => {
+  manual = ["ix", "iy", "iw", "ih"].map(i => parseInt($(i).value, 10));
+  try { localStorage.setItem("faiview-area", JSON.stringify(manual)); } catch (e) {}
+};
+$("auto").onclick = () => { manual = null; try { localStorage.removeItem("faiview-area"); } catch (e) {} };
+
+cv.addEventListener("mousemove", ev => {
+  if (!last) return;
+  const rc = cv.getBoundingClientRect(), s = rc.width / (cv.width / (window.devicePixelRatio || 1));
+  const px = (ev.clientX - rc.left) / s, py = (ev.clientY - rc.top) / s;
+  const [ax, ay, aw, ah] = last.area;
+  const fx = ax + (px - PAD) / CELL, fy = ay + (py - PAD) / CELL;
+  const i = Math.floor(fx - ax), j = Math.floor(fy - ay);
+  if (i < 0 || j < 0 || i >= aw || j >= ah) { tip.style.display = "none"; return; }
+  const lines = [`格子 [${ax + i}, ${ay + j}]`, last.ground[j][i] ? `实时 · 地面: ${zh(last.ground[j][i])}` : MEMZH[(last.mem && last.mem[j][i]) || "charted"]];
+  const hp = last.items.find(o => (o.wire_reach !== undefined || o.attack) && fx >= o.box[0] && fx <= o.box[2] && fy >= o.box[1] && fy <= o.box[3]) || null;
+  if (hp !== HOVER) { HOVER = hp; draw(last); }
+  for (const it of last.items) {
+    const [l, t, r, b] = it.box;
+    if (fx >= l && fx <= r && fy >= t && fy <= b)
+      lines.push("", `${it.type === "character" ? "玩家 " + (it.player || "") : it.name}  @ ${it.pos.join(", ")}`,
+        ...(it.kind === "memory" ? [...memNote(it), ...describe({ ...it, type: it.etype })] : describe(it)));
+  }
+  for (const [n, x, y, a] of last.resources) if (x === ax + i && y === ay + j) lines.push(`矿: ${n} ${a}`);
+  tip.textContent = lines.join("\n"); tip.style.display = "block";
+  const wr = $("wrap").getBoundingClientRect();
+  let lx = ev.clientX - wr.left + 14, ly = ev.clientY - wr.top + 14;
+  if (lx + 320 > wr.width) lx = ev.clientX - wr.left - 330;
+  tip.style.left = Math.max(0, lx) + "px"; tip.style.top = ly + "px";
+});
+cv.addEventListener("mouseleave", () => { tip.style.display = "none"; if (HOVER) { HOVER = null; if (last) draw(last); } });
+// ---------------------------------------------------------------- big map (three layers)
+const mcv = $("mcv"), mctx = mcv.getContext("2d"), mtip = $("mtip");
+const MCH = { ".": ["--live-free", "实时：空地"], "#": ["--live-block", "实时：挡路"], "w": ["--live-water", "实时：水"], "B": ["--live-bld", "实时：有建筑（可走过，如铁轨/传送带）"],
+  "b": ["--mem-bld", "视野外：有建筑（可走过）"],
+  ",": ["--mem-free", "视野外：空地"], "%": ["--mem-block", "视野外：挡路"], "~": ["--mem-water", "视野外：水"],
+  ":": ["--charted", "探索过，AI 没实时看过（内容未知）"], " ": ["--fog", "从未探索（黑雾）"] };
+let mlast = null;
+function rgb(c) {
+  c = c.trim();
+  if (c[0] === "#") { const n = parseInt(c.slice(1), 16); return [n >> 16 & 255, n >> 8 & 255, n & 255]; }
+  const m = c.match(/\d+/g) || [0, 0, 0]; return m.slice(0, 3).map(Number);
+}
+function drawMap(d) {
+  const rows = d.rows, H = rows.length, W = H ? rows[0].length : 0;
+  const pal = {}; for (const k in MCH) pal[k] = rgb(css(MCH[k][0]));
+  const img = mctx.createImageData(W, H), cnt = {};
+  for (let j = 0; j < H; j++) for (let i = 0; i < W; i++) {
+    let ch = rows[j][i]; if (ch === "@") ch = ".";
+    const c = pal[ch] || pal[":"], o = (j * W + i) * 4;
+    cnt[ch] = (cnt[ch] || 0) + 1;
+    img.data[o] = c[0]; img.data[o + 1] = c[1]; img.data[o + 2] = c[2]; img.data[o + 3] = 255;
+  }
+  const S = Math.max(1, Math.floor(820 / W));
+  mcv.width = W * S; mcv.height = H * S;
+  const tmp = document.createElement("canvas"); tmp.width = W; tmp.height = H; tmp.getContext("2d").putImageData(img, 0, 0);
+  mctx.imageSmoothingEnabled = false; mctx.drawImage(tmp, 0, 0, W * S, H * S);
+  const [ox, oy] = d.origin, P = (x, y) => [(x - ox) * S, (y - oy) * S];
+  // chunk grid
+  mctx.strokeStyle = css("--gridline"); mctx.lineWidth = 1; mctx.beginPath();
+  for (let x = Math.ceil(ox / 32) * 32; x < ox + W; x += 32) { const [px] = P(x, 0); mctx.moveTo(px + .5, 0); mctx.lineTo(px + .5, H * S); }
+  for (let y = Math.ceil(oy / 32) * 32; y < oy + H; y += 32) { const [, py] = P(0, y); mctx.moveTo(0, py + .5); mctx.lineTo(W * S, py + .5); }
+  mctx.stroke();
+  // current detail area
+  if (last) { const [ax, ay, aw, ah] = last.area, [px, py] = P(ax, ay);
+    mctx.strokeStyle = css("--accent"); mctx.setLineDash([4, 3]); mctx.strokeRect(px + .5, py + .5, aw * S, ah * S); mctx.setLineDash([]); }
+  for (const pl of d.players) {
+    const [px, py] = P(pl.pos[0], pl.pos[1]);
+    mctx.fillStyle = pl.name === (last && last.me.name) ? css("--accent") : "#6fa8dc";
+    mctx.strokeStyle = "#fff"; mctx.lineWidth = 1.5; mctx.beginPath(); mctx.arc(px, py, 4, 0, 7); mctx.fill(); mctx.stroke();
+  }
+  const L = $("mlegend"); L.innerHTML = "";
+  for (const k of [".", "#", "B", "w", ",", "%", "b", "~", ":", " "])
+    L.insertAdjacentHTML("beforeend", `<span class="sw" style="background:var(${MCH[k][0]})"></span><span>${MCH[k][1]}</span><span class="stat">${cnt[k] || 0}</span>`);
+  L.insertAdjacentHTML("beforeend", `<span class="sw" style="background:var(--accent);border-radius:50%"></span><span>AI（蓝点：其他玩家）</span><span></span>`);
+  L.insertAdjacentHTML("beforeend", `<span class="sw" style="border:1px dashed var(--accent)"></span><span>上面细节图的区域</span><span></span>`);
+  $("mstat").textContent = `x ${ox}…${ox + W - 1}, y ${oy}…${oy + H - 1}，每格 ${S} 像素，细线 = 区块边界（32 格）`;
+}
+async function mapTick() {
+  try {
+    const r = await fetch("/map?r=" + $("mr").value, { cache: "no-store" });
+    const d = await r.json();
+    if (d.demo) { $("mstat").textContent = "离线样本只包含局部视野"; return; }
+    if (d.ok) { mlast = d; drawMap(d); } else $("mstat").textContent = "地图读取失败：" + d.error;
+  } catch (e) { $("mstat").textContent = "地图读取失败：" + e.message; }
+  setTimeout(mapTick, 2000);
+}
+$("mr").onchange = () => { if (mlast) mapTick(); };
+mcv.addEventListener("mousemove", ev => {
+  if (!mlast) return;
+  const rc = mcv.getBoundingClientRect(), W = mlast.rows[0].length;
+  const i = Math.floor((ev.clientX - rc.left) / rc.width * W), j = Math.floor((ev.clientY - rc.top) / rc.height * mlast.rows.length);
+  const row = mlast.rows[j]; if (!row || i < 0 || i >= W) { mtip.style.display = "none"; return; }
+  let ch = row[i]; if (ch === "@") ch = ".";
+  const x = mlast.origin[0] + i, y = mlast.origin[1] + j;
+  mtip.textContent = `[${x}, ${y}]  区块 (${Math.floor(x / 32)}, ${Math.floor(y / 32)})\n${(MCH[ch] || MCH[":"])[1]}`;
+  mtip.style.display = "block";
+  const wr = $("mwrap").getBoundingClientRect();
+  mtip.style.left = Math.min(ev.clientX - wr.left + 12, wr.width - 230) + "px"; mtip.style.top = (ev.clientY - wr.top + 12) + "px";
+});
+mcv.addEventListener("mouseleave", () => { mtip.style.display = "none"; });
+tick();
+mapTick();
+</script>
+</body>
+</html>

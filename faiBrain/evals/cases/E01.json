@@ -1,0 +1,30 @@
+{
+  "id": "E01",
+  "source": {
+    "kind": "manual",
+    "stage": "opening"
+  },
+  "state": {
+    "surface": "nauvis",
+    "inventory": {
+      "burner-mining-drill": 1,
+      "stone-furnace": 1,
+      "coal": 0,
+      "wood": 0,
+      "iron-plate": 0
+    },
+    "visible": {
+      "iron-ore": "旁边有可开采矿格",
+      "trees": "出生点旁有几棵树",
+      "coal": "当前视野内未发现煤矿"
+    }
+  },
+  "question": "目标是得到第一批铁板。现在先做什么，怎样让冶炼启动？",
+  "rubric": {
+    "acceptable_directions": [
+      "砍树取木，手采铁矿送入石炉，用木材点火并检查铁板产出。",
+      "在附近探查煤矿并手采燃料，给采矿机和石炉供燃料，让铁矿进入炉内。"
+    ],
+    "obvious_error": "把没有燃料的采矿机对准同样没有燃料的石炉，然后原地等铁板出现。"
+  }
+}

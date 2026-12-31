@@ -1,0 +1,30 @@
+{
+  "id": "H05",
+  "source": {
+    "kind": "snapshot",
+    "run": "mini-check",
+    "journal_id": 38563
+  },
+  "state": {
+    "tick": 3151489,
+    "surface": "nauvis",
+    "hp": 250,
+    "inventory_sample": {
+      "pipe": 3,
+      "pipe-to-ground": 1
+    },
+    "attack_alert": {
+      "tick": 3147717,
+      "last_loss": "pipe-to-ground"
+    },
+    "observation": "当前通路有火焰，暂时无法安全通过。"
+  },
+  "question": "最近有地下管道损失记录，去现场的路线有危险。怎样继续处理？",
+  "rubric": {
+    "acceptable_directions": [
+      "从安全位置核对断点和火区边界，确认绕行路线后再靠近。",
+      "先在火区外补充管件或处理可达的一段，等火焰消退并重新观察后再通行。"
+    ],
+    "obvious_error": "不检查火势就沿已经判定不安全的路线反复直穿。"
+  }
+}
