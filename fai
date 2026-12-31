@@ -10,13 +10,17 @@ op="${1:-help}"
 if [ "$#" -gt 0 ]; then shift; fi
 PYTHON="$(command -v python3 || command -v python)"
 case "$op" in
-  start|demo|check|play)
+  wiki) exec "$PYTHON" -m faiWiki "$@" ;;
+  launcher) exec "$PYTHON" -m faiLauncher "$@" ;;
+  start|demo|doctor|check|play)
     if [ "$op" = start ]; then op=demo; fi
     exec "$PYTHON" start.py "$op" "$@" ;;
 esac
 export PYTHONPATH="$PWD/faiThink/Mac${PYTHONPATH:+:$PYTHONPATH}"
 case "$op" in
   tests)
+    "$PYTHON" -m unittest discover -s faiWiki/tests
+    "$PYTHON" -m unittest discover -s faiLauncher/tests
     "$PYTHON" -m unittest discover -s faiBrain/tests -t .
     "$PYTHON" -m unittest discover -s faiThink/tests/offline -t .
     (cd faiBuild && "$PYTHON" -m unittest discover -s tests)
@@ -32,14 +36,18 @@ case "$op" in
     ;;
   help|-h|--help)
     cat <<'HELP'
-./fai start                       启动离线视野与规划界面
+./fai start                       启动离线视野、规划和知识图谱
+./fai doctor                      检查离线文件、端口和实局依赖
+./fai wiki query 铁板              查询知识图谱
+./fai wiki                         单独启动 Wiki (8876)
+./fai launcher --help             查看统一启动器参数
 ./fai plan iron-gear-wheel 60     计算每分钟 60 个齿轮的产线
 ./fai preview                     打开本地只读规划服务 (8768)
 ./fai view --demo                 离线查看一个冶炼示例 (8765)
 ./fai task faiBrain/evals/tasks/T7.json   检查任务文件，不执行
 ./fai do skills                   列出可用操作
 ./fai think --help                运行控制器的参数说明
-./fai tests                       三组离线回归
+./fai tests                       五组离线回归
 HELP
     ;;
   *) echo "未知命令。请运行 ./fai help" >&2; exit 2 ;;

@@ -1,7 +1,7 @@
 """Build the planner's portable reference from the trusted local Wiki graph and blueprint corpus.
 
-Run from faiBuild with an external knowledge graph: python build_reference.py --kb /path/to/kb
-Only rebuilding requires the graph checkout. Its graph/server.py is imported locally.
+Validate the bundled reference: python build_reference.py --kb ../faiWiki --check-wiki
+Full rebuilding also requires the original local blueprint sources.
 """
 import argparse
 import collections
@@ -18,6 +18,12 @@ ROOT = Path(__file__).resolve().parent
 
 
 def load_graph(path):
+    packaged = path / "graph/knowledge.json.gz" if path.is_dir() else path
+    if packaged.name.endswith(".json.gz") and packaged.is_file():
+        import gzip
+        with gzip.open(packaged, "rt", encoding="utf8") as stream:
+            graph = json.load(stream)
+        return graph["nodes"], graph["edges"]
     if path.is_file():  # export from the graph project's build_bundle.py
         nodes, edges, _ = json.loads(path.read_text(encoding="utf-8"))
         return nodes, edges
@@ -234,18 +240,23 @@ def blueprints(folder):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--kb", type=Path, required=True)
+    parser.add_argument("--check-wiki", action="store_true",
+                        help="Validate Wiki mappings without reloading blueprints or writing files")
     parser.add_argument("--blueprints", type=Path, default=ROOT.parent / "蓝图")
     args = parser.parse_args()
     nodes, edges = load_graph(args.kb)
     wiki = graph_index(nodes, edges)
+    for required in ("biochamber", "electronic-circuit", "transport-belt"):
+        if required not in wiki:
+            raise ValueError(f"Graph missing {required}, leaving the old reference intact")
+    if args.check_wiki:
+        print(json.dumps(dict(nodes=len(nodes), edges=len(edges), mapped=len(wiki))))
+        return
     votes, stats = blueprints(args.blueprints)
     stats.update(nodes=len(nodes), edges=len(edges), mapped=len(wiki), recipes=len(votes))
     result = dict(credit="Factorio Wiki contributors, CC BY-NC-SA 3.0, https://wiki.factorio.com/ "
                          "(normal quality facts, IDs and selected relationships from the offline graph)",
                   counts=stats, wiki=wiki, players=votes, heating=heating_facts(args.kb))
-    for required in ("biochamber", "electronic-circuit", "transport-belt"):
-        if required not in wiki:
-            raise ValueError(f"Graph missing {required}, leaving the old reference intact")
     out = ROOT / "data/planner_reference.json"
     temp = out.with_suffix(".tmp")
     temp.write_text(json.dumps(result, ensure_ascii=False, sort_keys=True, separators=(",", ":")), encoding="utf-8")

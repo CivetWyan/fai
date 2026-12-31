@@ -77,3 +77,9 @@ handoff/
 server-settings.json
 server-adminlist.json
 player-data.json
+
+# Local Wiki downloads, rebuilds, and launcher settings
+/faiWiki/data/
+/faiWiki/local/
+*.local.json.gz
+/faiLauncher/local/

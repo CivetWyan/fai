@@ -1,11 +1,14 @@
 # 开发与排错
 
-先按[根目录说明](README.md)安装开发依赖。以下命令从仓库根目录运行。
+以下命令从仓库根目录运行。faiWiki 和 faiLauncher 的测试只依赖 Python 3.11+ 标准库，完整回归请先按[根目录说明](README.md)安装开发依赖。
 
 ## 选一条最短的验证路径
 
 | 要改的部分 | 本地验证 |
 | --- | --- |
+| 启动器、端口与退出清理 | `python -m unittest discover -s faiLauncher/tests` |
+| Wiki 查询、提取和快照 | `python -m unittest discover -s faiWiki/tests` |
+| Wiki 与产线规划器的原型映射 | `python faiBuild/build_reference.py --kb faiWiki --check-wiki` |
 | 动作参数与帮助 | `./fai do skills`，对照 [faiDo 动作表](faiDo/ACTIONS.md) |
 | 视野显示 | `python start.py`，对比浏览器中的实体和 `/data` 返回值 |
 | 规划与布局 | `(cd faiBuild && python -m unittest discover -s tests)` |
@@ -35,5 +38,7 @@
 ## 提交前的隐私检查
 
 本机配置可另存为 `dev.local.toml`，用 `./fai think --config dev.local.toml ...` 加载。仅提交最少的示例和可复现步骤。先看 `git status --short` 和 `git diff --cached`，再使用 Gitleaks 等工具扫描暂存内容和新增历史。压缩样本要解包核对，提交署名可选 GitHub 的隐私邮箱。
+
+Wiki 下载、媒体和原始数据放在受忽略的 `faiWiki/data/` 中。新快照先输出到 `faiWiki/local/`，检查来源、隐私和压缩包元数据后再更新公开快照。
 
 不要提交 API 密钥、用户目录、设备名、网络地址、Cookie、真实聊天、截图、存档或本地数据库。测试服务默认仅监听回环地址。若凭据已提交，先撤销并更换，再处理历史。

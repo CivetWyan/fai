@@ -22,6 +22,10 @@ python3 faiBuild/web.py --preview 8768
 - `data/` 提供原型、规划参考、索引和测试样本。`project_assets.py` 校验 `data/templates/` 中的工程模板。模板保留实体、接线和模块配置，移除了原始说明等自由文本。参考数据归属见 [NOTICE](../NOTICE.md)。
 - `corpus.py`、`mine.py`、`build_reference.py` 等用于离线再生成资料，需要另备原始语料或知识图谱。日常规划和回归使用随附数据，无需运行这些脚本。完整原始蓝图合集不在仓库中。
 
+## 核对 Wiki 数据
+
+从仓库根目录运行 `python3 faiBuild/build_reference.py --kb faiWiki --check-wiki`，可验证随附的 [faiWiki](../faiWiki/README.md) 图谱能否映射到规划器里的游戏原型。这个检查会返回实体数、关系数和映射数量，不会修改规划参考表。检查自建快照时将 `--kb` 的值换成对应的 `.json.gz` 路径。
+
 ## 开发与验证
 
 在已激活的开发环境运行 `(cd faiBuild && python -m unittest discover -s tests)`。新增配方或布局时，至少覆盖一个正常请求、一种资源不足和一处空间冲突。默认可使用 Python 路由，可选的原生加速由 `route_accel.py` 管理。根目录 `faibuild.py` 用于兼容区分大小写的文件系统上的历史导入。
